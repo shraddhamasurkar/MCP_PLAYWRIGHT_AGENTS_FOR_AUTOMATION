@@ -1,0 +1,53 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - img "logo" [ref=f1e6] [cursor=pointer]
+    - list [ref=f1e8]:
+      - listitem [ref=f1e9] [cursor=pointer]: Home
+      - listitem [ref=f1e10] [cursor=pointer]: About Us
+      - listitem [ref=f1e11] [cursor=pointer]: Contact Us
+      - listitem [ref=f1e12] [cursor=pointer]: All Products
+    - generic [ref=f1e14]:
+      - generic [ref=f1e15] [cursor=pointer]
+      - generic [ref=f1e18] [cursor=pointer]
+      - generic [ref=f1e22]:
+        - generic [ref=f1e23]:
+          - img "shopping-cart" [ref=f1e24]
+          - heading "Your Cart" [level=2] [ref=f1e27]
+        - button "Close cart" [ref=f1e28] [cursor=pointer]:
+          - img "close" [ref=f1e29]
+      - img [ref=f1e58] [cursor=pointer]
+  - generic [ref=f1e61]:
+    - img "shopping" [ref=f1e62]
+    - heading "Your cart is empty" [level=2] [ref=f1e65]
+    - paragraph [ref=f1e66]: Looks like you haven't added any products to your cart yet.
+    - button "Continue Shopping" [ref=f1e67] [cursor=pointer]
+  - generic [ref=f1e69]:
+    - generic [ref=f1e70]:
+      - link [ref=f1e72] [cursor=pointer]:
+        - /url: /
+        - img "Footer Logo" [ref=f1e73]
+      - generic [ref=f1e74]:
+        - heading "USEFUL LINKS" [level=3] [ref=f1e75]
+        - list [ref=f1e76]:
+          - listitem [ref=f1e77] [cursor=pointer]: Home
+          - listitem [ref=f1e78] [cursor=pointer]: About Us
+          - listitem [ref=f1e79] [cursor=pointer]: Contact Us
+          - listitem [ref=f1e80] [cursor=pointer]: All Products
+      - generic [ref=f1e81]:
+        - heading "COSTUMER POLICY" [level=3] [ref=f1e82]
+        - list [ref=f1e83]:
+          - listitem [ref=f1e84] [cursor=pointer]: Shipping Policy
+          - listitem [ref=f1e85] [cursor=pointer]: Return Policy
+          - listitem [ref=f1e86] [cursor=pointer]: Cancellation
+          - listitem [ref=f1e87] [cursor=pointer]: FAQ
+      - generic [ref=f1e88]:
+        - heading "FOLLOW US" [level=3] [ref=f1e89]
+        - generic [ref=f1e90]:
+          - generic [ref=f1e91] [cursor=pointer]
+          - generic [ref=f1e94] [cursor=pointer]
+          - generic [ref=f1e97] [cursor=pointer]
+    - generic [ref=f1e101]:
+      - generic [ref=f1e102]: © 2026 TestDino
+      - generic [ref=f1e103]:
+        - generic [ref=f1e104] [cursor=pointer]: Privacy Policy
+        - generic [ref=f1e105] [cursor=pointer]: Terms of Service

@@ -1,0 +1,4 @@
+[      98ms] Unexpected token '<'
+[     109ms] [ERROR] Manifest: Line: 1, column: 1, Syntax error. @ https://storedemo.testdino.com/product/manifest.json:0
+[   69718ms] Unexpected token '<'
+[   69722ms] [ERROR] Manifest: Line: 1, column: 1, Syntax error. @ https://storedemo.testdino.com/product/manifest.json:0

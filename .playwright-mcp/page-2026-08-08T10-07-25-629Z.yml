@@ -1,0 +1,1060 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e6]:
+        - generic [ref=e7]:
+          - link "Men" [ref=e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=e27]:
+            - link "Studio" [ref=e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=e30]: new
+      - generic [ref=e31]:
+        - generic [ref=e32]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=e36] [cursor=pointer]
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=e38] [cursor=pointer]
+      - textbox "Search for products, brands and more" [ref=e41]
+  - main [ref=e47]:
+    - generic [ref=e48]:
+      - link "Home" [ref=e49] [cursor=pointer]:
+        - /url: /
+      - text: /
+      - link "Clothing" [ref=e50] [cursor=pointer]:
+        - /url: /clothing
+      - text: /
+      - link "Men Clothing" [ref=e51] [cursor=pointer]:
+        - /url: /men-clothing
+      - text: /
+      - link "Tshirts" [ref=e52] [cursor=pointer]:
+        - /url: /tshirts
+      - text: /
+      - link "DAMENSCH Tshirts" [ref=e53] [cursor=pointer]:
+        - /url: /damensch-tshirts
+      - text: ">"
+      - link "More by DAMENSCH" [ref=e54] [cursor=pointer]:
+        - /url: /damensch
+    - generic [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e64] [cursor=pointer]
+        - generic [ref=e68]:
+          - region "Video Player 19190492" [ref=e70]:
+            - application "19190492" [ref=e71]
+            - generic [ref=e72] [cursor=pointer]
+            - text:            
+          - generic [ref=e73] [cursor=pointer]
+          - generic [ref=e74] [cursor=pointer]
+          - generic [ref=e75] [cursor=pointer]
+          - generic [ref=e76] [cursor=pointer]
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - heading "DAMENSCH" [level=1] [ref=e91]
+          - heading "Men Solid Raw Edge Premium Cotton Regular Fit T-Shirt" [level=1] [ref=e92]
+          - generic [ref=e93]:
+            - generic [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]: "4.3"
+              - generic [ref=e98]: "|"
+              - generic [ref=e99]: 3.5k Ratings
+            - paragraph [ref=e100]:
+              - strong [ref=e102] [cursor=pointer]: ₹799
+              - generic [ref=e103]:
+                - generic [ref=e104]: Price Details
+                - generic [ref=e105]:
+                  - text: Maximum Retail Price
+                  - generic [ref=e106]: Rs. 890
+                - generic [ref=e107]: (Incl. of all taxes)
+                - separator [ref=e108]
+                - generic [ref=e109]:
+                  - text: Discount
+                  - generic [ref=e110]: 10% OFF
+                - generic [ref=e111]:
+                  - text: Selling Price
+                  - generic [ref=e112]: Rs. 799
+                - generic [ref=e113]: (Incl. of all taxes)
+              - generic [ref=e114]:
+                - text: MRP
+                - generic [ref=e115]: ₹890
+              - text: (10% OFF)
+            - paragraph [ref=e116]:
+              - generic [ref=e117]: inclusive of all taxes
+        - generic [ref=e118]:
+          - generic [ref=e120]:
+            - paragraph [ref=e121]:
+              - strong [ref=e122]: More Colors
+            - link "Olive" [ref=e123] [cursor=pointer]:
+              - /url: /tshirts/damensch/damensch-men-raw-edge-premium-cotton-regular-fit-t-shirt/19190486/buy
+            - link "Brown" [ref=e125] [cursor=pointer]:
+              - /url: /tshirts/damensch/damensch-raw-edge-premium-cotton-regular-fit-t-shirt/19190488/buy
+            - link "Teal" [ref=e127] [cursor=pointer]:
+              - /url: /tshirts/damensch/damensch-men-raw-edge-premium-cotton-regular-fit-t-shirt/19190494/buy
+            - link "Purple" [ref=e129] [cursor=pointer]:
+              - /url: /tshirts/damensch/damensch-purple-round-neck-raw-edge-crew-t-shirt/19190500/buy
+            - link "Black" [ref=e131] [cursor=pointer]:
+              - /url: /tshirts/damensch/damensch-men-round-neck-raw-edge-t-shirt/22452320/buy
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - heading "SELECT SIZE" [level=4] [ref=e135]
+              - button "Size Chart" [ref=e137] [cursor=pointer]
+            - generic [ref=e139]:
+              - button [ref=e142] [cursor=pointer]:
+                - paragraph [ref=e143]: S
+              - button [ref=e146] [cursor=pointer]:
+                - paragraph [ref=e147]: M
+              - button [ref=e150] [cursor=pointer]:
+                - paragraph [ref=e151]: L
+              - button [ref=e154] [cursor=pointer]:
+                - paragraph [ref=e155]: XL
+              - button [ref=e158] [cursor=pointer]:
+                - paragraph [ref=e159]: XXL
+          - generic [ref=e161]:
+            - generic [ref=e162] [cursor=pointer]: ADD TO BAG
+            - generic [ref=e164] [cursor=pointer]: WISHLIST
+          - generic [ref=e170]:
+            - heading "Delivery Options" [level=4] [ref=e171]
+            - generic [ref=e173]:
+              - textbox "Enter pincode" [ref=e174]
+              - button "Check" [ref=e175] [cursor=pointer]
+            - paragraph [ref=e176]: Please enter PIN code to check delivery time & Pay on Delivery Availability
+          - generic [ref=e178]:
+            - generic [ref=e179]: 100% Original Products
+            - generic [ref=e181]: Pay on delivery might be available
+            - generic [ref=e183]: Easy 14 days returns and exchanges
+          - generic [ref=e185]:
+            - heading "BEST OFFERS" [level=4] [ref=e186]
+            - generic [ref=e188]:
+              - generic [ref=e190]:
+                - generic [ref=e192]:
+                  - text: "Best Price:"
+                  - generic [ref=e193]: Rs. 519
+                - list [ref=e194]:
+                  - listitem [ref=e195]:
+                    - generic [ref=e197]: "Applicable on: Orders above Rs. 300 (only on first purchase)"
+                  - listitem [ref=e198]:
+                    - generic [ref=e200]: "Coupon code: MYNTRAEXCLUSIVE1"
+                  - listitem [ref=e201]:
+                    - generic [ref=e203]: "Coupon Discount: 35% off (Your total saving: Rs. 371)"
+                - link "View Eligible Products" [ref=e204] [cursor=pointer]:
+                  - /url: https://www.myntra.com/myntra?f=Coupons:MYNTRAEXCLUSIVE1_125410
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - generic [ref=e207]: 10% Instant Discount on BOBCARD Credit Card
+                  - listitem [ref=e210]:
+                    - generic [ref=e212]: Min Spend ₹3,500 Max Discount ₹1,000
+                  - link "Terms & Condition" [ref=e213] [cursor=pointer]:
+                    - /url: https://www.myntra.com/shop/seasonsstylefest
+                - generic [ref=e214]:
+                  - generic [ref=e215]: 10% Instant Discount on BOBCARD Credit Card EMI
+                  - listitem [ref=e218]:
+                    - generic [ref=e220]: Min Spend ₹3,500 Max Discount ₹1,200
+                  - link "Terms & Condition" [ref=e221] [cursor=pointer]:
+                    - /url: https://www.myntra.com/shop/seasonsstylefest
+                - generic [ref=e222]:
+                  - generic [ref=e223]: 10% Instant Discount on Kotak Bank Credit Card
+                  - listitem [ref=e226]:
+                    - generic [ref=e228]: Min Spend ₹3,500 Max Discount ₹1,000
+                  - link "Terms & Condition" [ref=e229] [cursor=pointer]:
+                    - /url: https://www.myntra.com/shop/seasonsstylefest
+                - generic [ref=e230]:
+                  - generic [ref=e231]: 10% Instant Discount on Kotak Bank Credit Card EMI
+                  - listitem [ref=e234]:
+                    - generic [ref=e236]: Min Spend ₹3,500 Max Discount ₹1,200
+                  - link "Terms & Condition" [ref=e237] [cursor=pointer]:
+                    - /url: https://www.myntra.com/shop/seasonsstylefest
+                - generic [ref=e238]:
+                  - generic [ref=e239]: FLat 7.5% Cashback on Flipkart Axis Bank & SBI Credit Cards.
+                  - listitem [ref=e242]:
+                    - generic [ref=e244]: Flat 7.5% Cashback on Flipkart Axis Bank & SBI Credit Cards on a min spend of ₹100
+                  - link "Terms & Condition" [ref=e245] [cursor=pointer]:
+                    - /url: https://www.myntra.com/cbc/store?source=BankSISPage#modal
+                - generic [ref=e246]:
+                  - generic [ref=e247]: EMI option available
+                  - listitem [ref=e250]:
+                    - generic [ref=e252]: EMI starting from Rs.38/month
+                  - generic [ref=e253] [cursor=pointer]: View Plan
+        - generic [ref=e254]:
+          - text: +
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - heading "Product Details" [level=4] [ref=e257]
+              - paragraph [ref=e259]:
+                - list [ref=e260]:
+                  - listitem [ref=e261]: Navy blue Tshirt for men
+                  - listitem [ref=e262]: Solid
+                  - listitem [ref=e263]: Regular length
+                  - listitem [ref=e264]: Round neck
+                  - listitem [ref=e265]: Short, raglan sleeves
+                  - listitem [ref=e266]: Knitted cotton fabric
+            - generic [ref=e267]:
+              - heading "Size & Fit" [level=4] [ref=e268]
+              - paragraph [ref=e269]: Regular Fit The model (height 6') is wearing a size M
+            - generic [ref=e270]:
+              - heading "Material & Care" [level=4] [ref=e271]
+              - paragraph [ref=e272]:
+                - paragraph [ref=e273]: "95% Cotton, 5% Lycra. Care instructions: Wash cold, Dark colors separately, Dry promptly, Tumble dry, gentle cycle or Line dry, Do not iron, Do not dry clean, Do not bleach"
+            - generic [ref=e274]:
+              - heading "Specifications" [level=4] [ref=e275]
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - generic [ref=e278]: Fabrics
+                  - generic [ref=e279]: Cotton
+                - generic [ref=e280]:
+                  - generic [ref=e281]: Fashion Trends
+                  - generic [ref=e282]: New Basics
+                - generic [ref=e283]:
+                  - generic [ref=e284]: Fit
+                  - generic [ref=e285]: Regular Fit
+                - generic [ref=e286]:
+                  - generic [ref=e287]: Length
+                  - generic [ref=e288]: Regular
+                - generic [ref=e289]:
+                  - generic [ref=e290]: Multipack Set
+                  - generic [ref=e291]: Single
+                - generic [ref=e292]:
+                  - generic [ref=e293]: Neck
+                  - generic [ref=e294]: Round Neck
+                - generic [ref=e295]:
+                  - generic [ref=e296]: Occasions
+                  - generic [ref=e297]: Casual
+                - generic [ref=e298]:
+                  - generic [ref=e299]: Pattern Coverage
+                  - generic [ref=e300]: Placement
+              - generic [ref=e301] [cursor=pointer]: See More
+        - main [ref=e302]:
+          - generic [ref=e304]:
+            - generic [ref=e305]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: Ratings
+                - generic [ref=e309]:
+                  - generic [ref=e310]:
+                    - generic [ref=e311]: "4.3"
+                    - generic [ref=e314]: 3.5k Verified Buyers
+                  - generic [ref=e316]:
+                    - generic [ref=e317]:
+                      - generic [ref=e318]: "5"
+                      - progressbar [ref=e321]
+                      - generic [ref=e322]: "2168"
+                    - generic [ref=e323]:
+                      - generic [ref=e324]: "4"
+                      - progressbar [ref=e327]
+                      - generic [ref=e328]: "689"
+                    - generic [ref=e329]:
+                      - generic [ref=e330]: "3"
+                      - progressbar [ref=e333]
+                      - generic [ref=e334]: "271"
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: "2"
+                      - progressbar [ref=e339]
+                      - generic [ref=e340]: "98"
+                    - generic [ref=e341]:
+                      - generic [ref=e342]: "1"
+                      - progressbar [ref=e345]
+                      - generic [ref=e346]: "226"
+              - generic [ref=e348]:
+                - generic [ref=e349]: What Customers Said
+                - generic [ref=e361]:
+                  - generic [ref=e362]:
+                    - generic [ref=e363]:
+                      - generic [ref=e364]: Length
+                      - generic [ref=e365]: Just Right (86%)
+                    - generic [ref=e369]:
+                      - generic [ref=e370]: Fit
+                      - generic [ref=e371]: Just Right (83%)
+                  - generic [ref=e375] [cursor=pointer]: View Details
+            - generic [ref=e376]: Customer Photos (116)
+            - generic [ref=e380]: Customer Reviews (455)
+            - generic [ref=e381]:
+              - generic [ref=e382]:
+                - generic [ref=e383]:
+                  - generic [ref=e384]: "5"
+                  - generic [ref=e389]: The Damensch Raw Edge Round Neck T-shirt offers a truly pleasant wearing experience. Reviewers consistently praise its comfortable feel, often highlighting the use of premium materials like Supima cotton that contribute to an ultra-soft touch. It's noted for its nicely fitted silhouette, which often adapts well to the body while still allowing for breathability. The smooth fabric is a definite highlight, contributing to the overall comfort and making it ideal for both casual wear and layering. Many appreciate that it maintains its shape and softness even after multiple washes, making it a durable and reliable choice.
+                - generic [ref=e393]:
+                  - generic [ref=e394]: Nitesh Dubey | 20 May 2025
+                  - generic [ref=e396]:
+                    - generic [ref=e397]:
+                      - img [ref=e398] [cursor=pointer]
+                      - text: "3"
+                    - generic [ref=e402]:
+                      - img [ref=e403] [cursor=pointer]
+                      - text: "0"
+              - generic [ref=e407]:
+                - generic [ref=e408]:
+                  - generic [ref=e409]: "5"
+                  - generic [ref=e414]: I bought this T-shirt in two colors, including green, and I'm very happy with the purchase. The fit is excellent, and it's incredibly comfortable to wear throughout the day, whether you're at home or heading out. The price is on the higher side compared to many other T-shirts available, but the quality justifies the cost. The fabric feels premium, the colors stay vibrant without fading, and the neckline holds its shape well instead of becoming loose or stretched over time. One thing to keep in mind is that the fabric is very soft and delicate, so it's best not to pull or stretch it excessively. With normal, regular use, however, it performs wonderfully and remains comfortable. Overall, a quality T-shirt that's worth the price.
+                - generic [ref=e418]:
+                  - generic [ref=e419]: Myntra Customer | 23 June 2026
+                  - generic [ref=e421]:
+                    - generic [ref=e422]:
+                      - img [ref=e423] [cursor=pointer]
+                      - text: "0"
+                    - generic [ref=e427]:
+                      - img [ref=e428] [cursor=pointer]
+                      - text: "0"
+              - generic [ref=e432]:
+                - generic [ref=e433]:
+                  - generic [ref=e434]: "5"
+                  - generic [ref=e439]: The DaMENSCH green Fluid Tee is highly praised for its exceptional comfort and soft, "body-adaptive" fabric. Made with a premium cotton-lycra blend, it offers a lightweight and seamless fit that's ideal for everyday wear. A standout feature is the "High-IQ® No Fade Colours" technology, ensuring the vibrant shades retain their look even after many washes. While some might find the price slightly higher than average, its durability and consistently positive reviews for comfort and quality make it a worthwhile investment for those seeking a premium basic tee.
+                - generic [ref=e443]:
+                  - generic [ref=e444]: Nitesh Dubey | 5 July 2025
+                  - generic [ref=e446]:
+                    - generic [ref=e447]:
+                      - img [ref=e448] [cursor=pointer]
+                      - text: "0"
+                    - generic [ref=e452]:
+                      - img [ref=e453] [cursor=pointer]
+                      - text: "3"
+            - link "View all 455 reviews" [ref=e457] [cursor=pointer]:
+              - /url: /reviews/19190492
+        - generic [ref=e458]:
+          - generic [ref=e459]: "Product Code: 19190492"
+          - generic [ref=e461]:
+            - generic [ref=e462]:
+              - text: "Seller:"
+              - generic [ref=e463] [cursor=pointer]: Damensch Apparel Private Limited
+            - generic [ref=e464] [cursor=pointer]: View Supplier Information
+      - generic [ref=e465]:
+        - generic [ref=e466]:
+          - heading "SIMILAR PRODUCTS" [level=3] [ref=e467]
+          - list [ref=e468]:
+            - listitem [ref=e469]:
+              - link "4.4 DAMENSCH Premium Contrast Stitch Tshirt Rs. 729Rs. 990(26% OFF)" [ref=e470] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-premium-cotton-contrast-stitch-regular-fit-t-shirt/19579184/buy
+                - generic [ref=e471]:
+                  - generic [ref=e473]: "4.4"
+                  - generic [ref=e476]:
+                    - paragraph [ref=e477]: DAMENSCH
+                    - paragraph [ref=e478]: Premium Contrast Stitch Tshirt
+                    - generic [ref=e479]:
+                      - generic [ref=e480]: Rs. 729
+                      - text: Rs. 990(26% OFF)
+            - listitem [ref=e481]:
+              - link "4.2 DAMENSCH Textured Pure Cotton Tshirts Rs. 1389Rs. 1499(7% OFF)" [ref=e482] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-textured-polo-collar-short-sleeves-pure-cotton-tshirts/27749446/buy
+                - generic [ref=e483]:
+                  - generic [ref=e485]: "4.2"
+                  - generic [ref=e488]:
+                    - paragraph [ref=e489]: DAMENSCH
+                    - paragraph [ref=e490]: Textured Pure Cotton Tshirts
+                    - generic [ref=e491]:
+                      - generic [ref=e492]: Rs. 1389
+                      - text: Rs. 1499(7% OFF)
+            - listitem [ref=e493]:
+              - link "4.2 DAMENSCH Solid Textured Polo T-Shirts Rs. 1199Rs. 1499(20% OFF)" [ref=e494] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-statement-johnny-collar-herringbone-texture-polo-t-shirts/24314798/buy
+                - generic [ref=e495]:
+                  - generic [ref=e497]: "4.2"
+                  - generic [ref=e500]:
+                    - paragraph [ref=e501]: DAMENSCH
+                    - paragraph [ref=e502]: Solid Textured Polo T-Shirts
+                    - generic [ref=e503]:
+                      - generic [ref=e504]: Rs. 1199
+                      - text: Rs. 1499(20% OFF)
+            - listitem [ref=e505]:
+              - link "4.4 Jockey Men Antimicrobial T-shirt Rs. 849" [ref=e506] [cursor=pointer]:
+                - /url: /tshirts/jockey/jockey-lightweight-microfiber-half-sleeve-active-wear-tshirt-with-breathable-mesh---mv16/29917630/buy
+                - generic [ref=e507]:
+                  - generic [ref=e509]: "4.4"
+                  - generic [ref=e512]:
+                    - paragraph [ref=e513]: Jockey
+                    - paragraph [ref=e514]: Men Antimicrobial T-shirt
+                    - generic [ref=e515]: Rs. 849
+            - listitem [ref=e519]:
+              - link "4.2 DAMENSCH Solid Textured Polo T-Shirts Rs. 1199Rs. 1499(20% OFF)" [ref=e520] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-statement-johnny-collar-herringbone-texture-polo-t-shirts/24314794/buy
+                - generic [ref=e521]:
+                  - generic [ref=e523]: "4.2"
+                  - generic [ref=e526]:
+                    - paragraph [ref=e527]: DAMENSCH
+                    - paragraph [ref=e528]: Solid Textured Polo T-Shirts
+                    - generic [ref=e529]:
+                      - generic [ref=e530]: Rs. 1199
+                      - text: Rs. 1499(20% OFF)
+            - listitem [ref=e531]:
+              - link "4.4 DAMENSCH Drop-Shoulder Sleeves Tshirts Rs. 949Rs. 1299(27% OFF)" [ref=e532] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-round-neck-drop-shoulder-sleeves-oversized-t-shirt/34635752/buy
+                - generic [ref=e533]:
+                  - generic [ref=e535]: "4.4"
+                  - generic [ref=e538]:
+                    - paragraph [ref=e539]: DAMENSCH
+                    - paragraph [ref=e540]: Drop-Shoulder Sleeves Tshirts
+                    - generic [ref=e541]:
+                      - generic [ref=e542]: Rs. 949
+                      - text: Rs. 1299(27% OFF)
+            - listitem [ref=e543]:
+              - link "4.4 DAMENSCH Men's Striped T-Shirt Rs. 809Rs. 1299(38% OFF)" [ref=e544] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-regular-fit-striped-texture-t-shirts/40963221/buy
+                - generic [ref=e545]:
+                  - generic [ref=e547]: "4.4"
+                  - generic [ref=e550]:
+                    - paragraph [ref=e551]: DAMENSCH
+                    - paragraph [ref=e552]: Men's Striped T-Shirt
+                    - generic [ref=e553]:
+                      - generic [ref=e554]: Rs. 809
+                      - text: Rs. 1299(38% OFF)
+            - listitem [ref=e555]:
+              - link "4.4 DAMENSCH Round Neck Pocket TShirt Rs. 699Rs. 799(13% OFF)" [ref=e556] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-round-neck-breeze-elemental-pocket--t-shirt/29832578/buy
+                - generic [ref=e557]:
+                  - generic [ref=e559]: "4.4"
+                  - generic [ref=e562]:
+                    - paragraph [ref=e563]: DAMENSCH
+                    - paragraph [ref=e564]: Round Neck Pocket TShirt
+                    - generic [ref=e565]:
+                      - generic [ref=e566]: Rs. 699
+                      - text: Rs. 799(13% OFF)
+            - listitem [ref=e567]:
+              - link "4.3 The Souled Store Men Regular T-shirt Rs. 799Rs. 1299(38% OFF)" [ref=e568] [cursor=pointer]:
+                - /url: /tshirts/the+souled+store/the-souled-store-men-pink-solid-cotton-regular-fit-supima-t-shirts/29427470/buy
+                - generic [ref=e569]:
+                  - generic [ref=e571]: "4.3"
+                  - generic [ref=e574]:
+                    - paragraph [ref=e575]: The Souled Store
+                    - paragraph [ref=e576]: Men Regular T-shirt
+                    - generic [ref=e577]:
+                      - generic [ref=e578]: Rs. 799
+                      - text: Rs. 1299(38% OFF)
+            - listitem [ref=e579]:
+              - link "4.1 The Souled Store Regular Fit Solid T-Shirts Rs. 699" [ref=e580] [cursor=pointer]:
+                - /url: /tshirts/the+souled+store/the-souled-store-men-regular-fit-solid-brown-t-shirts/30753750/buy
+                - generic [ref=e581]:
+                  - generic [ref=e583]: "4.1"
+                  - generic [ref=e586]:
+                    - paragraph [ref=e587]: The Souled Store
+                    - paragraph [ref=e588]: Regular Fit Solid T-Shirts
+                    - generic [ref=e589]: Rs. 699
+            - listitem [ref=e593]:
+              - link "4.5 XYXX Men Solid Cotton T-shirt Rs. 949Rs. 1199(21% OFF)" [ref=e594] [cursor=pointer]:
+                - /url: /tshirts/xyxx/xyxx-iconique-round-neck-supima-cotton-t-shirt/35639166/buy
+                - generic [ref=e595]:
+                  - generic [ref=e597]: "4.5"
+                  - generic [ref=e600]:
+                    - paragraph [ref=e601]: XYXX
+                    - paragraph [ref=e602]: Men Solid Cotton T-shirt
+                    - generic [ref=e603]:
+                      - generic [ref=e604]: Rs. 949
+                      - text: Rs. 1199(21% OFF)
+            - listitem [ref=e605]:
+              - link "4.3 DAMENSCH Thermoregulating Polo T-shirt Rs. 869Rs. 1299(33% OFF)" [ref=e606] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-maroon-thermoregulating-regular-fit-2-button-polo-t-shirt/16470316/buy
+                - generic [ref=e607]:
+                  - generic [ref=e609]: "4.3"
+                  - generic [ref=e612]:
+                    - paragraph [ref=e613]: DAMENSCH
+                    - paragraph [ref=e614]: Thermoregulating Polo T-shirt
+                    - generic [ref=e615]:
+                      - generic [ref=e616]: Rs. 869
+                      - text: Rs. 1299(33% OFF)
+            - listitem [ref=e617]:
+              - link "4.4 DAMENSCH Men Solid Cotton T-shirt Rs. 729Rs. 990(26% OFF)" [ref=e618] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-round-neck-t-shirt/36178509/buy
+                - generic [ref=e619]:
+                  - generic [ref=e621]: "4.4"
+                  - generic [ref=e624]:
+                    - paragraph [ref=e625]: DAMENSCH
+                    - paragraph [ref=e626]: Men Solid Cotton T-shirt
+                    - generic [ref=e627]:
+                      - generic [ref=e628]: Rs. 729
+                      - text: Rs. 990(26% OFF)
+            - listitem [ref=e629]:
+              - link "4.1 The Souled Store Regular Fit Solid T-shirt Rs. 699" [ref=e630] [cursor=pointer]:
+                - /url: /tshirts/the+souled+store/the-souled-store-men-regular-fit-solid-red-t-shirt/30769378/buy
+                - generic [ref=e631]:
+                  - generic [ref=e633]: "4.1"
+                  - generic [ref=e636]:
+                    - paragraph [ref=e637]: The Souled Store
+                    - paragraph [ref=e638]: Regular Fit Solid T-shirt
+                    - generic [ref=e639]: Rs. 699
+            - listitem [ref=e643]:
+              - link "4.4 DAMENSCH Men's Self Design T-Shirt Rs. 1099Rs. 1299(15% OFF)" [ref=e644] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-self-design-round-neck-regular-sleeves-t-shirts/40963217/buy
+                - generic [ref=e645]:
+                  - generic [ref=e647]: "4.4"
+                  - generic [ref=e650]:
+                    - paragraph [ref=e651]: DAMENSCH
+                    - paragraph [ref=e652]: Men's Self Design T-Shirt
+                    - generic [ref=e653]:
+                      - generic [ref=e654]: Rs. 1099
+                      - text: Rs. 1299(15% OFF)
+            - listitem [ref=e655]:
+              - link "4.1 The Souled Store Regular Fit Solid T-shirt Rs. 649Rs. 699(7% OFF)" [ref=e656] [cursor=pointer]:
+                - /url: /tshirts/the+souled+store/the-souled-store-men-regular-fit-solid-green-t-shirt/30599548/buy
+                - generic [ref=e657]:
+                  - generic [ref=e659]: "4.1"
+                  - generic [ref=e662]:
+                    - paragraph [ref=e663]: The Souled Store
+                    - paragraph [ref=e664]: Regular Fit Solid T-shirt
+                    - generic [ref=e665]:
+                      - generic [ref=e666]: Rs. 649
+                      - text: Rs. 699(7% OFF)
+            - listitem [ref=e667]:
+              - link "4.4 DAMENSCH Round Neck Pocket T-Shirt Rs. 699Rs. 799(13% OFF)" [ref=e668] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-round-neck-breeze-elemental-pocket-t-shirt/29832574/buy
+                - generic [ref=e669]:
+                  - generic [ref=e671]: "4.4"
+                  - generic [ref=e674]:
+                    - paragraph [ref=e675]: DAMENSCH
+                    - paragraph [ref=e676]: Round Neck Pocket T-Shirt
+                    - generic [ref=e677]:
+                      - generic [ref=e678]: Rs. 699
+                      - text: Rs. 799(13% OFF)
+            - listitem [ref=e679]:
+              - link "4.3 DAMENSCH Regular Fit Polo T-shirt Rs. 869Rs. 1299(33% OFF)" [ref=e680] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-thermoregulating-regular-fit-polo-t-shirt/22341916/buy
+                - generic [ref=e681]:
+                  - generic [ref=e683]: "4.3"
+                  - generic [ref=e686]:
+                    - paragraph [ref=e687]: DAMENSCH
+                    - paragraph [ref=e688]: Regular Fit Polo T-shirt
+                    - generic [ref=e689]:
+                      - generic [ref=e690]: Rs. 869
+                      - text: Rs. 1299(33% OFF)
+            - listitem [ref=e691]:
+              - link "4.3 DAMENSCH Men Solid T-shirt Rs. 899Rs. 1499(40% OFF)" [ref=e692] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-polo-collar-cotton-t-shirt/30671846/buy
+                - generic [ref=e693]:
+                  - generic [ref=e695]: "4.3"
+                  - generic [ref=e698]:
+                    - paragraph [ref=e699]: DAMENSCH
+                    - paragraph [ref=e700]: Men Solid T-shirt
+                    - generic [ref=e701]:
+                      - generic [ref=e702]: Rs. 899
+                      - text: Rs. 1499(40% OFF)
+            - listitem [ref=e703]:
+              - link "4.3 DAMENSCH Men Solid Polo T-Shirt Rs. 899Rs. 1499(40% OFF)" [ref=e704] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-polo-collar-cotton-t-shirt/30578235/buy
+                - generic [ref=e705]:
+                  - generic [ref=e707]: "4.3"
+                  - generic [ref=e710]:
+                    - paragraph [ref=e711]: DAMENSCH
+                    - paragraph [ref=e712]: Men Solid Polo T-Shirt
+                    - generic [ref=e713]:
+                      - generic [ref=e714]: Rs. 899
+                      - text: Rs. 1499(40% OFF)
+            - listitem [ref=e715]:
+              - link "4.3 DAMENSCH Elemental Colourblocked Tshirt Rs. 989Rs. 1290(23% OFF)" [ref=e716] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-maroon-fluid-elemental-colourblocked-regular-fit-tshirt/19579174/buy
+                - generic [ref=e717]:
+                  - generic [ref=e719]: "4.3"
+                  - generic [ref=e722]:
+                    - paragraph [ref=e723]: DAMENSCH
+                    - paragraph [ref=e724]: Elemental Colourblocked Tshirt
+                    - generic [ref=e725]:
+                      - generic [ref=e726]: Rs. 989
+                      - text: Rs. 1290(23% OFF)
+            - listitem [ref=e727]:
+              - link "4.3 DAMENSCH Men Solid Polo T-Shirt Rs. 899Rs. 1499(40% OFF)" [ref=e728] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-polo-collar-cotton-t-shirt/30578238/buy
+                - generic [ref=e729]:
+                  - generic [ref=e731]: "4.3"
+                  - generic [ref=e734]:
+                    - paragraph [ref=e735]: DAMENSCH
+                    - paragraph [ref=e736]: Men Solid Polo T-Shirt
+                    - generic [ref=e737]:
+                      - generic [ref=e738]: Rs. 899
+                      - text: Rs. 1499(40% OFF)
+            - listitem [ref=e739]:
+              - link "4.3 DAMENSCH Zipper Polo Pique T-Shirt Rs. 1119Rs. 1499(25% OFF)" [ref=e740] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-zipper-polo-pique-t-shirt/32884249/buy
+                - generic [ref=e741]:
+                  - generic [ref=e743]: "4.3"
+                  - generic [ref=e746]:
+                    - paragraph [ref=e747]: DAMENSCH
+                    - paragraph [ref=e748]: Zipper Polo Pique T-Shirt
+                    - generic [ref=e749]:
+                      - generic [ref=e750]: Rs. 1119
+                      - text: Rs. 1499(25% OFF)
+            - listitem [ref=e751]:
+              - link "4.3 DAMENSCH Zipper Polo Pique T-Shirt Rs. 899Rs. 1499(40% OFF)" [ref=e752] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-zipper-polo-pique-t-shirt/22146604/buy
+                - generic [ref=e753]:
+                  - generic [ref=e755]: "4.3"
+                  - generic [ref=e758]:
+                    - paragraph [ref=e759]: DAMENSCH
+                    - paragraph [ref=e760]: Zipper Polo Pique T-Shirt
+                    - generic [ref=e761]:
+                      - generic [ref=e762]: Rs. 899
+                      - text: Rs. 1499(40% OFF)
+            - listitem [ref=e763]:
+              - link "4.3 DAMENSCH Round Neck T-shirt Rs. 899Rs. 999(10% OFF)" [ref=e764] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-round-neck-long-sleeves-t-shirt/37347097/buy
+                - generic [ref=e765]:
+                  - generic [ref=e767]: "4.3"
+                  - generic [ref=e770]:
+                    - paragraph [ref=e771]: DAMENSCH
+                    - paragraph [ref=e772]: Round Neck T-shirt
+                    - generic [ref=e773]:
+                      - generic [ref=e774]: Rs. 899
+                      - text: Rs. 999(10% OFF)
+            - listitem [ref=e775]:
+              - link "4.2 DAMENSCH Popcorn Texture Full T Shirt Rs. 1599Rs. 1799(11% OFF)" [ref=e776] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch--statement-popcorn-textured-crew-neck-full-sleeves-casual-t-shirt/31915335/buy
+                - generic [ref=e777]:
+                  - generic [ref=e779]: "4.2"
+                  - generic [ref=e782]:
+                    - paragraph [ref=e783]: DAMENSCH
+                    - paragraph [ref=e784]: Popcorn Texture Full T Shirt
+                    - generic [ref=e785]:
+                      - generic [ref=e786]: Rs. 1599
+                      - text: Rs. 1799(11% OFF)
+            - listitem [ref=e787]:
+              - link "4.2 DAMENSCH Popcorn Texture Full T-Shirt Rs. 1309Rs. 1799(27% OFF)" [ref=e788] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-statement-popcorn-textured-crew-neck-full-leeves-casual-t-shirt/24743726/buy
+                - generic [ref=e789]:
+                  - generic [ref=e791]: "4.2"
+                  - generic [ref=e794]:
+                    - paragraph [ref=e795]: DAMENSCH
+                    - paragraph [ref=e796]: Popcorn Texture Full T-Shirt
+                    - generic [ref=e797]:
+                      - generic [ref=e798]: Rs. 1309
+                      - text: Rs. 1799(27% OFF)
+            - listitem [ref=e799]:
+              - link "4.4 DAMENSCH Popcorn Texture Polo T-shirt Rs. 1599Rs. 1999(20% OFF)" [ref=e800] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-statement-popcorn-texture-premium-johnny-collar-full-sleeve-polo-t-shirt/31152331/buy
+                - generic [ref=e801]:
+                  - generic [ref=e803]: "4.4"
+                  - generic [ref=e806]:
+                    - paragraph [ref=e807]: DAMENSCH
+                    - paragraph [ref=e808]: Popcorn Texture Polo T-shirt
+                    - generic [ref=e809]:
+                      - generic [ref=e810]: Rs. 1599
+                      - text: Rs. 1999(20% OFF)
+            - listitem [ref=e811]:
+              - link "4.3 DAMENSCH Men Solid Casual T-shirt Rs. 749Rs. 999(25% OFF)" [ref=e812] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-round-neck-t-shirt/37345056/buy
+                - generic [ref=e813]:
+                  - generic [ref=e815]: "4.3"
+                  - generic [ref=e818]:
+                    - paragraph [ref=e819]: DAMENSCH
+                    - paragraph [ref=e820]: Men Solid Casual T-shirt
+                    - generic [ref=e821]:
+                      - generic [ref=e822]: Rs. 749
+                      - text: Rs. 999(25% OFF)
+            - listitem [ref=e823]:
+              - link "4.2 DAMENSCH Popcorn Textured T-Shirt Rs. 1649Rs. 1990(17% OFF)" [ref=e824] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-cotton-popcorn-texture-regular-fit-t-shirt/21288630/buy
+                - generic [ref=e825]:
+                  - generic [ref=e827]: "4.2"
+                  - generic [ref=e830]:
+                    - paragraph [ref=e831]: DAMENSCH
+                    - paragraph [ref=e832]: Popcorn Textured T-Shirt
+                    - generic [ref=e833]:
+                      - generic [ref=e834]: Rs. 1649
+                      - text: Rs. 1990(17% OFF)
+            - listitem [ref=e835]:
+              - link "4.2 DAMENSCH Popcorn Texture Full T-Shirt Rs. 1309Rs. 1799(27% OFF)" [ref=e836] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-popcorn-texture-full-sleeve-t-shirt/24743722/buy
+                - generic [ref=e837]:
+                  - generic [ref=e839]: "4.2"
+                  - generic [ref=e842]:
+                    - paragraph [ref=e843]: DAMENSCH
+                    - paragraph [ref=e844]: Popcorn Texture Full T-Shirt
+                    - generic [ref=e845]:
+                      - generic [ref=e846]: Rs. 1309
+                      - text: Rs. 1799(27% OFF)
+            - listitem [ref=e847]:
+              - link "4.2 DAMENSCH Popcorn Texture Full T Shirt Rs. 1399Rs. 1799(22% OFF)" [ref=e848] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch--statement-popcorn-textured-crew-neck-full-sleeves-casual-t-shirt/31915337/buy
+                - generic [ref=e849]:
+                  - generic [ref=e851]: "4.2"
+                  - generic [ref=e854]:
+                    - paragraph [ref=e855]: DAMENSCH
+                    - paragraph [ref=e856]: Popcorn Texture Full T Shirt
+                    - generic [ref=e857]:
+                      - generic [ref=e858]: Rs. 1399
+                      - text: Rs. 1799(22% OFF)
+            - listitem [ref=e859]:
+              - link "4.3 DAMENSCH Men Solid Casual T-shirt Rs. 799Rs. 999(20% OFF)" [ref=e860] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-solid-round-neck-t-shirt/37345054/buy
+                - generic [ref=e861]:
+                  - generic [ref=e863]: "4.3"
+                  - generic [ref=e866]:
+                    - paragraph [ref=e867]: DAMENSCH
+                    - paragraph [ref=e868]: Men Solid Casual T-shirt
+                    - generic [ref=e869]:
+                      - generic [ref=e870]: Rs. 799
+                      - text: Rs. 999(20% OFF)
+            - listitem [ref=e871]:
+              - link "4.3 DAMENSCH Round Neck Casual T-shirt Rs. 899Rs. 999(10% OFF)" [ref=e872] [cursor=pointer]:
+                - /url: /tshirts/damensch/damensch-men-round-neck-long-sleeves-casual-t-shirt/37345055/buy
+                - generic [ref=e873]:
+                  - generic [ref=e875]: "4.3"
+                  - generic [ref=e878]:
+                    - paragraph [ref=e879]: DAMENSCH
+                    - paragraph [ref=e880]: Round Neck Casual T-shirt
+                    - generic [ref=e881]:
+                      - generic [ref=e882]: Rs. 899
+                      - text: Rs. 999(10% OFF)
+        - generic [ref=e883]:
+          - heading "Shop The Look" [level=3] [ref=e884]
+          - generic [ref=e885]:
+            - button [ref=e886] [cursor=pointer]
+            - button [ref=e888] [cursor=pointer]
+            - button [ref=e890] [cursor=pointer]
+          - generic [ref=e892]:
+            - generic [ref=e895]: Tap here to look for similar products
+            - button [ref=e897] [cursor=pointer]
+            - button [ref=e898] [cursor=pointer]
+        - generic [ref=e899]:
+          - link "More Tshirts by DAMENSCH" [ref=e900] [cursor=pointer]:
+            - /url: /tshirts?f=Brand%3ADAMENSCH%3A%3AGender%3Amen&luxuryType=nonluxury
+          - link "More Navy Blue Tshirts" [ref=e903] [cursor=pointer]:
+            - /url: /tshirts?f=Color%3ANavy%20Blue_3c4477%3A%3AGender%3Amen&luxuryType=nonluxury
+          - link "More Tshirts" [ref=e906] [cursor=pointer]:
+            - /url: /tshirts?f=Gender%3Amen&luxuryType=nonluxury
+        - generic [ref=e909]:
+          - heading "Customers also liked" [level=3] [ref=e910]
+          - list [ref=e911]:
+            - listitem [ref=e912]:
+              - link "4.4 Levis Solid Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=e913] [cursor=pointer]:
+                - /url: /lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027422/buy
+                - generic [ref=e914]:
+                  - generic [ref=e916]: "4.4"
+                  - generic [ref=e919]:
+                    - paragraph [ref=e920]: Levis
+                    - paragraph [ref=e921]: Solid Lounge T-shirt
+                    - generic [ref=e922]:
+                      - generic [ref=e923]: Rs. 395
+                      - text: Rs. 649(39% OFF)
+            - listitem [ref=e924]:
+              - link "4.6 XYXX Men Cotton Lounge Tshirts Rs. 855Rs. 1049(18% OFF)" [ref=e925] [cursor=pointer]:
+                - /url: /lounge-tshirts/xyxx/xyxx-men-solid-round-neck-cotton-oversized-lounge-tshirts/34936613/buy
+                - generic [ref=e926]:
+                  - generic [ref=e928]: "4.6"
+                  - generic [ref=e931]:
+                    - paragraph [ref=e932]: XYXX
+                    - paragraph [ref=e933]: Men Cotton Lounge Tshirts
+                    - generic [ref=e934]:
+                      - generic [ref=e935]: Rs. 855
+                      - text: Rs. 1049(18% OFF)
+            - listitem [ref=e936]:
+              - link "4.4 SANDPIPER Men Regular Fit Shorts Rs. 639Rs. 1899(66% OFF)" [ref=e937] [cursor=pointer]:
+                - /url: /shorts/sandpiper/sandpiper-men-cotton-regular-fit-shorts/36664510/buy
+                - generic [ref=e938]:
+                  - generic [ref=e940]: "4.4"
+                  - generic [ref=e943]:
+                    - paragraph [ref=e944]: SANDPIPER
+                    - paragraph [ref=e945]: Men Regular Fit Shorts
+                    - generic [ref=e946]:
+                      - generic [ref=e947]: Rs. 639
+                      - text: Rs. 1899(66% OFF)
+            - listitem [ref=e948]:
+              - link "4 Nautica 2-Pcs Round Neck T-shirt Rs. 999Rs. 1558(36% OFF)" [ref=e949] [cursor=pointer]:
+                - /url: /lounge-tshirts/nautica/nautica-men-pack-of-2-round-neck-lounge-t-shirt/37444091/buy
+                - generic [ref=e950]:
+                  - generic [ref=e952]: "4"
+                  - generic [ref=e955]:
+                    - paragraph [ref=e956]: Nautica
+                    - paragraph [ref=e957]: 2-Pcs Round Neck T-shirt
+                    - generic [ref=e958]:
+                      - generic [ref=e959]: Rs. 999
+                      - text: Rs. 1558(36% OFF)
+            - listitem [ref=e960]:
+              - link "4.5 DAMENSCH Statement Waffle Tank Tops Rs. 629Rs. 799(21% OFF)" [ref=e961] [cursor=pointer]:
+                - /url: /lounge-tshirts/damensch/damensch-statement-waffle-premium-waffle-texture-colours-by-high-iq-dyes-tank-tops/28874522/buy
+                - generic [ref=e962]:
+                  - generic [ref=e964]: "4.5"
+                  - generic [ref=e967]:
+                    - paragraph [ref=e968]: DAMENSCH
+                    - paragraph [ref=e969]: Statement Waffle Tank Tops
+                    - generic [ref=e970]:
+                      - generic [ref=e971]: Rs. 629
+                      - text: Rs. 799(21% OFF)
+            - listitem [ref=e972]:
+              - link "M Men Style Stainless Steel Men Key chain Rs. 799" [ref=e973] [cursor=pointer]:
+                - /url: /key-chain/m+men+style/m-men-style-men-stainless-steel-textured-key-chain/38825096/buy
+                - generic [ref=e976]:
+                  - paragraph [ref=e977]: M Men Style
+                  - paragraph [ref=e978]: Stainless Steel Men Key chain
+                  - generic [ref=e979]: Rs. 799
+            - listitem [ref=e983]:
+              - link "4.4 Van Heusen Innerwear Sports Lounge T-Shirt Rs. 899" [ref=e984] [cursor=pointer]:
+                - /url: /lounge-tshirts/van+heusen+innerwear/van-heusen-men-running-regular-fit-crew-neck-breathable-microfiber-lounge-t-shirt/11492178/buy
+                - generic [ref=e985]:
+                  - generic [ref=e987]: "4.4"
+                  - generic [ref=e990]:
+                    - paragraph [ref=e991]: Van Heusen Innerwear
+                    - paragraph [ref=e992]: Sports Lounge T-Shirt
+                    - generic [ref=e993]: Rs. 899
+            - listitem [ref=e997]:
+              - link "SKY HARBOAR Cotton Printed Innerwear Vests Rs. 316Rs. 1199(74% OFF)" [ref=e998] [cursor=pointer]:
+                - /url: /innerwear-vests/sky+harboar/sky-harboar-printed-cotton-gym-vest/43485933/buy
+                - generic [ref=e1001]:
+                  - paragraph [ref=e1002]: SKY HARBOAR
+                  - paragraph [ref=e1003]: Cotton Printed Innerwear Vests
+                  - generic [ref=e1004]:
+                    - generic [ref=e1005]: Rs. 316
+                    - text: Rs. 1199(74% OFF)
+            - listitem [ref=e1006]:
+              - link "LERIYA FASHION Men Cotton Trousers Rs. 1820Rs. 3999(54% OFF)" [ref=e1007] [cursor=pointer]:
+                - /url: /trousers/leriya+fashion/leriya-fashion-men-smart-easy-wash-cargos-trousers/44301192/buy
+                - generic [ref=e1010]:
+                  - paragraph [ref=e1011]: LERIYA FASHION
+                  - paragraph [ref=e1012]: Men Cotton Trousers
+                  - generic [ref=e1013]:
+                    - generic [ref=e1014]: Rs. 1820
+                    - text: Rs. 3999(54% OFF)
+            - listitem [ref=e1015]:
+              - link "4.4 U.S. Polo Assn. Pure Cotton Lounge Tshirt Rs. 679Rs. 849(20% OFF)" [ref=e1016] [cursor=pointer]:
+                - /url: /lounge-tshirts/u.s.+polo+assn./us-polo-assn-men-pure-cotton-round-neck-moisture-wicking-lounge-tshirt/36468841/buy
+                - generic [ref=e1017]:
+                  - generic [ref=e1019]: "4.4"
+                  - generic [ref=e1022]:
+                    - paragraph [ref=e1023]: U.S. Polo Assn.
+                    - paragraph [ref=e1024]: Pure Cotton Lounge Tshirt
+                    - generic [ref=e1025]:
+                      - generic [ref=e1026]: Rs. 679
+                      - text: Rs. 849(20% OFF)
+            - listitem [ref=e1027]:
+              - link "4.2 LUX NITRO Men Cotton Lounge Tshirts Rs. 227Rs. 349(35% OFF)" [ref=e1028] [cursor=pointer]:
+                - /url: /lounge-tshirts/lux+nitro/lux-nitro-men-cotton-round-neck-short-sleeves-lounge-t-shirt/38980274/buy
+                - generic [ref=e1029]:
+                  - generic [ref=e1031]: "4.2"
+                  - generic [ref=e1034]:
+                    - paragraph [ref=e1035]: LUX NITRO
+                    - paragraph [ref=e1036]: Men Cotton Lounge Tshirts
+                    - generic [ref=e1037]:
+                      - generic [ref=e1038]: Rs. 227
+                      - text: Rs. 349(35% OFF)
+            - listitem [ref=e1039]:
+              - link "Moda Rapido Men Trousers Rs. 726Rs. 3198(77% OFF)" [ref=e1040] [cursor=pointer]:
+                - /url: /trousers/moda+rapido/moda-rapido-men-trousers/39733009/buy
+                - generic [ref=e1043]:
+                  - paragraph [ref=e1044]: Moda Rapido
+                  - paragraph [ref=e1045]: Men Trousers
+                  - generic [ref=e1046]:
+                    - generic [ref=e1047]: Rs. 726
+                    - text: Rs. 3198(77% OFF)
+            - listitem [ref=e1048]:
+              - link "Minus One Men Cotton Shorts Rs. 899Rs. 2199(59% OFF)" [ref=e1049] [cursor=pointer]:
+                - /url: /shorts/minus+one/minus-one-men-mid-rise-cotton-shorts/33765336/buy
+                - generic [ref=e1052]:
+                  - paragraph [ref=e1053]: Minus One
+                  - paragraph [ref=e1054]: Men Cotton Shorts
+                  - generic [ref=e1055]:
+                    - generic [ref=e1056]: Rs. 899
+                    - text: Rs. 2199(59% OFF)
+            - listitem [ref=e1057]:
+              - link "4.2 XYXX Lounge Tshirts Rs. 429Rs. 449(4% OFF)" [ref=e1058] [cursor=pointer]:
+                - /url: /lounge-tshirts/xyxx/xyxx-pace-ultra-breezy-super-combed-cotton-solid-crew-neck-t-shirt/32463260/buy
+                - generic [ref=e1059]:
+                  - generic [ref=e1061]: "4.2"
+                  - generic [ref=e1064]:
+                    - paragraph [ref=e1065]: XYXX
+                    - paragraph [ref=e1066]: Lounge Tshirts
+                    - generic [ref=e1067]:
+                      - generic [ref=e1068]: Rs. 429
+                      - text: Rs. 449(4% OFF)
+            - listitem [ref=e1069]:
+              - link "3.9 Pepe Jeans Men Lounge Tshirt Rs. 674Rs. 1499(55% OFF)" [ref=e1070] [cursor=pointer]:
+                - /url: /lounge-tshirts/pepe+jeans/pepe-jeans-men-lounge-tshirt/33353184/buy
+                - generic [ref=e1071]:
+                  - generic [ref=e1073]: "3.9"
+                  - generic [ref=e1076]:
+                    - paragraph [ref=e1077]: Pepe Jeans
+                    - paragraph [ref=e1078]: Men Lounge Tshirt
+                    - generic [ref=e1079]:
+                      - generic [ref=e1080]: Rs. 674
+                      - text: Rs. 1499(55% OFF)
+  - contentinfo [ref=e1084]:
+    - generic [ref=e1085]:
+      - generic [ref=e1086]:
+        - generic [ref=e1087]:
+          - paragraph [ref=e1088]:
+            - link "ONLINE SHOPPING" [ref=e1089] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=e1090] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=e1091] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=e1092] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=e1093] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=e1094] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=e1095] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=e1096] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=e1097] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=e1098]: USEFUL LINKS
+          - link "Blog" [ref=e1099] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=e1100] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=e1101] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=e1102] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=e1103] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=e1104] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=e1105] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=e1106]:
+          - paragraph [ref=e1107]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=e1108] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=e1109] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=e1110] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=e1111] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=e1112] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=e1113] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=e1114] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Privacy policy" [ref=e1115] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=e1116] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=e1117] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=e1118]:
+          - paragraph [ref=e1119]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=e1120]: KEEP IN TOUCH
+          - link [ref=e1121] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=e1123]:
+          - generic [ref=e1127]:
+            - strong [ref=e1128]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=e1132]:
+            - strong [ref=e1133]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=e1135]:
+        - separator [ref=e1136]
+        - generic [ref=e1137]: POPULAR SEARCHES
+        - generic [ref=e1138]:
+          - link "Kurta Pajama |" [ref=e1139] [cursor=pointer]:
+            - /url: /kurta-pyjama
+          - link "Leather Jackets |" [ref=e1140] [cursor=pointer]:
+            - /url: /leather-jackets
+          - link "Sherwani |" [ref=e1141] [cursor=pointer]:
+            - /url: /sherwani
+          - link "Shirts |" [ref=e1142] [cursor=pointer]:
+            - /url: /shirts
+          - link "T-Shirts |" [ref=e1143] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Waistcoat |" [ref=e1144] [cursor=pointer]:
+            - /url: /waistcoat
+          - link "Photo Frames |" [ref=e1145] [cursor=pointer]:
+            - /url: /photo-frames
+          - link "Denim shirts |" [ref=e1146] [cursor=pointer]:
+            - /url: /denim-shirts
+          - link "Blazers |" [ref=e1147] [cursor=pointer]:
+            - /url: /blazers
+          - link "Mirror |" [ref=e1148] [cursor=pointer]:
+            - /url: /mirrors
+          - link "Bags |" [ref=e1149] [cursor=pointer]:
+            - /url: /bags
+          - link "Jackets |" [ref=e1150] [cursor=pointer]:
+            - /url: /jackets
+          - link "Blouse Designs |" [ref=e1151] [cursor=pointer]:
+            - /url: /saree-blouse
+          - link "Crop Tops |" [ref=e1152] [cursor=pointer]:
+            - /url: /crop-tops
+          - link "Mysore Silk Saree |" [ref=e1153] [cursor=pointer]:
+            - /url: /mysore-silk-saree
+          - link "Kids Lehenga |" [ref=e1154] [cursor=pointer]:
+            - /url: /kids-lehenga-choli
+          - link "Suit Design |" [ref=e1155] [cursor=pointer]:
+            - /url: /salwar-suit
+          - link "Lehenga |" [ref=e1156] [cursor=pointer]:
+            - /url: /lehengas
+          - link "Girls Dungarees |" [ref=e1157] [cursor=pointer]:
+            - /url: /girls-dungarees
+          - link "Top for Girl |" [ref=e1158] [cursor=pointer]:
+            - /url: /girls-tops
+          - link "Lingerie |" [ref=e1159] [cursor=pointer]:
+            - /url: /lingerie
+          - link "Gowns |" [ref=e1160] [cursor=pointer]:
+            - /url: /gown
+          - link "Saree |" [ref=e1161] [cursor=pointer]:
+            - /url: /saree
+          - link "Kids Ethnic Wear |" [ref=e1162] [cursor=pointer]:
+            - /url: /kids-ethnic-wear
+          - link "Sweaters |" [ref=e1163] [cursor=pointer]:
+            - /url: /sweaters
+          - link "Boys Games |" [ref=e1164] [cursor=pointer]:
+            - /url: /boys-games
+          - link "Barbie Doll |" [ref=e1165] [cursor=pointer]:
+            - /url: /barbie-doll
+          - link "Shoes For Men |" [ref=e1166] [cursor=pointer]:
+            - /url: /men-shoes
+          - link "Cricket Shoes |" [ref=e1167] [cursor=pointer]:
+            - /url: /cricket-shoes
+          - link "Lipstick |" [ref=e1168] [cursor=pointer]:
+            - /url: /lipstick
+          - link "Make Up Kit |" [ref=e1169] [cursor=pointer]:
+            - /url: /makeup-kit
+          - link "Fastrack Watches |" [ref=e1170] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Casual Shoes |" [ref=e1171] [cursor=pointer]:
+            - /url: /casual-shoes
+          - link "Online Shopping |" [ref=e1172] [cursor=pointer]:
+            - /url: /
+          - link "Dresses |" [ref=e1173] [cursor=pointer]:
+            - /url: /dresses
+          - link "Babydolls |" [ref=e1174] [cursor=pointer]:
+            - /url: /babydoll
+          - link "Eye Makeup |" [ref=e1175] [cursor=pointer]:
+            - /url: /eye-makeup
+          - link "Car Games |" [ref=e1176] [cursor=pointer]:
+            - /url: /car-games
+          - link "Nike Shoes |" [ref=e1177] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Puma |" [ref=e1178] [cursor=pointer]:
+            - /url: /puma
+          - link "United Colors of Benetton |" [ref=e1179] [cursor=pointer]:
+            - /url: /united-colors-of-benetton
+          - link "Fastrack |" [ref=e1180] [cursor=pointer]:
+            - /url: /fastrack
+          - link "Watches |" [ref=e1181] [cursor=pointer]:
+            - /url: /watches
+          - link "Backpacks |" [ref=e1182] [cursor=pointer]:
+            - /url: /backpacks
+          - link "Men Kurtas |" [ref=e1183] [cursor=pointer]:
+            - /url: /men-kurtas
+          - link "Titan Watches" [ref=e1184] [cursor=pointer]:
+            - /url: /titan-watches
+      - generic [ref=e1185]:
+        - generic [ref=e1186]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=e1187] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=e1188]: © 2026 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=e1190] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+  - generic: New

@@ -1,0 +1,503 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e13]:
+    - generic [ref=f1e16]:
+      - generic [ref=f1e18]:
+        - generic [ref=f1e27]:
+          - generic [ref=f1e29]:
+            - img "Image" [ref=f1e32]
+            - img "Image" [ref=f1e35]
+          - link [ref=f1e37] [cursor=pointer]:
+            - /url: /flights-travel-uhp-at-store?marketplace=FKT
+            - img "Image" [ref=f1e40]
+            - img "Image" [ref=f1e43]
+        - generic [ref=f1e53]:
+          - generic [ref=f1e54]: Location not set
+          - generic [ref=f1e59]: Select delivery location
+      - banner [ref=f1e70]:
+        - generic [ref=f1e74]:
+          - button "Search for Products, Brands and More" [ref=f1e75] [cursor=pointer]:
+            - img "Search Icon" [ref=f1e76]
+          - textbox "Search for Products, Brands and More" [ref=f1e80]
+        - generic [ref=f1e81]:
+          - generic [ref=f1e86]:
+            - link "Login" [ref=f1e87] [cursor=pointer]:
+              - /url: /account/login?ret=/
+              - img "Login" [ref=f1e88]
+            - img "Chevron" [ref=f1e90]
+          - generic [ref=f1e95]:
+            - link "More" [ref=f1e96] [cursor=pointer]:
+              - /url: "#"
+            - img "Chevron" [ref=f1e98]
+          - link "Cart Cart" [ref=f1e101] [cursor=pointer]:
+            - /url: /viewcart?marketplace=FLIPKART
+            - img "Cart" [ref=f1e102]
+            - generic [ref=f1e103]: Cart
+      - generic [ref=f1e105]:
+        - link "For You" [ref=f1e110] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+        - link "Fashion" [ref=f1e121] [cursor=pointer]:
+          - /url: /ss-26-base-inline-at-store
+        - link "Mobiles" [ref=f1e132] [cursor=pointer]:
+          - /url: /mobile-phones-store
+        - link "Electronics" [ref=f1e143] [cursor=pointer]:
+          - /url: /new-elec-clp-march-at-store
+        - link "Beauty" [ref=f1e154] [cursor=pointer]:
+          - /url: /bpc-bau-new-inline-at-store
+        - link "Home" [ref=f1e165] [cursor=pointer]:
+          - /url: /home-kitchen-25-at-store
+        - link "Appliances" [ref=f1e176] [cursor=pointer]:
+          - /url: /tv-and-appliances-inline-ab-at-store
+        - link "Toys, baby.." [ref=f1e187] [cursor=pointer]:
+          - /url: /toysbc-new26-inline-at-store
+        - link "Food & Health" [ref=f1e198] [cursor=pointer]:
+          - /url: /fnhc-2025-new-at-store
+        - link "Auto Accessories" [ref=f1e209] [cursor=pointer]:
+          - /url: /aa-2025-new-at-store
+        - link "Sports & Fitness" [ref=f1e220] [cursor=pointer]:
+          - /url: /sf-inline-2025-at-store
+        - link "Furniture" [ref=f1e231] [cursor=pointer]:
+          - /url: /india-ka-furniture-studio-inlines-at-store
+        - link "Books & Media" [ref=f1e242] [cursor=pointer]:
+          - /url: /booksmedia-2025-at-store
+        - link "2 Wheelers" [ref=f1e253] [cursor=pointer]:
+          - /url: /twowheelers-at-store
+    - generic [ref=f1e267]:
+      - generic [ref=f1e280]:
+        - link [ref=f1e286] [cursor=pointer]:
+          - /url: /independence-day-sale-store?param=09823&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiSUFEIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D&nnc=BURNPKZF94N2_IAD
+          - img "Image" [ref=f1e294]
+        - link [ref=f1e300] [cursor=pointer]:
+          - /url: /samsung-galaxy-f70%20pro-green-128-gb/p/itm294cbb65839e6?pid=MOBHZ8YSHHX6C4KX&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=JVSQTP6Y2CYV_AD
+          - img "Image" [ref=f1e303]
+        - link [ref=f1e309] [cursor=pointer]:
+          - /url: /vivo-t5x-5g-fusion-red-128-gb/p/itm7da8aa253e72b?pid=MOBHPGHCZ9HCTCHK&marketplace=FLIPKART&lid&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=AKJOIBUP9A4X_AD
+          - img "Image" [ref=f1e312]
+        - link [ref=f1e318] [cursor=pointer]:
+          - /url: /televisions/~cs-qqmkum6k0q/pr?sid=ckf%2Cczl&collection-tab-name=Foxsky+TVs+ADS&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=EH65193KNRA1_AD
+          - img "Image" [ref=f1e321]
+        - link [ref=f1e327] [cursor=pointer]:
+          - /url: /ai-nova-2-pro-5g-black-128-gb/p/itmacb10a3dd51c6?pid=MOBHZ8ZM8BUGCJDQ&lid=LSTMOBHZ8ZM8BUGCJDQGHBPRS&marketplace=FLIPKART&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=GIO737N02T81_AD
+          - img "Image" [ref=f1e330]
+        - link [ref=f1e336] [cursor=pointer]:
+          - /url: /samsung-galaxy-s25-5g-navy-128-gb/p/itm7005add910e59?pid=MOBHB4H6DBJZMNAH&lid=LSTMOBHB4H6DBJZMNAHQRMAAE&marketplace=FLIPKART&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=8HTG48X17Z0C_AD
+          - img "Image" [ref=f1e339]
+        - link [ref=f1e345] [cursor=pointer]:
+          - /url: /ai-nova-2-5g-black-64-gb/p/itme6e69f9ec9956?pid=MOBHKHPYYA5KZSYP&lid=LSTMOBHKHPYYA5KZSYPYMPP3T&marketplace=FLIPKART&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=0ROTYEIWJDH6_AD
+          - img "Image" [ref=f1e348]
+        - link [ref=f1e354] [cursor=pointer]:
+          - /url: /poco-x8-pro-green-256-gb/p/itme72bf861a71d4?pid=MOBHMGG5ME9NGD5C&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=C54D52N47JRZ_AD
+          - img "Image" [ref=f1e357]
+        - link [ref=f1e363] [cursor=pointer]:
+          - /url: /6bo/b5g/~cs-h10d2ickq0/pr?sid=6bo%2Cb5g&collection-tab-name=Laptops&sort=price_asc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=XG8WOPSKUH20_AD
+          - img "Image" [ref=f1e366]
+      - generic [ref=f1e386]:
+        - generic [ref=f1e390]:
+          - img "Image" [ref=f1e393]
+          - generic [ref=f1e395]:
+            - generic [ref=f1e396]: Trending Gadgets & Appliances
+            - link [ref=f1e398] [cursor=pointer]:
+              - /url: /offers-list/recommended-for-you?screen=dynamic&pk=contentTags%3DGCD_THEME_1~marketplace%3DFLIPKART~widgetType%3DdealCardV3~contentType%3DpersonalisedRecommendation%2FC5&marketplace=FLIPKART
+        - generic [ref=f1e405]:
+          - link "Image True Wireless Min. 50% Off" [ref=f1e410] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-6ef68bc8d283b86730515a8f2c87ff23/pr?sid=0pm,fcn,821,a7x,2si&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e420]
+            - generic [ref=f1e423]:
+              - generic [ref=f1e424]: True Wireless
+              - generic [ref=f1e425]: Min. 50% Off
+          - link "Image Trimmers Min. 50% Off" [ref=f1e430] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-fcd986f0a357ac4dbc7f91b70631e4b1/pr?sid=zlw,79s,by3&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e440]
+            - generic [ref=f1e443]:
+              - generic [ref=f1e444]: Trimmers
+              - generic [ref=f1e445]: Min. 50% Off
+          - link "Image Power Banks Min. 50% Off" [ref=f1e450] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-5447acab9094df30966ed1ae80389723/pr?sid=tyy,4mr,fu6&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e460]
+            - generic [ref=f1e463]:
+              - generic [ref=f1e464]: Power Banks
+              - generic [ref=f1e465]: Min. 50% Off
+          - link "Image Smart Watches Min. 40% Off" [ref=f1e470] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-21e789349087c946d1b57cb0a6372ff1/pr?sid=ajy,buh&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e480]
+            - generic [ref=f1e483]:
+              - generic [ref=f1e484]: Smart Watches
+              - generic [ref=f1e485]: Min. 40% Off
+      - generic [ref=f1e495]:
+        - generic [ref=f1e499]:
+          - img "Image" [ref=f1e502]
+          - generic [ref=f1e503]: Interesting finds
+        - generic [ref=f1e509]:
+          - link "Image boAt, realme, Mivi & more Min 50% Off" [ref=f1e514] [cursor=pointer]:
+            - /url: /audio-video/pr?sid=0pm&p%5B%5D=facets.discount_range_v1%255B%255D%3D50%2525%2Bor%2Bmore&hpid=w2BGimYwATZXfn_vEkn1oap7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJNaW4gNTAlIE9mZiJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IkFDQ0ZaOTVNNUpUWlFIM0YiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJCZXN0IE9mIEhlYWRwaG9uZXMgJiBTcGVha2VycyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+            - img "Image" [ref=f1e524]
+            - generic [ref=f1e527]:
+              - generic [ref=f1e528]: boAt, realme, Mivi & more
+              - generic [ref=f1e529]: Min 50% Off
+          - link "Image In Focus Now Special offer" [ref=f1e534] [cursor=pointer]:
+            - /url: /all/~cs-5f3ccda9d37be26cc3888ce30780c837/pr?sid=0pm%2Cfcn&marketplace=FLIPKART&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJTcGVjaWFsIG9mZmVyIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiSGVhZHNldCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IkFDQ0hZMkpOUUM2RUVHV1YiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19
+            - img "Image" [ref=f1e544]
+            - generic [ref=f1e547]:
+              - generic [ref=f1e548]: In Focus Now
+              - generic [ref=f1e549]: Special offer
+          - link "Image Deal of the day From ₹99" [ref=f1e554] [cursor=pointer]:
+            - /url: /watches/wrist-watches/pr?sid=r18%2Cf13&p%5B%5D=facets.brand%255B%255D%3DShocknshop&p%5B%5D=facets.brand%255B%255D%3DCurren&p%5B%5D=facets.brand%255B%255D%3DWristy&p%5B%5D=facets.brand%255B%255D%3DFOGG&p%5B%5D=facets.brand%255B%255D%3DCHARLIEKEEN&p%5B%5D=facets.brand%255B%255D%3DLOUIS%2BDEVIN&p%5B%5D=facets.brand%255B%255D%3Dluxurit&p%5B%5D=facets.brand%255B%255D%3DLOIS%2BCARON&p%5B%5D=facets.brand%255B%255D%3DANALOGUE&p%5B%5D=facets.brand%255B%255D%3DRUSTET&p%5B%5D=facets.brand%255B%255D%3DAcnos&p%5B%5D=facets.brand%255B%255D%3DIIK%2BCollection&p%5B%5D=facets.brand%255B%255D%3DIIK%2BCollections&p%5B%5D=facets.brand%255B%255D%3DPROVOGUE&p%5B%5D=facets.brand%255B%255D%3DMATRIX&p%5B%5D=facets.brand%255B%255D%3DTime%2BMatrix&p%5B%5D=facets.brand%255B%255D%3DKILLER&p%5B%5D=facets.brand%255B%255D%3DPIRASO&p%5B%5D=facets.brand%255B%255D%3DEDDY%2BHAGER&p%5B%5D=facets.brand%255B%255D%3DLIMESTONE&p%5B%5D=facets.brand%255B%255D%3DLORENZ&p%5B%5D=facets.brand%255B%255D%3DSKMEI&p%5B%5D=facets.brand%255B%255D%3DTIMEWEAR&p%5B%5D=facets.brand%255B%255D%3DCasado&p%5B%5D=facets.brand%255B%255D%3DMETRONAUT&p%5B%5D=facets.brand%255B%255D%3DM7%2BBy%2BMetronaut&p%5B%5D=facets.brand%255B%255D%3DABREXO&p%5B%5D=facets.brand%255B%255D%3DSeptem&p%5B%5D=facets.brand%255B%255D%3DNAVlFORCE&p%5B%5D=facets.brand%255B%255D%3DNAVIFORCE&p%5B%5D=facets.brand%255B%255D%3DOVERFLY&p%5B%5D=facets.brand%255B%255D%3DNIBOSI&p%5B%5D=facets.brand%255B%255D%3DV2A&p%5B%5D=facets.brand%255B%255D%3DAlix&p%5B%5D=facets.brand%255B%255D%3DKitcone&p%5B%5D=facets.brand%255B%255D%3DLongbo&p%5B%5D=facets.brand%255B%255D%3DBruno%2BMilano&p%5B%5D=facets.brand%255B%255D%3DBENYAR&p%5B%5D=facets.brand%255B%255D%3DSylvi&p%5B%5D=facets.brand%255B%255D%3DBenling&p%5B%5D=facets.brand%255B%255D%3DOLEVS&p%5B%5D=facets.brand%255B%255D%3DYHMEI&p%5B%5D=facets.ideal_for%255B%255D%3DMen&p%5B%5D=facets.price_range.from%3D99&p%5B%5D=facets.price_range.to%3DMax&param=67878&hpid=I5DjM8Fgo4WWx8tvypbgQqp7_Hsxr70nj65vMAAFKlc%3D&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTk5Il0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiV0FUSDJGVVpCR0hXRENGWSIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIk1lbiBXYXRjaCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX19fX0%3D
+            - img "Image" [ref=f1e564]
+            - generic [ref=f1e567]:
+              - generic [ref=f1e568]: Deal of the day
+              - generic [ref=f1e569]: From ₹99
+          - link "Image Bestsellers Special offer" [ref=f1e574] [cursor=pointer]:
+            - /url: /all/~cs-4018ec197f9015c1bcdc30c9b25ced82/pr?sid=clo%2Cqfl%2Cwp7%2Czpk&marketplace=FLIPKART&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJTcGVjaWFsIG9mZmVyIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiTWVuJ3MgVmVzdHMiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJWRVNIRlpZOUNHR1U2WkRaIiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D
+            - img "Image" [ref=f1e584]
+            - generic [ref=f1e587]:
+              - generic [ref=f1e588]: Bestsellers
+              - generic [ref=f1e589]: Special offer
+      - generic [ref=f1e599]:
+        - generic [ref=f1e603]:
+          - img "Image" [ref=f1e606]
+          - generic [ref=f1e607]: Trends you may like
+        - generic [ref=f1e613]:
+          - link "Image Stackable" [ref=f1e619] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-16cc581a466daadafdfc0b3aa8710111/pr?sid=mcr&marketplace=FLIPKART
+            - generic [ref=f1e620]:
+              - img "Image" [ref=f1e628]
+              - generic [ref=f1e631]: Stackable
+          - link "Image HealthyCooking" [ref=f1e640] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-10737f81f6b78c72d550cd8a9c9ba8bf/pr?sid=upp&marketplace=FLIPKART
+            - generic [ref=f1e641]:
+              - img "Image" [ref=f1e649]
+              - generic [ref=f1e652]: HealthyCooking
+          - link "Image Ruffles" [ref=f1e661] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-dd94fb495e672835d04ad940bdb92e87/pr?sid=clo,odx,maj,zc1&marketplace=FLIPKART
+            - generic [ref=f1e662]:
+              - img "Image" [ref=f1e670]
+              - generic [ref=f1e673]: Ruffles
+          - link "Image Oversized" [ref=f1e682] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-47a6eb23c7a62a1feb34dd7eaae03e9a/pr?sid=clo,ash,axc,mmk,kp7&marketplace=FLIPKART
+            - generic [ref=f1e683]:
+              - img "Image" [ref=f1e691]
+              - generic [ref=f1e694]: Oversized
+      - generic [ref=f1e707]:
+        - generic [ref=f1e711]:
+          - img "Image" [ref=f1e714]
+          - generic [ref=f1e716]:
+            - generic [ref=f1e717]: Fashion's Top Deals
+            - link [ref=f1e719] [cursor=pointer]:
+              - /url: /offers-list/recommended-for-you?screen=dynamic&pk=contentTags%3DGCD_THEME_3~marketplace%3DFLIPKART~widgetType%3DdealCardV3~contentType%3DpersonalisedRecommendation%2FC5&marketplace=FLIPKART
+        - generic [ref=f1e726]:
+          - link "Image Men’s Sports Shoes Min. 70% Off" [ref=f1e731] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-6f5af2c6fd4068ce713d184f1481cd2b/pr?sid=osp,cil,1cu&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e741]
+            - generic [ref=f1e744]:
+              - generic [ref=f1e745]: Men’s Sports Shoes
+              - generic [ref=f1e746]: Min. 70% Off
+          - link "Image Men’s Slippers & Flip Flops Min. 70% Off" [ref=f1e751] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-79e42ad52149a075d0a3b31f35294baa/pr?sid=osp,cil,e1r&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e761]
+            - generic [ref=f1e764]:
+              - generic [ref=f1e765]: Men’s Slippers & Flip Flops
+              - generic [ref=f1e766]: Min. 70% Off
+          - link "Image Men’s Sandals & Floaters Min. 70% Off" [ref=f1e771] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-7a04c87a03d025d968662615918edf2d/pr?sid=osp,cil,e83&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e781]
+            - generic [ref=f1e784]:
+              - generic [ref=f1e785]: Men’s Sandals & Floaters
+              - generic [ref=f1e786]: Min. 70% Off
+          - link "Image Men’s Formal Shoes Min. 70% Off" [ref=f1e791] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-c38e7d24232a449b9b96e483fb33f5d1/pr?sid=osp,cil,ssb&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e801]
+            - generic [ref=f1e804]:
+              - generic [ref=f1e805]: Men’s Formal Shoes
+              - generic [ref=f1e806]: Min. 70% Off
+      - generic [ref=f1e816]:
+        - generic [ref=f1e820]:
+          - img "Image" [ref=f1e823]
+          - generic [ref=f1e824]: Top deals on tech
+        - generic [ref=f1e832]:
+          - link [ref=f1e837] [cursor=pointer]:
+            - /url: /audio-video/headset/earphones/pr?sid=0pm%2Cfcn%2C821&p%5B%5D=facets.price_range.from%3D699&p%5B%5D=facets.price_range.to%3DMax&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove
+            - img "Image" [ref=f1e840]
+          - link [ref=f1e845] [cursor=pointer]:
+            - /url: /motorola-edge-70-fusion-snapdragon-pantone-country-air-128-gb/p/itm35e1629da7123?pid=MOBHN973BZYNQ9XZ&param=39921
+            - img "Image" [ref=f1e848]
+          - link [ref=f1e853] [cursor=pointer]:
+            - /url: /wearable-smart-devices/smart-watches/pr?sid=ajy%2Cbuh&marketplace=FLIPKART&p%5B%5D=facets.brand%255B%255D%3DGOBOULT&p%5B%5D=facets.availability%255B%255D%3DExclude%2BOut%2Bof%2BStock&sort=price_asc&param=710
+            - img "Image" [ref=f1e856]
+          - link [ref=f1e861] [cursor=pointer]:
+            - /url: /realme-p4x-5g-matte-silver-128-gb/p/itm575b1540859e4?pid=MOBHN7A8H9WAG4PD&param=5678
+            - img "Image" [ref=f1e864]
+          - link [ref=f1e869] [cursor=pointer]:
+            - /url: /refrigerators/~cs-nh20bfwi7b/pr?sid=j9e%2Cabm%2Chzg&collection-tab-name=Frost%20Free%20and%20SBS&pageCriteria=default
+            - img "Image" [ref=f1e872]
+          - link [ref=f1e877] [cursor=pointer]:
+            - /url: /wearable-smart-devices/smart-watches/pr?sid=ajy%2Cbuh&marketplace=FLIPKART&p%5B%5D=facets.brand%255B%255D%3DboAt&sort=price_asc&p%5B%5D=facets.availability%255B%255D%3DExclude%2BOut%2Bof%2BStock&param=7891
+            - img "Image" [ref=f1e880]
+          - link [ref=f1e885] [cursor=pointer]:
+            - /url: /realme-p4-lite-5g-mosaic-green-64-gb/p/itm90c243961f214?pid=MOBHN7A8SZ7F9C7T&param=5678
+            - img "Image" [ref=f1e888]
+          - link [ref=f1e893] [cursor=pointer]:
+            - /url: /vacuum-cleaners/~cs-97y1lf5se4/pr?sid=j9e%2Cabm%2Cul2&sort=price_asc&p[]=facets.price_range.from%3D4299&p[]=facets.price_range.to%3DMax
+            - img "Image" [ref=f1e896]
+          - link [ref=f1e901] [cursor=pointer]:
+            - /url: /6bo/b5g/~cs-l9sn6y4wnz/pr?sid=6bo,b5g&collection-tab-name=Expertbook+P3+&sort=price_asc&PARAM=2763
+            - img "Image" [ref=f1e904]
+      - generic [ref=f1e916]:
+        - generic [ref=f1e917]: In The Spotlight
+        - generic [ref=f1e924]:
+          - link [ref=f1e929] [cursor=pointer]:
+            - /url: /snapdragon-days-2025-store?ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=HTZ9VL4JDX2G_AD
+            - img "Image" [ref=f1e932]
+          - link [ref=f1e937] [cursor=pointer]:
+            - /url: /laptops/~cs-27zeivpbaj/pr?sid=6bo%2Cb5g&collection-tab-name=Laptop&sort=price_asc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=7Y4ZENNZ5DTX_AD
+            - img "Image" [ref=f1e940]
+          - link [ref=f1e945] [cursor=pointer]:
+            - /url: /boltt-smartphone-new-launch-store?ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=24DPV822TYWP_AD
+            - img "Image" [ref=f1e948]
+          - link [ref=f1e953] [cursor=pointer]:
+            - /url: /0pm/~cs-dn7taatq0d/pr?sid=0pm&collection-tab-name=Speakers+Starting+from+849&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=S9ZFJPK9ATM1_AD
+            - img "Image" [ref=f1e956]
+          - link [ref=f1e961] [cursor=pointer]:
+            - /url: /food-nutrition/~gourmet-foods-/pr?sid=7jv&p%5B%5D=facets.brand%255B%255D%3DManna&p%5B%5D=facets.fulfilled_by%255B%255D%3DF-Assured&sort=recency_desc&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=UB9VM68TZJ8P_AD
+            - img "Image" [ref=f1e964]
+          - link [ref=f1e969] [cursor=pointer]:
+            - /url: /beauty-and-grooming/pr?sid=g9b&p%5B%5D=facets.brand%255B%255D%3DTHE%2BMAN%2BCOMPANY&sort=recency_desc&Param=34567&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=83BIM2XT8NXB_AD
+            - img "Image" [ref=f1e972]
+          - link [ref=f1e977] [cursor=pointer]:
+            - /url: /hmd-vibe2-5g-nordic-blue-128-gb/p/itm71c3ae6df2a26?pid=MOBHN6XYNGZQCBWB&param=41234&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=LDHO9JHUOA7C_AD
+            - img "Image" [ref=f1e980]
+          - link [ref=f1e985] [cursor=pointer]:
+            - /url: /realme-p4-5g-steel-grey-128-gb/p/itmf836e6de035a5?pid=MOBHJHSHMQDGQSAD&param=41201&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=SLADUCZSZV48_AD
+            - img "Image" [ref=f1e988]
+          - link [ref=f1e993] [cursor=pointer]:
+            - /url: /realme-p4-5g-steel-grey-128-gb/p/itmf836e6de035a5?pid=MOBHN7A8HYC9BPAU&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=I2EZ7DBW46U3_AD
+            - img "Image" [ref=f1e996]
+          - link [ref=f1e1001] [cursor=pointer]:
+            - /url: /0pm/~cs-u7hes8ux7k/pr?sid=0pm&collection-tab-name=Boat_PA&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InNvdXJjZUNvbnRlbnRUeXBlIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6InNvdXJjZUNvbnRlbnRUeXBlIiwiaW5mZXJlbmNlVHlwZSI6IlNDVCIsInZhbHVlIjoiQUQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19&nnc=2YP7XWCKJXV3_AD
+            - img "Image" [ref=f1e1004]
+      - generic [ref=f1e1014]:
+        - generic [ref=f1e1018]:
+          - img "Image" [ref=f1e1021]
+          - generic [ref=f1e1022]: Finest deals of the sale
+        - generic [ref=f1e1030]:
+          - link [ref=f1e1035] [cursor=pointer]:
+            - /url: /6bo/b5g/~cs-1q9431vtth/pr?sid=6bo,b5g&collection-tab-name=Laptops&sort=price_asc
+            - img "Image" [ref=f1e1038]
+          - link [ref=f1e1043] [cursor=pointer]:
+            - /url: /televisions/~cs-zqnqbq4gs6/pr?sid=ckf%2Cczl&collection-tab-name=Top+TVs&pageCriteria=default&sort=popularity
+            - img "Image" [ref=f1e1046]
+          - link [ref=f1e1051] [cursor=pointer]:
+            - /url: /samsung-galaxy-f70-pro-5g/p/itm37bbb9ed78024?pid=MOBHZ8YSHHX6C4KX&param=43637
+            - img "Image" [ref=f1e1054]
+          - link [ref=f1e1059] [cursor=pointer]:
+            - /url: /mens-footwear/~cs-8lblwb61ol/pr?sid=osp%2Ccil&collection-tab-name=SFW%2065&p[]=facets.brand%255B%255D%3DPUMA&p[]=facets.brand%255B%255D%3DADIDAS&p[]=facets.brand%255B%255D%3DREEBOK&param=4567
+            - img "Image" [ref=f1e1062]
+          - link [ref=f1e1067] [cursor=pointer]:
+            - /url: /beauty-and-grooming/fragrances/~cs-4dpfkkiefm/pr?sid=g9b%2C0yh&p%5B%5D=facets.discount_range_v1%255B%255D%3D50%2525%2Bor%2Bmore&param=6743642
+            - img "Image" [ref=f1e1070]
+          - link [ref=f1e1075] [cursor=pointer]:
+            - /url: /kitchen-cookware-serveware/cookware/pr?sid=upp%2Ctnx&marketplace=FLIPKART&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove
+            - img "Image" [ref=f1e1078]
+          - link [ref=f1e1083] [cursor=pointer]:
+            - /url: /wearable-smart-devices/~cs-nam9as1wjj/pr?sid=ajy&collection-tab-name=GARMIN+Smartwatches&sort=price_asc&p%5B%5D=facets.availability%255B%255D%3DExclude%2BOut%2Bof%2BStock&param=5671
+            - img "Image" [ref=f1e1086]
+          - link [ref=f1e1091] [cursor=pointer]:
+            - /url: /automotive-accessories/~cs-z76n3mcj47/pr?sid=1mt&collection-tab-name=Auto+Accessories&p%5B%5D=facets.price_range.from%3D299&p%5B%5D=facets.price_range.to%3DMax&param=58374
+            - img "Image" [ref=f1e1094]
+      - generic [ref=f1e1106]:
+        - generic [ref=f1e1110]:
+          - img "Image" [ref=f1e1113]
+          - generic [ref=f1e1115]:
+            - generic [ref=f1e1116]: Hair & Skincare Essentials
+            - link [ref=f1e1118] [cursor=pointer]:
+              - /url: /offers-list/recommended-for-you?screen=dynamic&pk=contentTags%3DGCD_THEME_10~marketplace%3DFLIPKART~widgetType%3DdealCardV3~contentType%3DpersonalisedRecommendation%2FC5&marketplace=FLIPKART
+        - generic [ref=f1e1125]:
+          - link "Image Face Wash Min. 50% Off" [ref=f1e1130] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-5ab19791d4f627a2a36b60d5791384ca/pr?sid=g9b,ema,5la,jav&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e1140]
+            - generic [ref=f1e1143]:
+              - generic [ref=f1e1144]: Face Wash
+              - generic [ref=f1e1145]: Min. 50% Off
+          - link "Image Hair Claw Min. 50% Off" [ref=f1e1150] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-597cf2cfc68d911d5f236ca0fa9b8d60/pr?sid=g9b,lcf,bjl,zbu&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e1160]
+            - generic [ref=f1e1163]:
+              - generic [ref=f1e1164]: Hair Claw
+              - generic [ref=f1e1165]: Min. 50% Off
+          - link "Image Hair Oil Min. 50% Off" [ref=f1e1170] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-121af17014a18d5ac2b75291ada07534/pr?sid=g9b,lcf,qqm,fmb&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e1180]
+            - generic [ref=f1e1183]:
+              - generic [ref=f1e1184]: Hair Oil
+              - generic [ref=f1e1185]: Min. 50% Off
+          - link "Image Hair Care Special offer" [ref=f1e1190] [cursor=pointer]:
+            - /url: https://www.flipkart.com/all/~cs-6c400aca822c7452410b18d07ade65f8/pr?sid=g9b,lcf,qqm&marketplace=FLIPKART&restrictLocale=true
+            - img "Image" [ref=f1e1200]
+            - generic [ref=f1e1203]:
+              - generic [ref=f1e1204]: Hair Care
+              - generic [ref=f1e1205]: Special offer
+      - generic [ref=f1e1215]:
+        - generic [ref=f1e1219]:
+          - img "Image" [ref=f1e1222]
+          - generic [ref=f1e1223]: Top deals on everyday living
+        - generic [ref=f1e1231]:
+          - link [ref=f1e1236] [cursor=pointer]:
+            - /url: /kitchen-cookware-serveware/gas-stove-accessories/gas-stoves/pr?sid=upp%2Cd7m%2Cuhm&marketplace=FLIPKART&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&param=234567
+            - img "Image" [ref=f1e1239]
+          - link [ref=f1e1244] [cursor=pointer]:
+            - /url: /mens-footwear/~cs-9ssl02jro6/pr?sid=osp%2Ccil&collection-tab-name=Men%27s%20Footwear&param=567wa
+            - img "Image" [ref=f1e1247]
+          - link [ref=f1e1252] [cursor=pointer]:
+            - /url: /beauty-and-grooming/body-face-skin-care/body-and-face-care/pr?sid=g9b%2Cema%2C5la&p%5B%5D=facets.fulfilled_by%255B%255D%3DF-Assured&p%5B%5D=facets.price_range.from%3DMin&p%5B%5D=facets.price_range.to%3D299&param=3456789
+            - img "Image" [ref=f1e1255]
+          - link [ref=f1e1260] [cursor=pointer]:
+            - /url: /mens-footwear/pr?sid=osp%2Ccil&p[]=facets.price_range.from%3DMin&p[]=facets.price_range.to%3D499&param=8220003&offer=nb:mp:0553487a26,nb:mp:05c94e1a26,nb:mp:06e6730d03
+            - img "Image" [ref=f1e1263]
+          - link [ref=f1e1268] [cursor=pointer]:
+            - /url: /home-furnishing/curtains-accessories/curtains/~cs-eog3ncozh6/pr?sid=jra%2Csl5%2C2va&p%5B%5D=facets.pack_of%255B%255D%3D2&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove
+            - img "Image" [ref=f1e1271]
+          - link [ref=f1e1276] [cursor=pointer]:
+            - /url: /eat/~cs-xit3xfmv78/pr?sid=eat&collection-tab-name=Food+and+Beverages&p%5B%5D=facets.fulfilled_by%255B%255D%3DF-Assured&param=5663
+            - img "Image" [ref=f1e1279]
+          - link [ref=f1e1284] [cursor=pointer]:
+            - /url: /womens-ethnic-sets/~cs-19472y2x1l/pr?sid=clo%2Ccfv%2Citg%2Ctys&collection-tab-name=Trendy+Ethnic+Sets&sort=price_desc&p%5B%5D=facets.discount_range_v1%255B%255D%3D60%2525%2Bor%2Bmore&param=1234
+            - img "Image" [ref=f1e1287]
+          - link [ref=f1e1292] [cursor=pointer]:
+            - /url: /home-improvement/home-utilities-and-organizers/umbrellas/pr?sid=h1m%2Ciee%2Ckjp&marketplace=FLIPKART&p%5B%5D=facets.price_range.from%3D199&p%5B%5D=facets.price_range.to%3DMax&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove
+            - img "Image" [ref=f1e1295]
+          - link [ref=f1e1300] [cursor=pointer]:
+            - /url: /clothing-and-accessories/innerwear-and-swimwear/~cs-f80fesihmf/pr?sid=clo%2Cqfl&collection-tab-name=Bra%2C+Panty%2C+Lingerie+set&param=347267327&p%5B%5D=facets.brand%255B%255D%3DClovia&p%5B%5D=facets.brand%255B%255D%3DZIVAME&p%5B%5D=facets.brand%255B%255D%3DZelocity%2Bby%2BZivame&p%5B%5D=facets.brand%255B%255D%3DRosaline%2BBy%2BZivame&p%5B%5D=facets.discount_range_v1%255B%255D%3D60%2525%2Bor%2Bmore&param=34834834
+            - img "Image" [ref=f1e1303]
+          - link [ref=f1e1308] [cursor=pointer]:
+            - /url: /health-care/health-supplements/milk-drink-mixes/pr?sid=hlc%2Cetg%2Csxm&param=92992&p%5B%5D=facets.discount_range_v1%255B%255D%3D20%2525%2Bor%2Bmore&p%5B%5D=facets.brand%255B%255D%3DHORLICKS&p%5B%5D=facets.brand%255B%255D%3DGritzo&p%5B%5D=facets.brand%255B%255D%3DCOMPLAN&p%5B%5D=facets.brand%255B%255D%3DBournvita&p%5B%5D=facets.brand%255B%255D%3DLite%2BHorlicks&p%5B%5D=facets.brand%255B%255D%3DLittle%2BJoys&p%5B%5D=facets.brand%255B%255D%3DProtinex&p%5B%5D=facets.brand%255B%255D%3DENSURE&p%5B%5D=facets.brand%255B%255D%3DHorlicks%2BWomen%2527s%2BPlus&p%5B%5D=facets.brand%255B%255D%3DHorlicks%2BLite&p%5B%5D=facets.brand%255B%255D%3DBoost&p%5B%5D=facets.brand%255B%255D%3DHorlicks%2BPRO%2BFitness&p%5B%5D=facets.brand%255B%255D%3DBabyOrgano&p%5B%5D=facets.brand%255B%255D%3DAptaGrow&p%5B%5D=facets.brand%255B%255D%3DCadbury&p%5B%5D=facets.brand%255B%255D%3DDexoGrow&p%5B%5D=facets.brand%255B%255D%3DComplan%2BViemax&p%5B%5D=facets.brand%255B%255D%3DGalact&p%5B%5D=facets.brand%255B%255D%3DPediasure&p%5B%5D=facets.brand%255B%255D%3DWellbeing%2BNutrition
+            - img "Image" [ref=f1e1311]
+          - link [ref=f1e1316] [cursor=pointer]:
+            - /url: /furniture/sofas/sofa-sets/pr?sid=wwe%2Cc3z%2Cr0c&p%5B%5D=facets.price_range.from%3D14999&p%5B%5D=facets.price_range.to%3DMax&param=89314
+            - img "Image" [ref=f1e1319]
+          - link [ref=f1e1324] [cursor=pointer]:
+            - /url: /home-decor/stickers-wallpapers/stickers/pr?sid=arb%2Cyod%2Csi0&p%5B%5D=facets.rating%255B%255D%3D3%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.price_range.from%3DMin&p%5B%5D=facets.price_range.to%3D99&PARAM=098743
+            - img "Image" [ref=f1e1327]
+          - link [ref=f1e1332] [cursor=pointer]:
+            - /url: /womens-footwear/~cs-1yjjsy1mp8/pr?sid=osp%2Ciko&collection-tab-name=WF&p[]=facets.brand%255B%255D%3DADIDAS&p[]=facets.brand%255B%255D%3DREEBOK&p[]=facets.brand%255B%255D%3DPUMA&param=5258
+            - img "Image" [ref=f1e1335]
+          - link [ref=f1e1340] [cursor=pointer]:
+            - /url: /beauty-and-grooming/makeup/face-makeup/~cs-sousfs6ryf/pr?sid=g9b%2Cffi%2Cdzu&p%5B%5D=facets.rating%255B%255D%3D4%25E2%2598%2585%2B%2526%2Babove&p%5B%5D=facets.price_range.from%3DMin&p%5B%5D=facets.price_range.to%3D349&param=54345676
+            - img "Image" [ref=f1e1343]
+          - link [ref=f1e1348] [cursor=pointer]:
+            - /url: /furniture/~cs-mehp8pgo21/pr?sid=wwe&collection-tab-name=Flash%20deals&param=56294
+            - img "Image" [ref=f1e1351]
+      - generic [ref=f1e1355]: Hang on, loading content
+      - generic [ref=f1e1369]:
+        - generic [ref=f1e1370]: Flipkart - Your go-to place for Online Shopping
+        - generic [ref=f1e1371]: +
+      - contentinfo [ref=f1e1372]:
+        - generic [ref=f1e1374]:
+          - generic [ref=f1e1375]:
+            - generic [ref=f1e1376]:
+              - generic [ref=f1e1377]: ABOUT
+              - link "Contact Us" [ref=f1e1378] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+              - link "About Us" [ref=f1e1379] [cursor=pointer]:
+                - /url: https://corporate.flipkart.net/corporate-home
+              - link "Careers" [ref=f1e1380] [cursor=pointer]:
+                - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+              - link "Flipkart Stories" [ref=f1e1381] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+              - link "Press" [ref=f1e1382] [cursor=pointer]:
+                - /url: http://stories.flipkart.com/category/top-stories/news/
+              - link "Corporate Information" [ref=f1e1383] [cursor=pointer]:
+                - /url: /corporate-information
+            - generic [ref=f1e1384]:
+              - generic [ref=f1e1385]: GROUP COMPANIES
+              - link "Myntra" [ref=f1e1386] [cursor=pointer]:
+                - /url: https://www.myntra.com/
+              - link "Cleartrip" [ref=f1e1387] [cursor=pointer]:
+                - /url: https://www.cleartrip.com/
+              - link "Shopsy" [ref=f1e1388] [cursor=pointer]:
+                - /url: https://www.shopsy.in
+            - generic [ref=f1e1389]:
+              - generic [ref=f1e1390]: HELP
+              - link "Payments" [ref=f1e1391] [cursor=pointer]:
+                - /url: /pages/payments
+              - link "Shipping" [ref=f1e1392] [cursor=pointer]:
+                - /url: /pages/shipping
+              - link "Cancellation & Returns" [ref=f1e1393] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+              - link "FAQ" [ref=f1e1394] [cursor=pointer]:
+                - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+            - generic [ref=f1e1395]:
+              - generic [ref=f1e1396]: CONSUMER POLICY
+              - link "Cancellation & Returns" [ref=f1e1397] [cursor=pointer]:
+                - /url: /pages/returnpolicy?otracker=footer_navlinks
+              - link "Terms Of Use" [ref=f1e1398] [cursor=pointer]:
+                - /url: /pages/terms?otracker=footer_navlinks
+              - link "Security" [ref=f1e1399] [cursor=pointer]:
+                - /url: /pages/paymentsecurity?otracker=footer_navlinks
+              - link "Privacy" [ref=f1e1400] [cursor=pointer]:
+                - /url: /pages/privacypolicy?otracker=footer_navlinks
+              - link "Sitemap" [ref=f1e1401] [cursor=pointer]:
+                - /url: /sitemap?otracker=footer_navlinks
+              - link "Grievance Redressal" [ref=f1e1402] [cursor=pointer]:
+                - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+              - link "EPR Compliance" [ref=f1e1403] [cursor=pointer]:
+                - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+              - link "FSSAI Food Safety Connect App" [ref=f1e1404] [cursor=pointer]:
+                - /url: https://fssai.gov.in/cms/food-safety-connect.php
+            - generic [ref=f1e1405]:
+              - generic [ref=f1e1406]: "Mail Us:"
+              - generic [ref=f1e1407]:
+                - paragraph [ref=f1e1408]: Flipkart Internet Private Limited,
+                - paragraph [ref=f1e1409]: Buildings Alyssa, Begonia &
+                - paragraph [ref=f1e1410]: Clove Embassy Tech Village,
+                - paragraph [ref=f1e1411]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=f1e1412]: Bengaluru, 560103,
+                - paragraph [ref=f1e1413]: Karnataka, India
+              - generic [ref=f1e1414]: "Social:"
+              - generic [ref=f1e1415]:
+                - link "Facebook" [ref=f1e1417] [cursor=pointer]:
+                  - /url: https://www.facebook.com/flipkart
+                  - img "Facebook" [ref=f1e1418]
+                - link "Twitter" [ref=f1e1420] [cursor=pointer]:
+                  - /url: https://www.twitter.com/flipkart
+                  - img "Twitter" [ref=f1e1421]
+                - link "YouTube" [ref=f1e1423] [cursor=pointer]:
+                  - /url: https://www.youtube.com/flipkart
+                  - img "YouTube" [ref=f1e1424]
+                - link "Instagram" [ref=f1e1426] [cursor=pointer]:
+                  - /url: https://www.instagram.com/flipkart
+                  - img "Instagram" [ref=f1e1427]
+            - generic [ref=f1e1428]:
+              - generic [ref=f1e1429]: "Registered Office Address:"
+              - generic [ref=f1e1430]:
+                - paragraph [ref=f1e1431]: Flipkart Internet Private Limited,
+                - paragraph [ref=f1e1432]: Buildings Alyssa, Begonia &
+                - paragraph [ref=f1e1433]: Clove Embassy Tech Village,
+                - paragraph [ref=f1e1434]: Outer Ring Road, Devarabeesanahalli Village,
+                - paragraph [ref=f1e1435]: Bengaluru, 560103,
+                - paragraph [ref=f1e1436]: Karnataka, India
+                - paragraph [ref=f1e1437]: "CIN : U51109KA2012PTC066107"
+                - paragraph
+                - paragraph [ref=f1e1438]:
+                  - text: "Telephone:"
+                  - link "044-45614709" [ref=f1e1439] [cursor=pointer]:
+                    - /url: tel:044-45614709
+                  - text: /
+                  - link "044-45714709" [ref=f1e1440] [cursor=pointer]:
+                    - /url: tel:044-45714709
+          - generic [ref=f1e1441]:
+            - generic [ref=f1e1442]:
+              - img "Become a Seller" [ref=f1e1443]
+              - link "Become a Seller" [ref=f1e1444] [cursor=pointer]:
+                - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=f1e1445]:
+              - img "Advertise" [ref=f1e1446]
+              - generic "Advertise" [ref=f1e1447]
+            - generic [ref=f1e1448]:
+              - img "Gift Cards" [ref=f1e1449]
+              - link "Gift Cards" [ref=f1e1450] [cursor=pointer]:
+                - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=f1e1451]:
+              - img "Help Center" [ref=f1e1452]
+              - link "Help Center" [ref=f1e1453] [cursor=pointer]:
+                - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=f1e1454]: © 2007-2026 Flipkart.com
+            - img "Payment methods"
+  - contentinfo

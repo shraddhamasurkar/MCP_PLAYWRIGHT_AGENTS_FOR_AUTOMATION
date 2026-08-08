@@ -1,0 +1,47 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]: GREENKART
+      - generic [ref=f1e8]:
+        - searchbox "Search for Vegetables and Fruits" [ref=f1e9]: Cucumber
+        - button [ref=f1e10] [cursor=pointer]
+      - generic [ref=f1e11]:
+        - link "Get Shortlisted by Recruiters - Take QA Skill Assessments on TechSmartHire" [ref=f1e12] [cursor=pointer]:
+          - /url: https://techsmarthire.com/
+        - link "Top Deals" [ref=f1e13] [cursor=pointer]:
+          - /url: "#/offers"
+        - link "Flight Booking" [ref=f1e14] [cursor=pointer]:
+          - /url: https://rahulshettyacademy.com/dropdownsPractise/
+        - table [ref=f1e16]:
+          - rowgroup [ref=f1e17]:
+            - row [ref=f1e365]:
+              - cell "Items" [ref=f1e19]
+              - cell ":" [ref=f1e20]
+              - cell [ref=f1e366]:
+                - strong [ref=f1e22]: "1"
+            - row [ref=f1e367]:
+              - cell "Price" [ref=f1e24]
+              - cell ":" [ref=f1e25]
+              - cell [ref=f1e368]:
+                - strong [ref=f1e27]: "48"
+        - link [ref=f1e28] [cursor=pointer]:
+          - /url: "#"
+          - img "Cart" [ref=f1e29]
+        - text: ₹ ₹
+  - generic [ref=f1e54]:
+    - img "Cucumber - 1 Kg" [ref=f1e56]
+    - heading "Cucumber - 1 Kg" [level=4] [ref=f1e57]
+    - paragraph [ref=f1e58]: ₹ 48
+    - generic [ref=f1e59]:
+      - link "–" [ref=f1e60] [cursor=pointer]:
+        - /url: "#"
+      - spinbutton [ref=f1e61]: "1"
+      - link "+" [ref=f1e62] [cursor=pointer]:
+        - /url: "#"
+    - button "ADD TO CART" [active] [ref=f1e64] [cursor=pointer]
+  - contentinfo [ref=f1e362]:
+    - paragraph [ref=f1e363]:
+      - text: © 2019
+      - strong [ref=f1e364]: GreenKart
+      - text: "- buy veg and fruits online"
+  - text: ₹ ₹ ₹ ₹

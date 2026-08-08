@@ -1,0 +1,17 @@
+- main [ref=e5]:
+  - generic [ref=e14]:
+    - generic [ref=e15]: Register
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Name
+        - textbox "Name" [active] [ref=e21]
+      - generic [ref=e22]:
+        - generic [ref=e23]: E-Mail Address
+        - textbox "E-Mail Address" [ref=e25]
+      - generic [ref=e26]:
+        - generic [ref=e27]: Password
+        - textbox "Password" [ref=e29]
+      - generic [ref=e30]:
+        - generic [ref=e31]: Confirm Password
+        - textbox "Confirm Password" [ref=e33]
+      - button "Register" [ref=e36] [cursor=pointer]

@@ -1,0 +1,1506 @@
+- generic [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - link "Skip to main content":
+      - /url: "#hnf-content"
+    - banner [ref=f14e3]:
+      - generic [ref=f14e5]:
+        - button "Change language or country/region, current language is English" [ref=f14e7] [cursor=pointer]:
+          - generic: INEnglish
+        - link "Plan your perfect home with us" [ref=f14e10] [cursor=pointer]:
+          - /url: https://www.ikea.com/in/en/campaigns/home-setting-and-home-interior-solutions-puba9a25420/
+        - generic [ref=f14e14]:
+          - button "Enter postal code" [ref=f14e16] [cursor=pointer]
+          - button "Select store" [ref=f14e17] [cursor=pointer]
+      - generic [ref=f14e19]:
+        - link "IKEA Home" [ref=f14e21] [cursor=pointer]:
+          - /url: https://www.ikea.com/in/en/
+        - navigation "Open the navigation menu" [ref=f14e24]:
+          - button "Products" [ref=f14e25] [cursor=pointer]
+          - button "Rooms" [ref=f14e26] [cursor=pointer]
+          - button "Offers" [ref=f14e27] [cursor=pointer]
+          - button "Inspiration" [ref=f14e28] [cursor=pointer]
+          - button "Design/Support" [ref=f14e29] [cursor=pointer]
+        - search [ref=f14e35]:
+          - generic [ref=f14e36]:
+            - combobox "Search for products, inspiration or new arrivals" [ref=f14e37]: table
+            - button "Clear the search input field" [ref=f14e38] [cursor=pointer]
+            - button "Search" [ref=f14e40] [cursor=pointer]
+        - navigation "Shopping links" [ref=f14e41]:
+          - list [ref=f14e42]:
+            - listitem [ref=f14e43]:
+              - link "Hej! Log in" [ref=f14e45] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/profile/login
+            - listitem [ref=f14e46]:
+              - link "Shopping list" [ref=f14e48] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/favourites/
+            - listitem [ref=f14e49]:
+              - link "Shopping bag" [ref=f14e51] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/shoppingcart/
+    - generic:
+      - complementary "Floating action buttons":
+        - button "Start Chat" [ref=f14e53] [cursor=pointer]
+  - main [ref=f14e56]:
+    - generic [ref=f14e57]:
+      - status [ref=f14e58]: Showing results for "table". We found 330 products and 1081 content results.
+      - generic [ref=f14e59]:
+        - generic:
+          - list
+        - generic [ref=f14e60]:
+          - heading "Showing results for \"table\"" [level=1] [ref=f14e62]:
+            - generic [ref=f14e63]: 330 items for "table"
+          - list [ref=f14e66]:
+            - listitem [ref=f14e67]:
+              - generic [ref=f14e71]:
+                - generic [ref=f14e72]: Create an outdoor area you’ll love
+                - link "Get started" [ref=f14e73] [cursor=pointer]:
+                  - /url: https://www.ikea.com/addon-app/space/platform/latest/in/en/?forceStartFromScratch=true#/room/outdoor
+        - heading "Sort and Filter" [level=2] [ref=f14e75]
+        - generic [ref=f14e76]:
+          - generic [ref=f14e77]:
+            - link "Skip to results" [ref=f14e78] [cursor=pointer]:
+              - /url: "#product-list"
+            - list [ref=f14e80]:
+              - listitem [ref=f14e81]:
+                - heading [level=3] [ref=f14e82]:
+                  - button "Sort" [ref=f14e83] [cursor=pointer]
+              - listitem [ref=f14e88]:
+                - heading [level=3] [ref=f14e89]:
+                  - button "Category" [ref=f14e90] [cursor=pointer]
+              - listitem [ref=f14e95]:
+                - heading [level=3] [ref=f14e96]:
+                  - button "Size" [ref=f14e97] [cursor=pointer]
+              - listitem [ref=f14e102]:
+                - heading [level=3] [ref=f14e103]:
+                  - button "Price" [ref=f14e104] [cursor=pointer]
+              - listitem [ref=f14e109]:
+                - generic [ref=f14e110] [cursor=pointer]:
+                  - generic [ref=f14e111]:
+                    - generic [ref=f14e112]: Top seller
+                    - generic [ref=f14e114]:
+                      - generic [ref=f14e115]: 34 products
+                      - text: "34"
+                  - generic [ref=f14e116]:
+                    - checkbox "Top seller 34 products"
+              - listitem [ref=f14e118]:
+                - heading [level=3] [ref=f14e119]:
+                  - button "Type" [ref=f14e120] [cursor=pointer]
+              - listitem [ref=f14e125]:
+                - heading [level=3] [ref=f14e126]:
+                  - button "Material" [ref=f14e127] [cursor=pointer]
+              - listitem [ref=f14e132]:
+                - heading [level=3] [ref=f14e133]:
+                  - button "Colour" [ref=f14e134] [cursor=pointer]
+              - listitem [ref=f14e139]:
+                - heading [level=3] [ref=f14e140]:
+                  - button "Features" [ref=f14e141] [cursor=pointer]
+              - listitem [ref=f14e146]:
+                - heading [level=3] [ref=f14e147]:
+                  - button "Shape" [ref=f14e148] [cursor=pointer]
+              - listitem [ref=f14e153]:
+                - heading [level=3] [ref=f14e154]:
+                  - button "Number of seats" [ref=f14e155] [cursor=pointer]
+              - listitem [ref=f14e160]:
+                - heading [level=3] [ref=f14e161]:
+                  - button "Availability" [ref=f14e162] [cursor=pointer]
+              - listitem [ref=f14e167]:
+                - generic [ref=f14e168] [cursor=pointer]:
+                  - generic [ref=f14e169]:
+                    - generic [ref=f14e170]: Price offers
+                    - generic [ref=f14e172]:
+                      - generic [ref=f14e173]: 19 products
+                      - text: "19"
+                  - generic [ref=f14e174]:
+                    - checkbox "Price offers 19 products"
+              - listitem [ref=f14e176]:
+                - generic [ref=f14e177] [cursor=pointer]:
+                  - generic [ref=f14e178]:
+                    - generic [ref=f14e179]: Last chance
+                    - generic [ref=f14e181]:
+                      - generic [ref=f14e182]: 10 products
+                      - text: "10"
+                  - generic [ref=f14e183]:
+                    - checkbox "Last chance 10 products"
+              - listitem [ref=f14e185]:
+                - heading [level=3] [ref=f14e186]:
+                  - button "Customer rating" [ref=f14e187] [cursor=pointer]
+              - listitem [ref=f14e192]:
+                - generic [ref=f14e193] [cursor=pointer]:
+                  - generic [ref=f14e194]:
+                    - generic [ref=f14e195]: Suitable for business
+                    - generic [ref=f14e197]:
+                      - generic [ref=f14e198]: 43 products
+                      - text: "43"
+                  - generic [ref=f14e199]:
+                    - checkbox "Suitable for business 43 products"
+              - listitem [ref=f14e201]:
+                - heading [level=3] [ref=f14e202]:
+                  - button "Suitable for" [ref=f14e203] [cursor=pointer]
+              - listitem [ref=f14e208]:
+                - heading [level=3] [ref=f14e209]:
+                  - button "Appearance" [ref=f14e210] [cursor=pointer]
+              - listitem [ref=f14e215]:
+                - generic [ref=f14e216] [cursor=pointer]:
+                  - generic [ref=f14e217]:
+                    - generic [ref=f14e218]: New products
+                    - generic [ref=f14e220]:
+                      - generic [ref=f14e221]: 5 products
+                      - text: "5"
+                  - generic [ref=f14e222]:
+                    - checkbox "New products 5 products"
+              - listitem [ref=f14e224]:
+                - heading [level=3] [ref=f14e225]:
+                  - button "Series" [ref=f14e226] [cursor=pointer]
+          - generic [ref=f14e232]:
+            - heading "Results list" [level=2] [ref=f14e233]
+            - generic [ref=f14e235]:
+              - generic [ref=f14e236]:
+                - generic [ref=f14e238]:
+                  - checkbox "Compare - Select for product comparison, Table, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e239] [cursor=pointer]
+                  - generic [ref=f14e241]: Compare
+                - generic [ref=f14e243]:
+                  - generic [ref=f14e244]:
+                    - paragraph [ref=f14e246]: Top seller
+                    - link [ref=f14e247] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-table-white-s09246408/
+                      - img "LINNMON white desk, rectangle, light materials, four legs." [ref=f14e248]
+                      - img "Corner LINNMON desk with lamp, books. Minimalist design." [ref=f14e249]
+                  - button "Save \"LINNMON / ADILS Table\" to shopping list" [ref=f14e251] [cursor=pointer]
+                - generic [ref=f14e252]:
+                  - generic [ref=f14e255]:
+                    - heading "LINNMON / ADILS, Table, white, 100x60 cm (39 3/8x23 5/8 \") Table, white, 100x60 cm (39 3/8x23 5/8 \")" [level=3] [ref=f14e257]:
+                      - link "LINNMON / ADILS, Table, white, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e259] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/linnmon-adils-table-white-s09246408/
+                        - text: LINNMON / ADILS
+                      - generic [ref=f14e260]: Table, white, 100x60 cm (39 3/8x23 5/8 ")
+                    - generic [ref=f14e264]:
+                      - generic [ref=f14e265]: Rs.3,990
+                      - generic [ref=f14e267]: Rs. 3990
+                  - button "Add \"LINNMON / ADILS Table\" to cart" [ref=f14e269] [cursor=pointer]
+                - 'button "Review: 4.4 out of 5 stars. Total reviews: (1642)" [ref=f14e270] [cursor=pointer]':
+                  - generic [ref=f14e271]: "Review: 4.4 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e272]: (1642)
+                - group "More options LINNMON / ADILS" [ref=f14e274]:
+                  - generic [ref=f14e275]:
+                    - text: More options
+                    - generic [ref=f14e276]: LINNMON / ADILS
+                  - generic [ref=f14e277] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / ADILS, Table, white, 100x60 cm (39 3/8x23 5/8 \")" [checked] [ref=f14e278]'
+                    - 'link "Option: LINNMON / ADILS, Table, white, 100x60 cm (39 3/8x23 5/8 \") LINNMON white desk, rectangle, light materials, four legs." [ref=f14e279]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-table-white-s09246408/
+                      - generic [ref=f14e280]: "Option: LINNMON / ADILS, Table, white, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "LINNMON white desk, rectangle, light materials, four legs." [ref=f14e281]
+                  - generic [ref=f14e282] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / ADILS, Desk, black-brown, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e283]'
+                    - 'link "Option: LINNMON / ADILS, Desk, black-brown, 100x60 cm (39 3/8x23 5/8 \") A LINNMON table with a dark brown top and black metal legs, featuring a sleek, rectangular design." [ref=f14e284]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-desk-black-brown-s89416369/
+                      - generic [ref=f14e285]: "Option: LINNMON / ADILS, Desk, black-brown, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "A LINNMON table with a dark brown top and black metal legs, featuring a sleek, rectangular design." [ref=f14e286]
+                  - generic [ref=f14e287] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / ADILS, Desk, black-brown/dark grey, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e288]'
+                    - 'link "Option: LINNMON / ADILS, Desk, black-brown/dark grey, 100x60 cm (39 3/8x23 5/8 \") A black rectangular LINNMON table with metal legs. Modern, minimalist design, perfect for various spaces." [ref=f14e289]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-desk-black-brown-dark-grey-s29416372/
+                      - generic [ref=f14e290]: "Option: LINNMON / ADILS, Desk, black-brown/dark grey, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "A black rectangular LINNMON table with metal legs. Modern, minimalist design, perfect for various spaces." [ref=f14e291]
+                  - generic [ref=f14e292] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / ADILS, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e293]'
+                    - 'link "Option: LINNMON / ADILS, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \") LINNMON desk, black-brown top, four silver legs, rectangular shape, minimalistic design." [ref=f14e294]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-desk-black-brown-white-s69416365/
+                      - generic [ref=f14e295]: "Option: LINNMON / ADILS, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "LINNMON desk, black-brown top, four silver legs, rectangular shape, minimalistic design." [ref=f14e296]
+                  - generic [ref=f14e297] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / ADILS, Table, white/black, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e298]'
+                    - 'link "Option: LINNMON / ADILS, Table, white/black, 100x60 cm (39 3/8x23 5/8 \") LINNMON white desk, four black legs, rectangular shape with sleek design." [ref=f14e299]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-adils-table-white-black-s09241825/
+                      - generic [ref=f14e300]: "Option: LINNMON / ADILS, Table, white/black, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "LINNMON white desk, four black legs, rectangular shape with sleek design." [ref=f14e301]
+                  - link "+4 more options are available." [ref=f14e302] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/linnmon-adils-table-white-s09246408/
+                    - generic [ref=f14e303]: "+4"
+              - generic [ref=f14e304]:
+                - generic [ref=f14e306]:
+                  - checkbox "Compare - Select for product comparison, Table, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e307] [cursor=pointer]
+                  - generic [ref=f14e309]: Compare
+                - generic [ref=f14e311]:
+                  - generic [ref=f14e312]:
+                    - paragraph [ref=f14e314]: Top seller
+                    - link [ref=f14e315] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-black-s09420394/
+                      - img "A black sandberg table with a wooden top and metal legs, designed for small spaces." [ref=f14e316]
+                      - img "SANDSBERG Table, black, 110x67 cm" [ref=f14e317]
+                  - button "Save \"SANDSBERG Table\" to shopping list" [ref=f14e319] [cursor=pointer]
+                - generic [ref=f14e320]:
+                  - generic [ref=f14e323]:
+                    - heading "SANDSBERG, Table, black, 110x67 cm (43 1/4x26 3/8 \") Table, black, 110x67 cm (43 1/4x26 3/8 \")" [level=3] [ref=f14e325]:
+                      - link "SANDSBERG, Table, black, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e327] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/sandsberg-table-black-s09420394/
+                        - text: SANDSBERG
+                      - generic [ref=f14e328]: Table, black, 110x67 cm (43 1/4x26 3/8 ")
+                    - emphasis [ref=f14e332]:
+                      - generic [ref=f14e333]: Rs.4,990
+                      - generic [ref=f14e335]: Rs. 4990
+                  - button "Add \"SANDSBERG Table\" to cart" [ref=f14e337] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (1153)" [ref=f14e338] [cursor=pointer]':
+                  - generic [ref=f14e339]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e340]: (1153)
+                - group "More options SANDSBERG" [ref=f14e342]:
+                  - generic [ref=f14e343]:
+                    - text: More options
+                    - generic [ref=f14e344]: SANDSBERG
+                  - generic [ref=f14e345] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table, black, 110x67 cm (43 1/4x26 3/8 \")" [checked] [ref=f14e346]'
+                    - 'link "Option: SANDSBERG, Table, black, 110x67 cm (43 1/4x26 3/8 \") A black sandberg table with a wooden top and metal legs, designed for small spaces." [ref=f14e347]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-black-s09420394/
+                      - generic [ref=f14e348]: "Option: SANDSBERG, Table, black, 110x67 cm (43 1/4x26 3/8 \")"
+                      - img "A black sandberg table with a wooden top and metal legs, designed for small spaces." [ref=f14e349]
+                  - generic [ref=f14e350] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table, black, 67x67 cm (26 3/8x26 3/8 \")" [ref=f14e351]'
+                    - 'link "Option: SANDSBERG, Table, black, 67x67 cm (26 3/8x26 3/8 \") A sandberg table, black, with a square top and metal legs. Its sleek design fits compact spaces." [ref=f14e352]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-black-s39420401/
+                      - generic [ref=f14e353]: "Option: SANDSBERG, Table, black, 67x67 cm (26 3/8x26 3/8 \")"
+                      - img "A sandberg table, black, with a square top and metal legs. Its sleek design fits compact spaces." [ref=f14e354]
+              - generic [ref=f14e355]:
+                - generic [ref=f14e357]:
+                  - checkbox "Compare - Select for product comparison, Bedside table, 37x28x45 cm (14 5/8x11x17 3/4 \")" [ref=f14e358] [cursor=pointer]
+                  - generic [ref=f14e360]: Compare
+                - generic [ref=f14e362]:
+                  - link [ref=f14e364] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/knarrevik-bedside-table-black-80576319/
+                    - img "KNARREVIK black bedside table, modern design with metal frame, easy to assemble." [ref=f14e365]
+                    - img "Bedside table KNARREVIK in black, metal frame, rectangular, suits small spaces." [ref=f14e366]
+                  - button "Save \"KNARREVIK Bedside table\" to shopping list" [ref=f14e368] [cursor=pointer]
+                - generic [ref=f14e369]:
+                  - generic [ref=f14e372]:
+                    - heading "KNARREVIK, Bedside table, black, 37x28x45 cm (14 5/8x11x17 3/4 \") Bedside table, black, 37x28x45 cm (14 5/8x11x17 3/4 \")" [level=3] [ref=f14e374]:
+                      - link "KNARREVIK, Bedside table, black, 37x28x45 cm (14 5/8x11x17 3/4 \")" [ref=f14e376] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/knarrevik-bedside-table-black-80576319/
+                        - text: KNARREVIK
+                      - generic [ref=f14e377]: Bedside table, black, 37x28x45 cm (14 5/8x11x17 3/4 ")
+                    - emphasis [ref=f14e381]:
+                      - generic [ref=f14e382]: Rs.899
+                      - generic [ref=f14e384]: Rs. 899
+                  - button "Add \"KNARREVIK Bedside table\" to cart" [ref=f14e386] [cursor=pointer]
+                - 'button "Review: 4.6 out of 5 stars. Total reviews: (261)" [ref=f14e387] [cursor=pointer]':
+                  - generic [ref=f14e388]: "Review: 4.6 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e389]: (261)
+              - generic [ref=f14e391]:
+                - generic [ref=f14e393]:
+                  - checkbox "Compare - Select for product comparison, Desk, 65x40 cm (25 5/8x15 3/4 \")" [ref=f14e394] [cursor=pointer]
+                  - generic [ref=f14e396]: Compare
+                - generic [ref=f14e398]:
+                  - generic [ref=f14e399]:
+                    - paragraph [ref=f14e401]: Top seller
+                    - link [ref=f14e402] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/torald-desk-white-70493956/
+                      - img "TORALD white desk with open shelf, minimalist design. Melamine and particleboard. Ideal for small spaces." [ref=f14e403]
+                      - img "Small white TORALD desk fits neatly in corner with chair, lamp, and decor. Minimal, modern design." [ref=f14e404]
+                  - button "Save \"TORALD Desk\" to shopping list" [ref=f14e406] [cursor=pointer]
+                - generic [ref=f14e407]:
+                  - generic [ref=f14e410]:
+                    - heading "TORALD, Desk, white, 65x40 cm (25 5/8x15 3/4 \") Desk, white, 65x40 cm (25 5/8x15 3/4 \")" [level=3] [ref=f14e412]:
+                      - link "TORALD, Desk, white, 65x40 cm (25 5/8x15 3/4 \")" [ref=f14e414] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/torald-desk-white-70493956/
+                        - text: TORALD
+                      - generic [ref=f14e415]: Desk, white, 65x40 cm (25 5/8x15 3/4 ")
+                    - emphasis [ref=f14e419]:
+                      - generic [ref=f14e420]: Rs.2,490
+                      - generic [ref=f14e422]: Rs. 2490
+                  - button "Add \"TORALD Desk\" to cart" [ref=f14e424] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (757)" [ref=f14e425] [cursor=pointer]':
+                  - generic [ref=f14e426]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e427]: (757)
+              - generic [ref=f14e429]:
+                - generic [ref=f14e431]:
+                  - checkbox "Compare - Select for product comparison, Desk, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e432] [cursor=pointer]
+                  - generic [ref=f14e434]: Compare
+                - generic [ref=f14e436]:
+                  - link [ref=f14e438] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s09416759/
+                    - img "LAGKAPTEN table. White, rectangular, light-weight. Four adjustable metal legs. Simple, modern design." [ref=f14e439]
+                    - img "LAGKAPTEN / ADILS Desk, white, 120x60 cm" [ref=f14e440]
+                  - button "Save \"LAGKAPTEN / ADILS Desk\" to shopping list" [ref=f14e442] [cursor=pointer]
+                - generic [ref=f14e443]:
+                  - generic [ref=f14e446]:
+                    - heading "LAGKAPTEN / ADILS, Desk, white, 120x60 cm (47 1/4x23 5/8 \") Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [level=3] [ref=f14e448]:
+                      - link "LAGKAPTEN / ADILS, Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e450] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s09416759/
+                        - text: LAGKAPTEN / ADILS
+                      - generic [ref=f14e451]: Desk, white, 120x60 cm (47 1/4x23 5/8 ")
+                    - generic [ref=f14e455]:
+                      - generic [ref=f14e456]: Rs.4,990
+                      - generic [ref=f14e458]: Rs. 4990
+                  - button "Add \"LAGKAPTEN / ADILS Desk\" to cart" [ref=f14e460] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (399)" [ref=f14e461] [cursor=pointer]':
+                  - generic [ref=f14e462]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e463]: (399)
+                - group "More options LAGKAPTEN / ADILS" [ref=f14e465]:
+                  - generic [ref=f14e466]:
+                    - text: More options
+                    - generic [ref=f14e467]: LAGKAPTEN / ADILS
+                  - generic [ref=f14e468] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [checked] [ref=f14e469]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, white, 120x60 cm (47 1/4x23 5/8 \") LAGKAPTEN table. White, rectangular, light-weight. Four adjustable metal legs. Simple, modern design." [ref=f14e470]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s09416759/
+                      - generic [ref=f14e471]: "Option: LAGKAPTEN / ADILS, Desk, white, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "LAGKAPTEN table. White, rectangular, light-weight. Four adjustable metal legs. Simple, modern design." [ref=f14e472]
+                  - generic [ref=f14e473] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e474]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \") LAGKAPTEN: modern black desk with rectangular top and slender metal legs, sturdy and eco-friendly design." [ref=f14e475]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-black-brown-black-s29417022/
+                      - generic [ref=f14e476]: "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \")"
+                      - 'img "LAGKAPTEN: modern black desk with rectangular top and slender metal legs, sturdy and eco-friendly design." [ref=f14e477]'
+                  - generic [ref=f14e478] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e479]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 120x60 cm (47 1/4x23 5/8 \") An LAGKAPTEN desk with a grey top and black metal legs. The design is modern and minimalistic, with a rectangular shape and a sturdy construction." [ref=f14e480]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-grey-wood-effect-dark-grey-s29584172/
+                      - generic [ref=f14e481]: "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "An LAGKAPTEN desk with a grey top and black metal legs. The design is modern and minimalistic, with a rectangular shape and a sturdy construction." [ref=f14e482]
+                  - generic [ref=f14e483] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e484]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 120x60 cm (47 1/4x23 5/8 \") A LAGKAPTEN desk with a black top and metal legs. Its modern, rectangular, and sturdy with adjustable feet for stability." [ref=f14e485]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-black-brown-dark-grey-s59417025/
+                      - generic [ref=f14e486]: "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "A LAGKAPTEN desk with a black top and metal legs. Its modern, rectangular, and sturdy with adjustable feet for stability." [ref=f14e487]
+                  - generic [ref=f14e488] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e489]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 120x60 cm (47 1/4x23 5/8 \") LAGKAPTEN: white rectangular tabletop, four black metal legs, adjustable feet." [ref=f14e490]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-dark-grey-s99416769/
+                      - generic [ref=f14e491]: "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 120x60 cm (47 1/4x23 5/8 \")"
+                      - 'img "LAGKAPTEN: white rectangular tabletop, four black metal legs, adjustable feet." [ref=f14e492]'
+                  - link "+3 more options are available." [ref=f14e493] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s09416759/
+                    - generic [ref=f14e494]: "+3"
+              - generic [ref=f14e495]:
+                - generic [ref=f14e497]:
+                  - checkbox "Compare - Select for product comparison, Desk, 142x50 cm (55 7/8x19 5/8 \")" [ref=f14e498] [cursor=pointer]
+                  - generic [ref=f14e500]: Compare
+                - generic [ref=f14e502]:
+                  - generic [ref=f14e503]:
+                    - paragraph [ref=f14e505]: Top seller
+                    - link [ref=f14e506] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-white-40354278/
+                      - img "MICKE desk, dual workspace, two drawers, cable management." [ref=f14e507]
+                      - img "MICKE Desk, white, 142x50 cm" [ref=f14e508]
+                  - button "Save \"MICKE Desk\" to shopping list" [ref=f14e510] [cursor=pointer]
+                - generic [ref=f14e511]:
+                  - generic [ref=f14e514]:
+                    - heading "MICKE, Desk, white, 142x50 cm (55 7/8x19 5/8 \") Desk, white, 142x50 cm (55 7/8x19 5/8 \")" [level=3] [ref=f14e516]:
+                      - link "MICKE, Desk, white, 142x50 cm (55 7/8x19 5/8 \")" [ref=f14e518] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/micke-desk-white-40354278/
+                        - text: MICKE
+                      - generic [ref=f14e519]: Desk, white, 142x50 cm (55 7/8x19 5/8 ")
+                    - generic [ref=f14e523]:
+                      - generic [ref=f14e524]: Rs.8,990
+                      - generic [ref=f14e526]: Rs. 8990
+                  - button "Add \"MICKE Desk\" to cart" [ref=f14e528] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (2163)" [ref=f14e529] [cursor=pointer]':
+                  - generic [ref=f14e530]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e531]: (2163)
+                - group "More options MICKE" [ref=f14e533]:
+                  - generic [ref=f14e534]:
+                    - text: More options
+                    - generic [ref=f14e535]: MICKE
+                  - generic [ref=f14e536] [cursor=pointer]:
+                    - 'radio "Option: MICKE, Desk, white, 142x50 cm (55 7/8x19 5/8 \")" [checked] [ref=f14e537]'
+                    - 'link "Option: MICKE, Desk, white, 142x50 cm (55 7/8x19 5/8 \") MICKE desk, dual workspace, two drawers, cable management." [ref=f14e538]':
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-white-40354278/
+                      - generic [ref=f14e539]: "Option: MICKE, Desk, white, 142x50 cm (55 7/8x19 5/8 \")"
+                      - img "MICKE desk, dual workspace, two drawers, cable management." [ref=f14e540]
+                  - generic [ref=f14e541] [cursor=pointer]:
+                    - 'radio "Option: MICKE, Desk, black-brown, 142x50 cm (55 7/8x19 5/8 \")" [ref=f14e542]'
+                    - 'link "Option: MICKE, Desk, black-brown, 142x50 cm (55 7/8x19 5/8 \") A black MICKE desk with a minimalist design, featuring two drawers and metal legs, perfect for small spaces." [ref=f14e543]':
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-black-brown-60354277/
+                      - generic [ref=f14e544]: "Option: MICKE, Desk, black-brown, 142x50 cm (55 7/8x19 5/8 \")"
+                      - img "A black MICKE desk with a minimalist design, featuring two drawers and metal legs, perfect for small spaces." [ref=f14e545]
+              - generic [ref=f14e546]:
+                - generic [ref=f14e548]:
+                  - checkbox "Compare - Select for product comparison, Desk, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e549] [cursor=pointer]
+                  - generic [ref=f14e551]: Compare
+                - generic [ref=f14e553]:
+                  - link [ref=f14e555] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s09416820/
+                    - 'img "LAGKAPTEN: white, rectangular desk with 5 drawers, minimalist design, metal legs." [ref=f14e556]'
+                    - img "LAGKAPTEN desk with drawers, organising craft supplies. Colourful wall decor, chair ready for use." [ref=f14e557]
+                  - button "Save \"LAGKAPTEN / ALEX Desk\" to shopping list" [ref=f14e559] [cursor=pointer]
+                - generic [ref=f14e560]:
+                  - generic [ref=f14e563]:
+                    - heading "LAGKAPTEN / ALEX, Desk, white, 120x60 cm (47 1/4x23 5/8 \") Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [level=3] [ref=f14e565]:
+                      - link "LAGKAPTEN / ALEX, Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e567] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s09416820/
+                        - text: LAGKAPTEN / ALEX
+                      - generic [ref=f14e568]: Desk, white, 120x60 cm (47 1/4x23 5/8 ")
+                    - generic [ref=f14e572]:
+                      - generic [ref=f14e573]: Rs.11,990
+                      - generic [ref=f14e575]: Rs. 11990
+                  - button "Add \"LAGKAPTEN / ALEX Desk\" to cart" [ref=f14e577] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (803)" [ref=f14e578] [cursor=pointer]':
+                  - generic [ref=f14e579]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e580]: (803)
+                - group "More options LAGKAPTEN / ALEX" [ref=f14e582]:
+                  - generic [ref=f14e583]:
+                    - text: More options
+                    - generic [ref=f14e584]: LAGKAPTEN / ALEX
+                  - generic [ref=f14e585] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, white, 120x60 cm (47 1/4x23 5/8 \")" [checked] [ref=f14e586]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, white, 120x60 cm (47 1/4x23 5/8 \") LAGKAPTEN: white, rectangular desk with 5 drawers, minimalist design, metal legs." [ref=f14e587]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s09416820/
+                      - generic [ref=f14e588]: "Option: LAGKAPTEN / ALEX, Desk, white, 120x60 cm (47 1/4x23 5/8 \")"
+                      - 'img "LAGKAPTEN: white, rectangular desk with 5 drawers, minimalist design, metal legs." [ref=f14e589]'
+                  - generic [ref=f14e590] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e591]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \") Black rectangular desk with four drawers and metal legs." [ref=f14e592]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-black-brown-black-s69417058/
+                      - generic [ref=f14e593]: "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "Black rectangular desk with four drawers and metal legs." [ref=f14e594]
+                  - generic [ref=f14e595] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e596]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect, 120x60 cm (47 1/4x23 5/8 \") A grey LAGKAPTEN desk with four drawers. The desk has a rectangular top and four metal legs. The drawers have cut-out handles and are also grey." [ref=f14e597]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-grey-wood-effect-s19584931/
+                      - generic [ref=f14e598]: "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "A grey LAGKAPTEN desk with four drawers. The desk has a rectangular top and four metal legs. The drawers have cut-out handles and are also grey." [ref=f14e599]
+                  - generic [ref=f14e600] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect black, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e601]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect black, 120x60 cm (47 1/4x23 5/8 \") A black desk with four drawers, made of particleboard and steel legs, has a rectangular shape and minimalist design." [ref=f14e602]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-grey-wood-effect-black-s99584927/
+                      - generic [ref=f14e603]: "Option: LAGKAPTEN / ALEX, Desk, grey/wood effect black, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "A black desk with four drawers, made of particleboard and steel legs, has a rectangular shape and minimalist design." [ref=f14e604]
+                  - generic [ref=f14e605] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e606]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 120x60 cm (47 1/4x23 5/8 \") LAGKAPTEN desk in white with black drawer unit and 4 storage drawers." [ref=f14e607]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-black-brown-s39416866/
+                      - generic [ref=f14e608]: "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "LAGKAPTEN desk in white with black drawer unit and 4 storage drawers." [ref=f14e609]
+                  - generic [ref=f14e610] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 120x60 cm (47 1/4x23 5/8 \")" [ref=f14e611]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 120x60 cm (47 1/4x23 5/8 \") Black desk with white drawers, metallic legs." [ref=f14e612]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-black-brown-white-s99417052/
+                      - generic [ref=f14e613]: "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 120x60 cm (47 1/4x23 5/8 \")"
+                      - img "Black desk with white drawers, metallic legs." [ref=f14e614]
+              - generic [ref=f14e615]:
+                - generic [ref=f14e617]:
+                  - checkbox "Compare - Select for product comparison, Laptop stand, 68x36 cm (26 3/4x14 1/8 \")" [ref=f14e618] [cursor=pointer]
+                  - generic [ref=f14e620]: Compare
+                - generic [ref=f14e622]:
+                  - generic [ref=f14e623]:
+                    - paragraph [ref=f14e625]: Top seller
+                    - link [ref=f14e626] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/bollsidan-laptop-stand-white-60557802/
+                      - img "BOLLSIDAN white adjustable desk, rectangular, metal and melamine." [ref=f14e627]
+                      - img "A white BOLLSIDAN laptop table next to a grey sofa. The small, adjustable table holds a laptop." [ref=f14e628]
+                  - button "Save \"BOLLSIDAN Laptop stand\" to shopping list" [ref=f14e630] [cursor=pointer]
+                - generic [ref=f14e631]:
+                  - generic [ref=f14e634]:
+                    - heading "BOLLSIDAN, Laptop stand, white, 68x36 cm (26 3/4x14 1/8 \") Laptop stand, white, 68x36 cm (26 3/4x14 1/8 \")" [level=3] [ref=f14e636]:
+                      - link "BOLLSIDAN, Laptop stand, white, 68x36 cm (26 3/4x14 1/8 \")" [ref=f14e638] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/bollsidan-laptop-stand-white-60557802/
+                        - text: BOLLSIDAN
+                      - generic [ref=f14e639]: Laptop stand, white, 68x36 cm (26 3/4x14 1/8 ")
+                    - generic [ref=f14e643]:
+                      - generic [ref=f14e644]: Rs.7,990
+                      - generic [ref=f14e646]: Rs. 7990
+                  - button "Add \"BOLLSIDAN Laptop stand\" to cart" [ref=f14e648] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (708)" [ref=f14e649] [cursor=pointer]':
+                  - generic [ref=f14e650]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e651]: (708)
+              - link "IKEA Kreativ Trying to decide? Visualize nightstands and side tables in your space" [ref=f14e653] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/home-design/?roomType=bedroom&furnishingType=FULLY_FURNISHED#value-prop
+                - generic [ref=f14e655]:
+                  - paragraph [ref=f14e656]: IKEA Kreativ
+                  - paragraph [ref=f14e657]: Trying to decide? Visualize nightstands and side tables in your space
+              - generic [ref=f14e662]:
+                - generic [ref=f14e664]:
+                  - checkbox "Compare - Select for product comparison, Table, outdoor, 50x44 cm (19 5/8x17 3/8 \")" [ref=f14e665] [cursor=pointer]
+                  - generic [ref=f14e667]: Compare
+                - generic [ref=f14e669]:
+                  - link [ref=f14e671] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/fejan-table-outdoor-white-20487217/
+                    - img "A white FEJAN outdoor table with a square top and metal legs. Its sleek and modern, made for easy maintenance." [ref=f14e672]
+                  - button "Save \"FEJAN Table, outdoor\" to shopping list" [ref=f14e674] [cursor=pointer]
+                - generic [ref=f14e675]:
+                  - generic [ref=f14e678]:
+                    - heading "FEJAN, Table, outdoor, white, 50x44 cm (19 5/8x17 3/8 \") Table, outdoor, white, 50x44 cm (19 5/8x17 3/8 \")" [level=3] [ref=f14e680]:
+                      - link "FEJAN, Table, outdoor, white, 50x44 cm (19 5/8x17 3/8 \")" [ref=f14e682] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/fejan-table-outdoor-white-20487217/
+                        - text: FEJAN
+                      - generic [ref=f14e683]: Table, outdoor, white, 50x44 cm (19 5/8x17 3/8 ")
+                    - emphasis [ref=f14e687]:
+                      - generic [ref=f14e688]: Rs.1,690
+                      - generic [ref=f14e690]: Rs. 1690
+                  - button "Add \"FEJAN Table, outdoor\" to cart" [ref=f14e692] [cursor=pointer]
+                - 'button "Review: 4.1 out of 5 stars. Total reviews: (283)" [ref=f14e693] [cursor=pointer]':
+                  - generic [ref=f14e694]: "Review: 4.1 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e695]: (283)
+              - generic [ref=f14e697]:
+                - generic [ref=f14e699]:
+                  - checkbox "Compare - Select for product comparison, Table, 125x74 cm (49 1/4x29 1/8 \")" [ref=f14e700] [cursor=pointer]
+                  - generic [ref=f14e702]: Compare
+                - generic [ref=f14e704]:
+                  - link [ref=f14e706] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/vihals-table-white-white-s69578517/
+                    - img "A white VIHALS table with a rectangular top and four metal legs. This minimalist design is made from metal and particleboard." [ref=f14e707]
+                    - img "Modern dining area with white minimalist VIHALS table & green chairs, brightened with pink walls and orange stools; simple, sturdy design." [ref=f14e708]
+                  - button "Save \"VIHALS Table\" to shopping list" [ref=f14e710] [cursor=pointer]
+                - generic [ref=f14e711]:
+                  - generic [ref=f14e714]:
+                    - heading "VIHALS, Table, white/white, 125x74 cm (49 1/4x29 1/8 \") Table, white/white, 125x74 cm (49 1/4x29 1/8 \")" [level=3] [ref=f14e716]:
+                      - link "VIHALS, Table, white/white, 125x74 cm (49 1/4x29 1/8 \")" [ref=f14e718] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/vihals-table-white-white-s69578517/
+                        - text: VIHALS
+                      - generic [ref=f14e719]: Table, white/white, 125x74 cm (49 1/4x29 1/8 ")
+                    - generic [ref=f14e723]:
+                      - generic [ref=f14e724]: Rs.8,990
+                      - generic [ref=f14e726]: Rs. 8990
+                  - button "Add \"VIHALS Table\" to cart" [ref=f14e728] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (106)" [ref=f14e729] [cursor=pointer]':
+                  - generic [ref=f14e730]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e731]: (106)
+                - group "More options VIHALS" [ref=f14e733]:
+                  - generic [ref=f14e734]:
+                    - text: More options
+                    - generic [ref=f14e735]: VIHALS
+                  - generic [ref=f14e736] [cursor=pointer]:
+                    - 'radio "Option: VIHALS, Table, white/white, 125x74 cm (49 1/4x29 1/8 \")" [checked] [ref=f14e737]'
+                    - 'link "Option: VIHALS, Table, white/white, 125x74 cm (49 1/4x29 1/8 \") A white VIHALS table with a rectangular top and four metal legs. This minimalist design is made from metal and particleboard." [ref=f14e738]':
+                      - /url: https://www.ikea.com/in/en/p/vihals-table-white-white-s69578517/
+                      - generic [ref=f14e739]: "Option: VIHALS, Table, white/white, 125x74 cm (49 1/4x29 1/8 \")"
+                      - img "A white VIHALS table with a rectangular top and four metal legs. This minimalist design is made from metal and particleboard." [ref=f14e740]
+                  - generic [ref=f14e741] [cursor=pointer]:
+                    - 'radio "Option: VIHALS, Table, green/green, 125x74 cm (49 1/4x29 1/8 \")" [ref=f14e742]'
+                    - 'link "Option: VIHALS, Table, green/green, 125x74 cm (49 1/4x29 1/8 \") A green VIHALS metal table with a rectangular top and four legs, ideal for various settings." [ref=f14e743]':
+                      - /url: https://www.ikea.com/in/en/p/vihals-table-green-green-s39578514/
+                      - generic [ref=f14e744]: "Option: VIHALS, Table, green/green, 125x74 cm (49 1/4x29 1/8 \")"
+                      - img "A green VIHALS metal table with a rectangular top and four legs, ideal for various settings." [ref=f14e745]
+                  - generic [ref=f14e746] [cursor=pointer]:
+                    - 'radio "Option: VIHALS, Table, green/white, 125x74 cm (49 1/4x29 1/8 \")" [ref=f14e747]'
+                    - 'link "Option: VIHALS, Table, green/white, 125x74 cm (49 1/4x29 1/8 \") The VIHALS table a green top and white metal legs, offering a minimalist design with a rectangular shape and durable melamine finish." [ref=f14e748]':
+                      - /url: https://www.ikea.com/in/en/p/vihals-table-green-white-s09578515/
+                      - generic [ref=f14e749]: "Option: VIHALS, Table, green/white, 125x74 cm (49 1/4x29 1/8 \")"
+                      - img "The VIHALS table a green top and white metal legs, offering a minimalist design with a rectangular shape and durable melamine finish." [ref=f14e750]
+                  - generic [ref=f14e751] [cursor=pointer]:
+                    - 'radio "Option: VIHALS, Table, white/green, 125x74 cm (49 1/4x29 1/8 \")" [ref=f14e752]'
+                    - 'link "Option: VIHALS, Table, white/green, 125x74 cm (49 1/4x29 1/8 \") VIHALS white desk: modern minimalist design, metal legs, rectangular, clean lines." [ref=f14e753]':
+                      - /url: https://www.ikea.com/in/en/p/vihals-table-white-green-s89578516/
+                      - generic [ref=f14e754]: "Option: VIHALS, Table, white/green, 125x74 cm (49 1/4x29 1/8 \")"
+                      - 'img "VIHALS white desk: modern minimalist design, metal legs, rectangular, clean lines." [ref=f14e755]'
+              - generic [ref=f14e756]:
+                - generic [ref=f14e758]:
+                  - checkbox "Compare - Select for product comparison, Desk, 73x50 cm (28 3/4x19 5/8 \")" [ref=f14e759] [cursor=pointer]
+                  - generic [ref=f14e761]: Compare
+                - generic [ref=f14e763]:
+                  - generic [ref=f14e764]:
+                    - paragraph [ref=f14e766]: Top seller
+                    - link [ref=f14e767] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-white-80354281/
+                      - 'img "MICKE desk: sleek white, rectangular, minimalist design with single drawer, cable management, clean lines." [ref=f14e768]'
+                      - img "Compact MICKE desk, chair, and pegboard in minimalist room with plant and rug." [ref=f14e769]
+                  - button "Save \"MICKE Desk\" to shopping list" [ref=f14e771] [cursor=pointer]
+                - generic [ref=f14e772]:
+                  - generic [ref=f14e775]:
+                    - heading "MICKE, Desk, white, 73x50 cm (28 3/4x19 5/8 \") Desk, white, 73x50 cm (28 3/4x19 5/8 \")" [level=3] [ref=f14e777]:
+                      - link "MICKE, Desk, white, 73x50 cm (28 3/4x19 5/8 \")" [ref=f14e779] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/micke-desk-white-80354281/
+                        - text: MICKE
+                      - generic [ref=f14e780]: Desk, white, 73x50 cm (28 3/4x19 5/8 ")
+                    - generic [ref=f14e784]:
+                      - generic [ref=f14e785]: Rs.5,990
+                      - generic [ref=f14e787]: Rs. 5990
+                  - button "Add \"MICKE Desk\" to cart" [ref=f14e789] [cursor=pointer]
+                - 'button "Review: 4.6 out of 5 stars. Total reviews: (4295)" [ref=f14e790] [cursor=pointer]':
+                  - generic [ref=f14e791]: "Review: 4.6 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e792]: (4295)
+                - group "More options MICKE" [ref=f14e794]:
+                  - generic [ref=f14e795]:
+                    - text: More options
+                    - generic [ref=f14e796]: MICKE
+                  - generic [ref=f14e797] [cursor=pointer]:
+                    - 'radio "Option: MICKE, Desk, white, 73x50 cm (28 3/4x19 5/8 \")" [checked] [ref=f14e798]'
+                    - 'link "Option: MICKE, Desk, white, 73x50 cm (28 3/4x19 5/8 \") MICKE desk: sleek white, rectangular, minimalist design with single drawer, cable management, clean lines." [ref=f14e799]':
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-white-80354281/
+                      - generic [ref=f14e800]: "Option: MICKE, Desk, white, 73x50 cm (28 3/4x19 5/8 \")"
+                      - 'img "MICKE desk: sleek white, rectangular, minimalist design with single drawer, cable management, clean lines." [ref=f14e801]'
+                  - generic [ref=f14e802] [cursor=pointer]:
+                    - 'radio "Option: MICKE, Desk, black-brown, 73x50 cm (28 3/4x19 5/8 \")" [ref=f14e803]'
+                    - 'link "Option: MICKE, Desk, black-brown, 73x50 cm (28 3/4x19 5/8 \") Black-brown MICKE desk with single drawer and cable management." [ref=f14e804]':
+                      - /url: https://www.ikea.com/in/en/p/micke-desk-black-brown-20354279/
+                      - generic [ref=f14e805]: "Option: MICKE, Desk, black-brown, 73x50 cm (28 3/4x19 5/8 \")"
+                      - img "Black-brown MICKE desk with single drawer and cable management." [ref=f14e806]
+              - generic [ref=f14e807]:
+                - generic [ref=f14e809]:
+                  - checkbox "Compare - Select for product comparison, Table and 4 chairs, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e810] [cursor=pointer]
+                  - generic [ref=f14e812]: Compare
+                - generic [ref=f14e814]:
+                  - link [ref=f14e816] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-black-s49608799/
+                    - img "SANDSBERG Table and 4 chairs, black black/black, 110x67 cm" [ref=f14e817]
+                    - img "SANDSBERG Table and 4 chairs, black black/black, 110x67 cm" [ref=f14e818]
+                  - button "Save \"SANDSBERG Table and 4 chairs\" to shopping list" [ref=f14e820] [cursor=pointer]
+                - generic [ref=f14e821]:
+                  - generic [ref=f14e824]:
+                    - heading "SANDSBERG, Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \") Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \")" [level=3] [ref=f14e826]:
+                      - link "SANDSBERG, Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e828] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-black-s49608799/
+                        - text: SANDSBERG
+                      - generic [ref=f14e829]: Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 ")
+                    - generic [ref=f14e833]:
+                      - generic [ref=f14e834]: Rs.8,390
+                      - generic [ref=f14e836]: Rs. 8390
+                  - button "Add \"SANDSBERG Table and 4 chairs\" to cart" [ref=f14e838] [cursor=pointer]
+                - 'button "Review: 4.4 out of 5 stars. Total reviews: (30)" [ref=f14e839] [cursor=pointer]':
+                  - generic [ref=f14e840]: "Review: 4.4 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e841]: (30)
+                - group "More options SANDSBERG" [ref=f14e843]:
+                  - generic [ref=f14e844]:
+                    - text: More options
+                    - generic [ref=f14e845]: SANDSBERG
+                  - generic [ref=f14e846] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \")" [checked] [ref=f14e847]'
+                    - 'link "Option: SANDSBERG, Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \") SANDSBERG Table and 4 chairs, black black/black, 110x67 cm" [ref=f14e848]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-black-s49608799/
+                      - generic [ref=f14e849]: "Option: SANDSBERG, Table and 4 chairs, black black/black, 110x67 cm (43 1/4x26 3/8 \")"
+                      - img "SANDSBERG Table and 4 chairs, black black/black, 110x67 cm" [ref=f14e850]
+                  - generic [ref=f14e851] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table and 4 chairs, black black/red-brown, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e852]'
+                    - 'link "Option: SANDSBERG, Table and 4 chairs, black black/red-brown, 110x67 cm (43 1/4x26 3/8 \") SANDSBERG Table and 4 chairs, black black/red-brown, 110x67 cm" [ref=f14e853]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-red-brown-s69608802/
+                      - generic [ref=f14e854]: "Option: SANDSBERG, Table and 4 chairs, black black/red-brown, 110x67 cm (43 1/4x26 3/8 \")"
+                      - img "SANDSBERG Table and 4 chairs, black black/red-brown, 110x67 cm" [ref=f14e855]
+                  - generic [ref=f14e856] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table and 4 chairs, black black/blue, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e857]'
+                    - 'link "Option: SANDSBERG, Table and 4 chairs, black black/blue, 110x67 cm (43 1/4x26 3/8 \") SANDSBERG Table and 4 chairs, black black/blue, 110x67 cm" [ref=f14e858]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-blue-s09608800/
+                      - generic [ref=f14e859]: "Option: SANDSBERG, Table and 4 chairs, black black/blue, 110x67 cm (43 1/4x26 3/8 \")"
+                      - img "SANDSBERG Table and 4 chairs, black black/blue, 110x67 cm" [ref=f14e860]
+                  - generic [ref=f14e861] [cursor=pointer]:
+                    - 'radio "Option: SANDSBERG, Table and 4 chairs, black black/white, 110x67 cm (43 1/4x26 3/8 \")" [ref=f14e862]'
+                    - 'link "Option: SANDSBERG, Table and 4 chairs, black black/white, 110x67 cm (43 1/4x26 3/8 \") SANDSBERG Table and 4 chairs, black black/white, 110x67 cm" [ref=f14e863]':
+                      - /url: https://www.ikea.com/in/en/p/sandsberg-table-and-4-chairs-black-black-white-s89608801/
+                      - generic [ref=f14e864]: "Option: SANDSBERG, Table and 4 chairs, black black/white, 110x67 cm (43 1/4x26 3/8 \")"
+                      - img "SANDSBERG Table and 4 chairs, black black/white, 110x67 cm" [ref=f14e865]
+              - generic [ref=f14e866]:
+                - generic [ref=f14e868]:
+                  - checkbox "Compare - Select for product comparison, Desk, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e869] [cursor=pointer]
+                  - generic [ref=f14e871]: Compare
+                - generic [ref=f14e873]:
+                  - link [ref=f14e875] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s39417154/
+                    - img "LAGKAPTEN white desk with rectangular top, metal legs." [ref=f14e876]
+                    - img "LAGKAPTEN / ADILS Desk, white, 140x60 cm" [ref=f14e877]
+                  - button "Save \"LAGKAPTEN / ADILS Desk\" to shopping list" [ref=f14e879] [cursor=pointer]
+                - generic [ref=f14e880]:
+                  - generic [ref=f14e883]:
+                    - heading "LAGKAPTEN / ADILS, Desk, white, 140x60 cm (55 1/8x23 5/8 \") Desk, white, 140x60 cm (55 1/8x23 5/8 \")" [level=3] [ref=f14e885]:
+                      - link "LAGKAPTEN / ADILS, Desk, white, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e887] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s39417154/
+                        - text: LAGKAPTEN / ADILS
+                      - generic [ref=f14e888]: Desk, white, 140x60 cm (55 1/8x23 5/8 ")
+                    - generic [ref=f14e892]:
+                      - generic [ref=f14e893]: Rs.5,990
+                      - generic [ref=f14e895]: Rs. 5990
+                  - button "Add \"LAGKAPTEN / ADILS Desk\" to cart" [ref=f14e897] [cursor=pointer]
+                - 'button "Review: 4.2 out of 5 stars. Total reviews: (233)" [ref=f14e898] [cursor=pointer]':
+                  - generic [ref=f14e899]: "Review: 4.2 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e900]: (233)
+                - group "More options LAGKAPTEN / ADILS" [ref=f14e902]:
+                  - generic [ref=f14e903]:
+                    - text: More options
+                    - generic [ref=f14e904]: LAGKAPTEN / ADILS
+                  - generic [ref=f14e905] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, white, 140x60 cm (55 1/8x23 5/8 \")" [checked] [ref=f14e906]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, white, 140x60 cm (55 1/8x23 5/8 \") LAGKAPTEN white desk with rectangular top, metal legs." [ref=f14e907]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s39417154/
+                      - generic [ref=f14e908]: "Option: LAGKAPTEN / ADILS, Desk, white, 140x60 cm (55 1/8x23 5/8 \")"
+                      - img "LAGKAPTEN white desk with rectangular top, metal legs." [ref=f14e909]
+                  - generic [ref=f14e910] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e911]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 140x60 cm (55 1/8x23 5/8 \") Is of a LAGKAPTEN table, black, rectangular, with a flat top and metal legs. Simple and modern design." [ref=f14e912]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-black-brown-black-s59417474/
+                      - generic [ref=f14e913]: "Option: LAGKAPTEN / ADILS, Desk, black-brown/black, 140x60 cm (55 1/8x23 5/8 \")"
+                      - img "Is of a LAGKAPTEN table, black, rectangular, with a flat top and metal legs. Simple and modern design." [ref=f14e914]
+                  - generic [ref=f14e915] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e916]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 140x60 cm (55 1/8x23 5/8 \") A LAGKAPTEN desk with a black table top and grey metal legs. Its rectangular, modern, and designed for easy assembly." [ref=f14e917]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-black-brown-dark-grey-s09417481/
+                      - generic [ref=f14e918]: "Option: LAGKAPTEN / ADILS, Desk, black-brown/dark grey, 140x60 cm (55 1/8x23 5/8 \")"
+                      - img "A LAGKAPTEN desk with a black table top and grey metal legs. Its rectangular, modern, and designed for easy assembly." [ref=f14e919]
+                  - generic [ref=f14e920] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e921]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 140x60 cm (55 1/8x23 5/8 \") A modern white desk with black metal legs, rectangular shape, sturdy design." [ref=f14e922]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-dark-grey-s09417160/
+                      - generic [ref=f14e923]: "Option: LAGKAPTEN / ADILS, Desk, white/dark grey, 140x60 cm (55 1/8x23 5/8 \")"
+                      - img "A modern white desk with black metal legs, rectangular shape, sturdy design." [ref=f14e924]
+                  - generic [ref=f14e925] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 140x60 cm (55 1/8x23 5/8 \")" [ref=f14e926]'
+                    - 'link "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 140x60 cm (55 1/8x23 5/8 \") LAGKAPTEN desk, grey, rectangular, metal legs. Modern office furniture." [ref=f14e927]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-grey-wood-effect-dark-grey-s59585373/
+                      - generic [ref=f14e928]: "Option: LAGKAPTEN / ADILS, Desk, grey/wood effect dark grey, 140x60 cm (55 1/8x23 5/8 \")"
+                      - img "LAGKAPTEN desk, grey, rectangular, metal legs. Modern office furniture." [ref=f14e929]
+                  - link "+3 more options are available." [ref=f14e930] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-adils-desk-white-s39417154/
+                    - generic [ref=f14e931]: "+3"
+              - generic [ref=f14e932]:
+                - generic [ref=f14e934]:
+                  - checkbox "Compare - Select for product comparison, Folding table, 67x67 cm (26 3/8x26 3/8 \")" [ref=f14e935] [cursor=pointer]
+                  - generic [ref=f14e937]: Compare
+                - generic [ref=f14e939]:
+                  - generic [ref=f14e940]:
+                    - paragraph [ref=f14e942]: Top seller
+                    - link [ref=f14e943] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/gunde-folding-table-black-70546894/
+                      - img "Black folding table with silver frame, sturdy metal, modern design." [ref=f14e944]
+                      - img "Modern kitchen with white cabinets, black GUNDE table under window, pendant lamp, clock, armchair with blanket." [ref=f14e945]
+                  - button "Save \"GUNDE Folding table\" to shopping list" [ref=f14e947] [cursor=pointer]
+                - generic [ref=f14e948]:
+                  - generic [ref=f14e951]:
+                    - heading "GUNDE, Folding table, black, 67x67 cm (26 3/8x26 3/8 \") Folding table, black, 67x67 cm (26 3/8x26 3/8 \")" [level=3] [ref=f14e953]:
+                      - link "GUNDE, Folding table, black, 67x67 cm (26 3/8x26 3/8 \")" [ref=f14e955] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/gunde-folding-table-black-70546894/
+                        - text: GUNDE
+                      - generic [ref=f14e956]: Folding table, black, 67x67 cm (26 3/8x26 3/8 ")
+                    - generic [ref=f14e960]:
+                      - generic [ref=f14e961]: Rs.2,990
+                      - generic [ref=f14e963]: Rs. 2990
+                  - button "Add \"GUNDE Folding table\" to cart" [ref=f14e965] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (155)" [ref=f14e966] [cursor=pointer]':
+                  - generic [ref=f14e967]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e968]: (155)
+              - generic [ref=f14e970]:
+                - generic [ref=f14e972]:
+                  - checkbox "Compare - Select for product comparison, Coffee table, 90x55 cm (35 3/8x21 5/8 \")" [ref=f14e973] [cursor=pointer]
+                  - generic [ref=f14e975]: Compare
+                - generic [ref=f14e977]:
+                  - generic [ref=f14e978]:
+                    - paragraph [ref=f14e980]: Top seller
+                    - link [ref=f14e981] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/lack-coffee-table-black-brown-20352987/
+                      - img "Displays a rectangular LACK coffee table in bLACK-brown with a lower shelf for storage, featuring a sleek and modern design." [ref=f14e982]
+                      - img "Modern living room with a white couch and dark coffee table. The table holds two cups and magazines." [ref=f14e983]
+                  - button "Save \"LACK Coffee table\" to shopping list" [ref=f14e985] [cursor=pointer]
+                - generic [ref=f14e986]:
+                  - generic [ref=f14e989]:
+                    - heading "LACK, Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \") Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \")" [level=3] [ref=f14e991]:
+                      - link "LACK, Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \")" [ref=f14e993] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/lack-coffee-table-black-brown-20352987/
+                        - text: LACK
+                      - generic [ref=f14e994]: Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 ")
+                    - generic [ref=f14e998]:
+                      - generic [ref=f14e999]: Rs.3,490
+                      - generic [ref=f14e1001]: Rs. 3490
+                  - button "Add \"LACK Coffee table\" to cart" [ref=f14e1003] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (4095)" [ref=f14e1004] [cursor=pointer]':
+                  - generic [ref=f14e1005]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1006]: (4095)
+                - group "More options LACK" [ref=f14e1008]:
+                  - generic [ref=f14e1009]:
+                    - text: More options
+                    - generic [ref=f14e1010]: LACK
+                  - generic [ref=f14e1011] [cursor=pointer]:
+                    - 'radio "Option: LACK, Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \")" [checked] [ref=f14e1012]'
+                    - 'link "Option: LACK, Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \") Displays a rectangular LACK coffee table in bLACK-brown with a lower shelf for storage, featuring a sleek and modern design." [ref=f14e1013]':
+                      - /url: https://www.ikea.com/in/en/p/lack-coffee-table-black-brown-20352987/
+                      - generic [ref=f14e1014]: "Option: LACK, Coffee table, black-brown, 90x55 cm (35 3/8x21 5/8 \")"
+                      - img "Displays a rectangular LACK coffee table in bLACK-brown with a lower shelf for storage, featuring a sleek and modern design." [ref=f14e1015]
+                  - generic [ref=f14e1016] [cursor=pointer]:
+                    - 'radio "Option: LACK, Coffee table, white stained oak effect, 90x55 cm (35 3/8x21 5/8 \")" [ref=f14e1017]'
+                    - 'link "Option: LACK, Coffee table, white stained oak effect, 90x55 cm (35 3/8x21 5/8 \") An IKEA LACK coffee table in light brown. It has a rectangular top and bottom shelf, with square wooden legs. The design is simple and functional." [ref=f14e1018]':
+                      - /url: https://www.ikea.com/in/en/p/lack-coffee-table-white-stained-oak-effect-90431533/
+                      - generic [ref=f14e1019]: "Option: LACK, Coffee table, white stained oak effect, 90x55 cm (35 3/8x21 5/8 \")"
+                      - img "An IKEA LACK coffee table in light brown. It has a rectangular top and bottom shelf, with square wooden legs. The design is simple and functional." [ref=f14e1020]
+                  - generic [ref=f14e1021] [cursor=pointer]:
+                    - 'radio "Option: LACK, Coffee table, white, 90x55 cm (35 3/8x21 5/8 \")" [ref=f14e1022]'
+                    - 'link "Option: LACK, Coffee table, white, 90x55 cm (35 3/8x21 5/8 \") A white LACK coffee table with a rectangular shape and simple design, featuring a bottom shelf for storage." [ref=f14e1023]':
+                      - /url: https://www.ikea.com/in/en/p/lack-coffee-table-white-70449906/
+                      - generic [ref=f14e1024]: "Option: LACK, Coffee table, white, 90x55 cm (35 3/8x21 5/8 \")"
+                      - img "A white LACK coffee table with a rectangular shape and simple design, featuring a bottom shelf for storage." [ref=f14e1025]
+              - generic [ref=f14e1026]:
+                - generic [ref=f14e1028]:
+                  - checkbox "Compare - Select for product comparison, Desk sit/stand, 117x60 cm (46 1/8x23 5/8 \")" [ref=f14e1029] [cursor=pointer]
+                  - generic [ref=f14e1031]: Compare
+                - generic [ref=f14e1033]:
+                  - link [ref=f14e1035] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/relatera-desk-sit-stand-white-s49560085/
+                    - img "The RELATERA white adjustable standing desk. It a flat surface and crank handle for height adjustment. The desk has white legs and feet for stability." [ref=f14e1036]
+                    - img "Adjustable white study desk & chair in childs room with drawings & school supplies." [ref=f14e1037]
+                  - button "Save \"RELATERA Desk sit/stand\" to shopping list" [ref=f14e1039] [cursor=pointer]
+                - generic [ref=f14e1040]:
+                  - generic [ref=f14e1043]:
+                    - heading "RELATERA, Desk sit/stand, white, 117x60 cm (46 1/8x23 5/8 \") Desk sit/stand, white, 117x60 cm (46 1/8x23 5/8 \")" [level=3] [ref=f14e1045]:
+                      - link "RELATERA, Desk sit/stand, white, 117x60 cm (46 1/8x23 5/8 \")" [ref=f14e1047] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/relatera-desk-sit-stand-white-s49560085/
+                        - text: RELATERA
+                      - generic [ref=f14e1048]: Desk sit/stand, white, 117x60 cm (46 1/8x23 5/8 ")
+                    - generic [ref=f14e1052]:
+                      - generic [ref=f14e1053]: Rs.12,990
+                      - generic [ref=f14e1055]: Rs. 12990
+                  - button "Add \"RELATERA Desk sit/stand\" to cart" [ref=f14e1057] [cursor=pointer]
+                - 'button "Review: 4.3 out of 5 stars. Total reviews: (64)" [ref=f14e1058] [cursor=pointer]':
+                  - generic [ref=f14e1059]: "Review: 4.3 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1060]: (64)
+              - generic [ref=f14e1062]:
+                - generic [ref=f14e1064]:
+                  - checkbox "Compare - Select for product comparison, Gaming desk, 160x80 cm (63x31 1/2 \")" [ref=f14e1065] [cursor=pointer]
+                  - generic [ref=f14e1067]: Compare
+                - generic [ref=f14e1069]:
+                  - generic [ref=f14e1070]:
+                    - paragraph [ref=f14e1072]: Top seller
+                    - link [ref=f14e1073] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/utespelare-gaming-desk-black-40500350/
+                      - 'img "UTESPELARE gaming desk: black, metal mesh back, adjustable legs, large rectangular top." [ref=f14e1074]'
+                      - img "Modern home office with black uUTESPELARE desk, gaming chair, and minimalist decor." [ref=f14e1075]
+                  - button "Save \"UTESPELARE Gaming desk\" to shopping list" [ref=f14e1077] [cursor=pointer]
+                - generic [ref=f14e1078]:
+                  - generic [ref=f14e1081]:
+                    - heading "UTESPELARE, Gaming desk, black, 160x80 cm (63x31 1/2 \") Gaming desk, black, 160x80 cm (63x31 1/2 \")" [level=3] [ref=f14e1083]:
+                      - link "UTESPELARE, Gaming desk, black, 160x80 cm (63x31 1/2 \")" [ref=f14e1085] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/utespelare-gaming-desk-black-40500350/
+                        - text: UTESPELARE
+                      - generic [ref=f14e1086]: Gaming desk, black, 160x80 cm (63x31 1/2 ")
+                    - generic [ref=f14e1090]:
+                      - generic [ref=f14e1091]: Rs.15,990
+                      - generic [ref=f14e1093]: Rs. 15990
+                  - button "Add \"UTESPELARE Gaming desk\" to cart" [ref=f14e1095] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (697)" [ref=f14e1096] [cursor=pointer]':
+                  - generic [ref=f14e1097]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1098]: (697)
+                - group "More options UTESPELARE" [ref=f14e1100]:
+                  - generic [ref=f14e1101]:
+                    - text: More options
+                    - generic [ref=f14e1102]: UTESPELARE
+                  - generic [ref=f14e1103] [cursor=pointer]:
+                    - 'radio "Option: UTESPELARE, Gaming desk, black, 160x80 cm (63x31 1/2 \")" [checked] [ref=f14e1104]'
+                    - 'link "Option: UTESPELARE, Gaming desk, black, 160x80 cm (63x31 1/2 \") UTESPELARE gaming desk: black, metal mesh back, adjustable legs, large rectangular top." [ref=f14e1105]':
+                      - /url: https://www.ikea.com/in/en/p/utespelare-gaming-desk-black-40500350/
+                      - generic [ref=f14e1106]: "Option: UTESPELARE, Gaming desk, black, 160x80 cm (63x31 1/2 \")"
+                      - 'img "UTESPELARE gaming desk: black, metal mesh back, adjustable legs, large rectangular top." [ref=f14e1107]'
+                  - generic [ref=f14e1108] [cursor=pointer]:
+                    - 'radio "Option: UTESPELARE, Gaming desk, ash effect/grey, 160x80 cm (63x31 1/2 \")" [ref=f14e1109]'
+                    - 'link "Option: UTESPELARE, Gaming desk, ash effect/grey, 160x80 cm (63x31 1/2 \") UTESPELARE desk, light wood top, grey metal a-frame legs, mesh back." [ref=f14e1110]':
+                      - /url: https://www.ikea.com/in/en/p/utespelare-gaming-desk-ash-effect-grey-90571533/
+                      - generic [ref=f14e1111]: "Option: UTESPELARE, Gaming desk, ash effect/grey, 160x80 cm (63x31 1/2 \")"
+                      - img "UTESPELARE desk, light wood top, grey metal a-frame legs, mesh back." [ref=f14e1112]
+              - generic [ref=f14e1113]:
+                - generic [ref=f14e1115]:
+                  - checkbox "Compare - Select for product comparison, Desk, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e1116] [cursor=pointer]
+                  - generic [ref=f14e1118]: Compare
+                - generic [ref=f14e1120]:
+                  - link [ref=f14e1122] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/linnmon-spaend-desk-white-s49563866/
+                    - img "A white LINNMON desk with a sleek design. The desk has a rectangular white top and four angled metal legs for stability." [ref=f14e1123]
+                    - img "Modern office with LINNMON desk, chair, shelves, and bulletin board." [ref=f14e1124]
+                  - button "Save \"LINNMON / SPÄND Desk\" to shopping list" [ref=f14e1126] [cursor=pointer]
+                - generic [ref=f14e1127]:
+                  - generic [ref=f14e1130]:
+                    - heading "LINNMON / SPÄND, Desk, white, 100x60 cm (39 3/8x23 5/8 \") Desk, white, 100x60 cm (39 3/8x23 5/8 \")" [level=3] [ref=f14e1132]:
+                      - link "LINNMON / SPÄND, Desk, white, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e1134] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/linnmon-spaend-desk-white-s49563866/
+                        - text: LINNMON / SPÄND
+                      - generic [ref=f14e1135]: Desk, white, 100x60 cm (39 3/8x23 5/8 ")
+                    - generic [ref=f14e1139]:
+                      - generic [ref=f14e1140]: Rs.3,990
+                      - generic [ref=f14e1142]: Rs. 3990
+                  - button "Add \"LINNMON / SPÄND Desk\" to cart" [ref=f14e1144] [cursor=pointer]
+                - 'button "Review: 3.9 out of 5 stars. Total reviews: (19)" [ref=f14e1145] [cursor=pointer]':
+                  - generic [ref=f14e1146]: "Review: 3.9 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1147]: (19)
+                - group "More options LINNMON / SPÄND" [ref=f14e1149]:
+                  - generic [ref=f14e1150]:
+                    - text: More options
+                    - generic [ref=f14e1151]: LINNMON / SPÄND
+                  - generic [ref=f14e1152] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / SPÄND, Desk, white, 100x60 cm (39 3/8x23 5/8 \")" [checked] [ref=f14e1153]'
+                    - 'link "Option: LINNMON / SPÄND, Desk, white, 100x60 cm (39 3/8x23 5/8 \") A white LINNMON desk with a sleek design. The desk has a rectangular white top and four angled metal legs for stability." [ref=f14e1154]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-spaend-desk-white-s49563866/
+                      - generic [ref=f14e1155]: "Option: LINNMON / SPÄND, Desk, white, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "A white LINNMON desk with a sleek design. The desk has a rectangular white top and four angled metal legs for stability." [ref=f14e1156]
+                  - generic [ref=f14e1157] [cursor=pointer]:
+                    - 'radio "Option: LINNMON / SPÄND, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \")" [ref=f14e1158]'
+                    - 'link "Option: LINNMON / SPÄND, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \") A LINNMON desk with a black top and white metal legs. It is modern, rectangular, and eco-friendly." [ref=f14e1159]':
+                      - /url: https://www.ikea.com/in/en/p/linnmon-spaend-desk-black-brown-white-s09563873/
+                      - generic [ref=f14e1160]: "Option: LINNMON / SPÄND, Desk, black-brown/white, 100x60 cm (39 3/8x23 5/8 \")"
+                      - img "A LINNMON desk with a black top and white metal legs. It is modern, rectangular, and eco-friendly." [ref=f14e1161]
+              - link "Outdoor planner Create an outdoor area you’ll love" [ref=f14e1162] [cursor=pointer]:
+                - /url: https://www.ikea.com/addon-app/space/platform/latest/in/en/?forceStartFromScratch=true#/room/outdoor
+                - generic [ref=f14e1164]:
+                  - paragraph [ref=f14e1165]: Outdoor planner
+                  - paragraph [ref=f14e1166]: Create an outdoor area you’ll love
+              - generic [ref=f14e1171]:
+                - generic [ref=f14e1173]:
+                  - checkbox "Compare - Select for product comparison, Desk, 140x65 cm (55 1/8x25 5/8 \")" [ref=f14e1174] [cursor=pointer]
+                  - generic [ref=f14e1176]: Compare
+                - generic [ref=f14e1178]:
+                  - generic [ref=f14e1179]:
+                    - paragraph [ref=f14e1181]: Top seller
+                    - link [ref=f14e1182] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/malm-desk-white-50361754/
+                      - img "A white ikea MALM desk with a rectangular top, minimalist design, and storage unit on the right side." [ref=f14e1183]
+                      - img "Well-organized home office with white MALM desk, black chair, and shelves holding books, decor, and office supplies." [ref=f14e1184]
+                  - button "Save \"MALM Desk\" to shopping list" [ref=f14e1186] [cursor=pointer]
+                - generic [ref=f14e1187]:
+                  - generic [ref=f14e1190]:
+                    - heading "MALM, Desk, white, 140x65 cm (55 1/8x25 5/8 \") Desk, white, 140x65 cm (55 1/8x25 5/8 \")" [level=3] [ref=f14e1192]:
+                      - link "MALM, Desk, white, 140x65 cm (55 1/8x25 5/8 \")" [ref=f14e1194] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/malm-desk-white-50361754/
+                        - text: MALM
+                      - generic [ref=f14e1195]: Desk, white, 140x65 cm (55 1/8x25 5/8 ")
+                    - generic [ref=f14e1199]:
+                      - generic [ref=f14e1200]: Rs.15,990
+                      - generic [ref=f14e1202]: Rs. 15990
+                  - button "Add \"MALM Desk\" to cart" [ref=f14e1204] [cursor=pointer]
+                - 'button "Review: 4.5 out of 5 stars. Total reviews: (878)" [ref=f14e1205] [cursor=pointer]':
+                  - generic [ref=f14e1206]: "Review: 4.5 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1207]: (878)
+              - generic [ref=f14e1209]:
+                - generic [ref=f14e1211]:
+                  - checkbox "Compare - Select for product comparison, Desk, 200x60 cm (78 3/4x23 5/8 \")" [ref=f14e1212] [cursor=pointer]
+                  - generic [ref=f14e1214]: Compare
+                - generic [ref=f14e1216]:
+                  - link [ref=f14e1218] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s39417620/
+                    - 'img "LAGKAPTEN: white desk with two 5-drawer units, sleek design, practical storage." [ref=f14e1219]'
+                    - img "Creative home office with LAGKAPTEN white desk, chair, and drawers. Wall decorated with notes and art. Plants and origami flowers." [ref=f14e1220]
+                  - button "Save \"LAGKAPTEN / ALEX Desk\" to shopping list" [ref=f14e1222] [cursor=pointer]
+                - generic [ref=f14e1223]:
+                  - generic [ref=f14e1226]:
+                    - heading "LAGKAPTEN / ALEX, Desk, white, 200x60 cm (78 3/4x23 5/8 \") Desk, white, 200x60 cm (78 3/4x23 5/8 \")" [level=3] [ref=f14e1228]:
+                      - link "LAGKAPTEN / ALEX, Desk, white, 200x60 cm (78 3/4x23 5/8 \")" [ref=f14e1230] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s39417620/
+                        - text: LAGKAPTEN / ALEX
+                      - generic [ref=f14e1231]: Desk, white, 200x60 cm (78 3/4x23 5/8 ")
+                    - generic [ref=f14e1235]:
+                      - generic [ref=f14e1236]: Rs.21,490
+                      - generic [ref=f14e1238]: Rs. 21490
+                  - button "Add \"LAGKAPTEN / ALEX Desk\" to cart" [ref=f14e1240] [cursor=pointer]
+                - 'button "Review: 4.6 out of 5 stars. Total reviews: (343)" [ref=f14e1241] [cursor=pointer]':
+                  - generic [ref=f14e1242]: "Review: 4.6 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1243]: (343)
+                - group "More options LAGKAPTEN / ALEX" [ref=f14e1245]:
+                  - generic [ref=f14e1246]:
+                    - text: More options
+                    - generic [ref=f14e1247]: LAGKAPTEN / ALEX
+                  - generic [ref=f14e1248] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, white, 200x60 cm (78 3/4x23 5/8 \")" [checked] [ref=f14e1249]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, white, 200x60 cm (78 3/4x23 5/8 \") LAGKAPTEN: white desk with two 5-drawer units, sleek design, practical storage." [ref=f14e1250]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-s39417620/
+                      - generic [ref=f14e1251]: "Option: LAGKAPTEN / ALEX, Desk, white, 200x60 cm (78 3/4x23 5/8 \")"
+                      - 'img "LAGKAPTEN: white desk with two 5-drawer units, sleek design, practical storage." [ref=f14e1252]'
+                  - generic [ref=f14e1253] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 200x60 cm (78 3/4x23 5/8 \")" [ref=f14e1254]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 200x60 cm (78 3/4x23 5/8 \") Black ikea LAGKAPTEN desk with two drawer units." [ref=f14e1255]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-black-brown-black-s49417691/
+                      - generic [ref=f14e1256]: "Option: LAGKAPTEN / ALEX, Desk, black-brown/black, 200x60 cm (78 3/4x23 5/8 \")"
+                      - img "Black ikea LAGKAPTEN desk with two drawer units." [ref=f14e1257]
+                  - generic [ref=f14e1258] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 200x60 cm (78 3/4x23 5/8 \")" [ref=f14e1259]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 200x60 cm (78 3/4x23 5/8 \") LAGKAPTEN desk: black top, white drawers, modern design. Sturdy legs, five drawers." [ref=f14e1260]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-black-brown-white-s09417688/
+                      - generic [ref=f14e1261]: "Option: LAGKAPTEN / ALEX, Desk, black-brown/white, 200x60 cm (78 3/4x23 5/8 \")"
+                      - 'img "LAGKAPTEN desk: black top, white drawers, modern design. Sturdy legs, five drawers." [ref=f14e1262]'
+                  - generic [ref=f14e1263] [cursor=pointer]:
+                    - 'radio "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 200x60 cm (78 3/4x23 5/8 \")" [ref=f14e1264]'
+                    - 'link "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 200x60 cm (78 3/4x23 5/8 \") White LAGKAPTEN desk with two black drawer units, rectangular shape, sleek design." [ref=f14e1265]':
+                      - /url: https://www.ikea.com/in/en/p/lagkapten-alex-desk-white-black-brown-s59417624/
+                      - generic [ref=f14e1266]: "Option: LAGKAPTEN / ALEX, Desk, white/black-brown, 200x60 cm (78 3/4x23 5/8 \")"
+                      - img "White LAGKAPTEN desk with two black drawer units, rectangular shape, sleek design." [ref=f14e1267]
+              - generic [ref=f14e1268]:
+                - generic [ref=f14e1270]:
+                  - checkbox "Compare - Select for product comparison, Tray table, 45x53 cm (17 1/2x20 5/8 \")" [ref=f14e1271] [cursor=pointer]
+                  - generic [ref=f14e1273]: Compare
+                - generic [ref=f14e1275]:
+                  - generic [ref=f14e1276]:
+                    - paragraph [ref=f14e1278]: Top seller
+                    - link [ref=f14e1279] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/p/gladom-tray-table-black-00411997/
+                      - img "A small, round GLADOM side table in black. It a removable tray top for convenience and is supported by a sturdy metal frame." [ref=f14e1280]
+                      - img "Person hands holding wine glasses on a GLADOM round metal coffee table with tray and books." [ref=f14e1281]
+                  - button "Save \"GLADOM Tray table\" to shopping list" [ref=f14e1283] [cursor=pointer]
+                - generic [ref=f14e1284]:
+                  - generic [ref=f14e1287]:
+                    - heading "GLADOM, Tray table, black, 45x53 cm (17 1/2x20 5/8 \") Tray table, black, 45x53 cm (17 1/2x20 5/8 \")" [level=3] [ref=f14e1289]:
+                      - link "GLADOM, Tray table, black, 45x53 cm (17 1/2x20 5/8 \")" [ref=f14e1291] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/gladom-tray-table-black-00411997/
+                        - text: GLADOM
+                      - generic [ref=f14e1292]: Tray table, black, 45x53 cm (17 1/2x20 5/8 ")
+                    - generic [ref=f14e1296]:
+                      - generic [ref=f14e1297]: Rs.1,290
+                      - generic [ref=f14e1299]: Rs. 1290
+                  - button "Add \"GLADOM Tray table\" to cart" [ref=f14e1301] [cursor=pointer]
+                - 'button "Review: 4.7 out of 5 stars. Total reviews: (3149)" [ref=f14e1302] [cursor=pointer]':
+                  - generic [ref=f14e1303]: "Review: 4.7 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1304]: (3149)
+                - group "More options GLADOM" [ref=f14e1306]:
+                  - generic [ref=f14e1307]:
+                    - text: More options
+                    - generic [ref=f14e1308]: GLADOM
+                  - generic [ref=f14e1309] [cursor=pointer]:
+                    - 'radio "Option: GLADOM, Tray table, black, 45x53 cm (17 1/2x20 5/8 \")" [checked] [ref=f14e1310]'
+                    - 'link "Option: GLADOM, Tray table, black, 45x53 cm (17 1/2x20 5/8 \") A small, round GLADOM side table in black. It a removable tray top for convenience and is supported by a sturdy metal frame." [ref=f14e1311]':
+                      - /url: https://www.ikea.com/in/en/p/gladom-tray-table-black-00411997/
+                      - generic [ref=f14e1312]: "Option: GLADOM, Tray table, black, 45x53 cm (17 1/2x20 5/8 \")"
+                      - img "A small, round GLADOM side table in black. It a removable tray top for convenience and is supported by a sturdy metal frame." [ref=f14e1313]
+                  - generic [ref=f14e1314] [cursor=pointer]:
+                    - 'radio "Option: GLADOM, Tray table, dark grey-beige, 45x53 cm (17 1/2x20 5/8 \")" [ref=f14e1315]'
+                    - 'link "Option: GLADOM, Tray table, dark grey-beige, 45x53 cm (17 1/2x20 5/8 \") A beige GLADOM side table with a round, removable tray top and four angled legs for stability." [ref=f14e1316]':
+                      - /url: https://www.ikea.com/in/en/p/gladom-tray-table-dark-grey-beige-10513764/
+                      - generic [ref=f14e1317]: "Option: GLADOM, Tray table, dark grey-beige, 45x53 cm (17 1/2x20 5/8 \")"
+                      - img "A beige GLADOM side table with a round, removable tray top and four angled legs for stability." [ref=f14e1318]
+                  - generic [ref=f14e1319] [cursor=pointer]:
+                    - 'radio "Option: GLADOM, Tray table, dark grey-green, 45x53 cm (17 1/2x20 5/8 \")" [ref=f14e1320]'
+                    - 'link "Option: GLADOM, Tray table, dark grey-green, 45x53 cm (17 1/2x20 5/8 \") Green GLADOM round tray table with metallic legs." [ref=f14e1321]':
+                      - /url: https://www.ikea.com/in/en/p/gladom-tray-table-dark-grey-green-50578452/
+                      - generic [ref=f14e1322]: "Option: GLADOM, Tray table, dark grey-green, 45x53 cm (17 1/2x20 5/8 \")"
+                      - img "Green GLADOM round tray table with metallic legs." [ref=f14e1323]
+                  - generic [ref=f14e1324] [cursor=pointer]:
+                    - 'radio "Option: GLADOM, Tray table, white, 45x53 cm (17 1/2x20 5/8 \")" [ref=f14e1325]'
+                    - 'link "Option: GLADOM, Tray table, white, 45x53 cm (17 1/2x20 5/8 \") A white GLADOM side table with a round top and metal legs. The tray is removable for convenience." [ref=f14e1326]':
+                      - /url: https://www.ikea.com/in/en/p/gladom-tray-table-white-50337820/
+                      - generic [ref=f14e1327]: "Option: GLADOM, Tray table, white, 45x53 cm (17 1/2x20 5/8 \")"
+                      - img "A white GLADOM side table with a round top and metal legs. The tray is removable for convenience." [ref=f14e1328]
+              - generic [ref=f14e1329]:
+                - generic [ref=f14e1331]:
+                  - checkbox "Compare - Select for product comparison, Desk, 120x70 cm (47 1/4x27 1/2 \")" [ref=f14e1332] [cursor=pointer]
+                  - generic [ref=f14e1334]: Compare
+                - generic [ref=f14e1336]:
+                  - link [ref=f14e1338] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/p/trotten-desk-beige-white-s29434390/
+                    - img "A TROTTEN desk, light beige, with white metal a-frame legs. Its compact, modern, and suitable for small spaces." [ref=f14e1339]
+                    - img "Home office with TROTTEN desk, chair, plants." [ref=f14e1340]
+                  - button "Save \"TROTTEN Desk\" to shopping list" [ref=f14e1342] [cursor=pointer]
+                - generic [ref=f14e1343]:
+                  - generic [ref=f14e1346]:
+                    - heading "TROTTEN, Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \") Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \")" [level=3] [ref=f14e1348]:
+                      - link "TROTTEN, Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \")" [ref=f14e1350] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/trotten-desk-beige-white-s29434390/
+                        - text: TROTTEN
+                      - generic [ref=f14e1351]: Desk, beige/white, 120x70 cm (47 1/4x27 1/2 ")
+                    - generic [ref=f14e1355]:
+                      - generic [ref=f14e1356]: Rs.8,990
+                      - generic [ref=f14e1358]: Rs. 8990
+                  - button "Add \"TROTTEN Desk\" to cart" [ref=f14e1360] [cursor=pointer]
+                - 'button "Review: 4.8 out of 5 stars. Total reviews: (165)" [ref=f14e1361] [cursor=pointer]':
+                  - generic [ref=f14e1362]: "Review: 4.8 out of 5 stars. Total reviews:"
+                  - generic [ref=f14e1363]: (165)
+                - group "More options TROTTEN" [ref=f14e1365]:
+                  - generic [ref=f14e1366]:
+                    - text: More options
+                    - generic [ref=f14e1367]: TROTTEN
+                  - generic [ref=f14e1368] [cursor=pointer]:
+                    - 'radio "Option: TROTTEN, Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \")" [checked] [ref=f14e1369]'
+                    - 'link "Option: TROTTEN, Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \") A TROTTEN desk, light beige, with white metal a-frame legs. Its compact, modern, and suitable for small spaces." [ref=f14e1370]':
+                      - /url: https://www.ikea.com/in/en/p/trotten-desk-beige-white-s29434390/
+                      - generic [ref=f14e1371]: "Option: TROTTEN, Desk, beige/white, 120x70 cm (47 1/4x27 1/2 \")"
+                      - img "A TROTTEN desk, light beige, with white metal a-frame legs. Its compact, modern, and suitable for small spaces." [ref=f14e1372]
+                  - generic [ref=f14e1373] [cursor=pointer]:
+                    - 'radio "Option: TROTTEN, Desk, beige/anthracite, 120x70 cm (47 1/4x27 1/2 \")" [ref=f14e1374]'
+                    - 'link "Option: TROTTEN, Desk, beige/anthracite, 120x70 cm (47 1/4x27 1/2 \") A TROTTEN desk in beige with black metal legs in an a-shape." [ref=f14e1375]':
+                      - /url: https://www.ikea.com/in/en/p/trotten-desk-beige-anthracite-s89429569/
+                      - generic [ref=f14e1376]: "Option: TROTTEN, Desk, beige/anthracite, 120x70 cm (47 1/4x27 1/2 \")"
+                      - img "A TROTTEN desk in beige with black metal legs in an a-shape." [ref=f14e1377]
+                  - generic [ref=f14e1378] [cursor=pointer]:
+                    - 'radio "Option: TROTTEN, Desk, white, 120x70 cm (47 1/4x27 1/2 \")" [ref=f14e1379]'
+                    - 'link "Option: TROTTEN, Desk, white, 120x70 cm (47 1/4x27 1/2 \") Small white TROTTEN desk with a-leg design for efficient space use." [ref=f14e1380]':
+                      - /url: https://www.ikea.com/in/en/p/trotten-desk-white-s09424943/
+                      - generic [ref=f14e1381]: "Option: TROTTEN, Desk, white, 120x70 cm (47 1/4x27 1/2 \")"
+                      - img "Small white TROTTEN desk with a-leg design for efficient space use." [ref=f14e1382]
+                  - generic [ref=f14e1383] [cursor=pointer]:
+                    - 'radio "Option: TROTTEN, Desk, white/anthracite, 120x70 cm (47 1/4x27 1/2 \")" [ref=f14e1384]'
+                    - 'link "Option: TROTTEN, Desk, white/anthracite, 120x70 cm (47 1/4x27 1/2 \") A white TROTTEN desk with black metal legs, rectangular shape, melamine surface." [ref=f14e1385]':
+                      - /url: https://www.ikea.com/in/en/p/trotten-desk-white-anthracite-s29429572/
+                      - generic [ref=f14e1386]: "Option: TROTTEN, Desk, white/anthracite, 120x70 cm (47 1/4x27 1/2 \")"
+                      - img "A white TROTTEN desk with black metal legs, rectangular shape, melamine surface." [ref=f14e1387]
+            - generic [ref=f14e1388]:
+              - paragraph [ref=f14e1389]: Showing 24 of 332 results
+              - progressbar [ref=f14e1390]
+              - link "Show more products" [ref=f14e1391] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/search/?q=table&page=2#products-page-2
+                - generic: Show more
+        - generic [ref=f14e1392]:
+          - generic [ref=f14e1393]:
+            - heading "Related Content" [level=2] [ref=f14e1394]
+            - paragraph [ref=f14e1396]: 1081 content results
+          - generic [ref=f14e1397]:
+            - link "Skip listing" [ref=f14e1398] [cursor=pointer]:
+              - /url: "#plp--carousel__content-shelf-carousel-skip-btn"
+            - list [ref=f14e1400]:
+              - listitem [ref=f14e1401]:
+                - link "IKEA Kreativ Choose the best dining furniture for your space" [ref=f14e1402] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/home-design/#value-prop
+                  - generic [ref=f14e1404]:
+                    - paragraph [ref=f14e1405]: IKEA Kreativ
+                    - paragraph [ref=f14e1406]: Choose the best dining furniture for your space
+              - listitem [ref=f14e1411]:
+                - link "IKEA Kreativ Trying to decide? Visualize nightstands and side tables in your space" [ref=f14e1412] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/home-design/?roomType=bedroom&furnishingType=FULLY_FURNISHED#value-prop
+                  - generic [ref=f14e1414]:
+                    - paragraph [ref=f14e1415]: IKEA Kreativ
+                    - paragraph [ref=f14e1416]: Trying to decide? Visualize nightstands and side tables in your space
+              - listitem [ref=f14e1421]:
+                - link "Outdoor planner Create an outdoor area you’ll love" [ref=f14e1422] [cursor=pointer]:
+                  - /url: https://www.ikea.com/addon-app/space/platform/latest/in/en/?forceStartFromScratch=true#/room/outdoor
+                  - generic [ref=f14e1424]:
+                    - paragraph [ref=f14e1425]: Outdoor planner
+                    - paragraph [ref=f14e1426]: Create an outdoor area you’ll love
+              - listitem [ref=f14e1431]:
+                - link "Office planner Design your own workspace" [ref=f14e1432] [cursor=pointer]:
+                  - /url: https://www.ikea.com/addon-app/space/platform/latest/in/en/#/room/workspace
+                  - generic [ref=f14e1434]:
+                    - paragraph [ref=f14e1435]: Office planner
+                    - paragraph [ref=f14e1436]: Design your own workspace
+              - listitem [ref=f14e1441]:
+                - link "Category Table lamps" [ref=f14e1442] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/table-lamps-10732/
+                  - generic [ref=f14e1444]:
+                    - paragraph [ref=f14e1445]: Category
+                    - paragraph [ref=f14e1446]: Table lamps
+              - listitem [ref=f14e1450]:
+                - link "Category Conference table & chair sets" [ref=f14e1451] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/conference-table-chair-sets-700424/
+                  - generic [ref=f14e1453]:
+                    - paragraph [ref=f14e1454]: Category
+                    - paragraph [ref=f14e1455]: Conference table & chair sets
+              - listitem [ref=f14e1459]:
+                - link "Category Wall & table clocks" [ref=f14e1460] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/wall-table-clocks-10785/
+                  - generic [ref=f14e1462]:
+                    - paragraph [ref=f14e1463]: Category
+                    - paragraph [ref=f14e1464]: Wall & table clocks
+              - listitem [ref=f14e1468]:
+                - link "Category Bedside tables" [ref=f14e1469] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/bedside-tables-20656/
+                  - generic [ref=f14e1471]:
+                    - paragraph [ref=f14e1472]: Category
+                    - paragraph [ref=f14e1473]: Bedside tables
+              - listitem [ref=f14e1477]:
+                - link "Category Table light decorations" [ref=f14e1478] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/table-light-decorations-700179/
+                  - generic [ref=f14e1480]:
+                    - paragraph [ref=f14e1481]: Category
+                    - paragraph [ref=f14e1482]: Table light decorations
+              - listitem [ref=f14e1486]:
+                - link "Category Dressing tables" [ref=f14e1487] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/dressing-tables-20657/
+                  - generic [ref=f14e1489]:
+                    - paragraph [ref=f14e1490]: Category
+                    - paragraph [ref=f14e1491]: Dressing tables
+              - listitem [ref=f14e1495]:
+                - link "Category Outdoor table lamps" [ref=f14e1496] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/outdoor-table-lamps-700617/
+                  - generic [ref=f14e1498]:
+                    - paragraph [ref=f14e1499]: Category
+                    - paragraph [ref=f14e1500]: Outdoor table lamps
+              - listitem [ref=f14e1504]:
+                - link "Category Outdoor tables" [ref=f14e1505] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/outdoor-tables-700191/
+                  - generic [ref=f14e1507]:
+                    - paragraph [ref=f14e1508]: Category
+                    - paragraph [ref=f14e1509]: Outdoor tables
+            - generic [ref=f14e1514] [cursor=pointer]
+        - generic [ref=f14e1517]:
+          - heading "Go to category" [level=2] [ref=f14e1519]
+          - generic [ref=f14e1520]:
+            - link "Skip listing" [ref=f14e1521] [cursor=pointer]:
+              - /url: "#plp--carousel__category-carousel-skip-btn"
+            - list [ref=f14e1523]:
+              - listitem [ref=f14e1524]:
+                - link "Category Table lamps" [ref=f14e1525] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/table-lamps-10732/
+                  - generic [ref=f14e1527]:
+                    - paragraph [ref=f14e1528]: Category
+                    - paragraph [ref=f14e1529]: Table lamps
+              - listitem [ref=f14e1533]:
+                - link "Category Christmas Table Decoration" [ref=f14e1534] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/christmas-table-decoration-49156/
+                  - generic [ref=f14e1536]:
+                    - paragraph [ref=f14e1537]: Category
+                    - paragraph [ref=f14e1538]: Christmas Table Decoration
+              - listitem [ref=f14e1542]:
+                - link "Category Outdoor table lamps" [ref=f14e1543] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/outdoor-table-lamps-700617/
+                  - generic [ref=f14e1545]:
+                    - paragraph [ref=f14e1546]: Category
+                    - paragraph [ref=f14e1547]: Outdoor table lamps
+              - listitem [ref=f14e1551]:
+                - link "Category Table light decorations" [ref=f14e1552] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/table-light-decorations-700179/
+                  - generic [ref=f14e1554]:
+                    - paragraph [ref=f14e1555]: Category
+                    - paragraph [ref=f14e1556]: Table light decorations
+              - listitem [ref=f14e1560]:
+                - link "Category Wall & table clocks" [ref=f14e1561] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/wall-table-clocks-10785/
+                  - generic [ref=f14e1563]:
+                    - paragraph [ref=f14e1564]: Category
+                    - paragraph [ref=f14e1565]: Wall & table clocks
+              - listitem [ref=f14e1569]:
+                - link "Category Conference table & chair sets" [ref=f14e1570] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/conference-table-chair-sets-700424/
+                  - generic [ref=f14e1572]:
+                    - paragraph [ref=f14e1573]: Category
+                    - paragraph [ref=f14e1574]: Conference table & chair sets
+              - listitem [ref=f14e1578]:
+                - link "Category SKÅLSTA table & chair parts" [ref=f14e1579] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/skalsta-table-chair-parts-700685/
+                  - generic [ref=f14e1581]:
+                    - paragraph [ref=f14e1582]: Category
+                    - paragraph [ref=f14e1583]: SKÅLSTA table & chair parts
+              - listitem [ref=f14e1587]:
+                - link "Category Table cloth and accessories" [ref=f14e1588] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/table-linen-20538/
+                  - generic [ref=f14e1590]:
+                    - paragraph [ref=f14e1591]: Category
+                    - paragraph [ref=f14e1592]: Table cloth and accessories
+              - listitem [ref=f14e1596]:
+                - link "Category Bedside tables" [ref=f14e1597] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/bedside-tables-20656/
+                  - generic [ref=f14e1599]:
+                    - paragraph [ref=f14e1600]: Category
+                    - paragraph [ref=f14e1601]: Bedside tables
+              - listitem [ref=f14e1605]:
+                - link "Category Changing tables" [ref=f14e1606] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/changing-tables-45783/
+                  - generic [ref=f14e1608]:
+                    - paragraph [ref=f14e1609]: Category
+                    - paragraph [ref=f14e1610]: Changing tables
+              - listitem [ref=f14e1614]:
+                - link "Category Dressing tables" [ref=f14e1615] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/dressing-tables-20657/
+                  - generic [ref=f14e1617]:
+                    - paragraph [ref=f14e1618]: Category
+                    - paragraph [ref=f14e1619]: Dressing tables
+              - listitem [ref=f14e1623]:
+                - link "Category Outdoor tables" [ref=f14e1624] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/cat/outdoor-tables-700191/
+                  - generic [ref=f14e1626]:
+                    - paragraph [ref=f14e1627]: Category
+                    - paragraph [ref=f14e1628]: Outdoor tables
+            - generic [ref=f14e1633] [cursor=pointer]
+        - heading "Others also searched for" [level=2] [ref=f14e1636]
+        - list [ref=f14e1637]:
+          - listitem [ref=f14e1638]:
+            - link "chair (232)" [ref=f14e1639] [cursor=pointer]:
+              - /url: "?q=chair"
+              - text: chair
+              - generic [ref=f14e1640]: (232)
+          - listitem [ref=f14e1641]:
+            - link "table office (142)" [ref=f14e1642] [cursor=pointer]:
+              - /url: "?q=table office"
+              - text: table office
+              - generic [ref=f14e1643]: (142)
+          - listitem [ref=f14e1644]:
+            - link "study table (179)" [ref=f14e1645] [cursor=pointer]:
+              - /url: "?q=study table"
+              - text: study table
+              - generic [ref=f14e1646]: (179)
+          - listitem [ref=f14e1647]:
+            - link "table with drawer (60)" [ref=f14e1648] [cursor=pointer]:
+              - /url: "?q=table with drawer"
+              - text: table with drawer
+              - generic [ref=f14e1649]: (60)
+          - listitem [ref=f14e1650]:
+            - link "table for living room (32)" [ref=f14e1651] [cursor=pointer]:
+              - /url: "?q=table for living room"
+              - text: table for living room
+              - generic [ref=f14e1652]: (32)
+          - listitem [ref=f14e1653]:
+            - link "coffee table (65)" [ref=f14e1654] [cursor=pointer]:
+              - /url: "?q=coffee table"
+              - text: coffee table
+              - generic [ref=f14e1655]: (65)
+          - listitem [ref=f14e1656]:
+            - link "dining table (195)" [ref=f14e1657] [cursor=pointer]:
+              - /url: "?q=dining table"
+              - text: dining table
+              - generic [ref=f14e1658]: (195)
+          - listitem [ref=f14e1659]:
+            - link "table top (139)" [ref=f14e1660] [cursor=pointer]:
+              - /url: "?q=table top"
+              - text: table top
+              - generic [ref=f14e1661]: (139)
+          - listitem [ref=f14e1662]:
+            - link "desk (189)" [ref=f14e1663] [cursor=pointer]:
+              - /url: "?q=desk"
+              - text: desk
+              - generic [ref=f14e1664]: (189)
+          - listitem [ref=f14e1665]:
+            - link "table lamp (53)" [ref=f14e1666] [cursor=pointer]:
+              - /url: "?q=table lamp"
+              - text: table lamp
+              - generic [ref=f14e1667]: (53)
+  - generic [ref=f14e1668]:
+    - complementary [ref=f14e1669]:
+      - paragraph [ref=f14e1670]: Tell us about your experience!
+      - button "Share feedback" [ref=f14e1671] [cursor=pointer]
+    - contentinfo [ref=f14e1672]:
+      - generic [ref=f14e1673]:
+        - heading "Footer" [level=2] [ref=f14e1674]
+        - generic [ref=f14e1675]:
+          - generic [ref=f14e1676]:
+            - generic [ref=f14e1677]:
+              - heading "Join IKEA Family" [level=3] [ref=f14e1678]
+              - paragraph [ref=f14e1680]: Enjoy member-only discounts & offers, early access to IKEA sale, delicious food offers and much more. Join for free.
+              - paragraph [ref=f14e1681]:
+                - link "See more" [ref=f14e1682] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/ikea-family/
+              - link "Join the club" [ref=f14e1683] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/profile/signup/?itm_campaign=ikeafamily_signup&itm_element=footercta&itm_content=ikeafamily
+            - generic [ref=f14e1684]:
+              - heading "IKEA Business Network" [level=3] [ref=f14e1685]
+              - paragraph [ref=f14e1687]: Join the membership program for business customers with exciting benefits and features. Join us for free and enjoy member discounts, quick-fix tips, online tutorials and a lot more.
+              - paragraph [ref=f14e1688]:
+                - link "See more" [ref=f14e1689] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/ikea-business/
+              - link "Join now" [ref=f14e1690] [cursor=pointer]:
+                - /url: https://in.accounts.ikea.com/en/identity/biz-signup/network/
+          - list [ref=f14e1692]:
+            - listitem [ref=f14e1693]:
+              - heading "IKEA Family" [level=3] [ref=f14e1694]
+              - list "IKEA Family Log in Join IKEA Family Member offers Workshops & Events" [ref=f14e1695]:
+                - listitem [ref=f14e1696]:
+                  - link "Log in" [ref=f14e1697] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/login
+                - listitem [ref=f14e1698]:
+                  - link "Join IKEA Family" [ref=f14e1699] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/signup/family/
+                - listitem [ref=f14e1700]:
+                  - link "Member offers" [ref=f14e1701] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/family-offers/
+                - listitem [ref=f14e1702]:
+                  - link "Workshops & Events" [ref=f14e1703] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/events/#/store
+            - listitem [ref=f14e1704]:
+              - heading "Services" [level=3] [ref=f14e1705]
+              - list "Services Delivery Service Click & collect Personal shopper Online planning tool Assembly Service Measuring Service Kitchen Planning Installation Service Track & manage your order Customer Service Recycle Program" [ref=f14e1706]:
+                - listitem [ref=f14e1707]:
+                  - link "Delivery Service" [ref=f14e1708] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/delivery-service-pubd5889e60/
+                - listitem [ref=f14e1709]:
+                  - link "Click & collect" [ref=f14e1710] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/click-and-collect-shopping-at-ikea-stores-pubada7dae3/
+                - listitem [ref=f14e1711]:
+                  - link "Personal shopper" [ref=f14e1712] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/personal-shopper-pubdc2b0ed0/
+                - listitem [ref=f14e1713]:
+                  - link "Online planning tool" [ref=f14e1714] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/planners/
+                - listitem [ref=f14e1715]:
+                  - link "Assembly Service" [ref=f14e1716] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/assembly/
+                - listitem [ref=f14e1717]:
+                  - link "Measuring Service" [ref=f14e1718] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/measuring-service-pub2ecf8410/
+                - listitem [ref=f14e1719]:
+                  - link "Kitchen Planning" [ref=f14e1720] [cursor=pointer]:
+                    - /url: https://kitchen.planner.ikea.com/in/en/
+                - listitem [ref=f14e1721]:
+                  - link "Installation Service" [ref=f14e1722] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/installation-service-pub7f1a7a60/
+                - listitem [ref=f14e1723]:
+                  - link "Track & manage your order" [ref=f14e1724] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/purchases/lookup/
+                - listitem [ref=f14e1725]:
+                  - link "Customer Service" [ref=f14e1726] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/
+                - listitem [ref=f14e1727]:
+                  - link "Recycle Program" [ref=f14e1728] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/product-guides/sustainable-products/recycle-program-pub1a5a43b0/
+            - listitem [ref=f14e1729]:
+              - heading "Help" [level=3] [ref=f14e1730]
+              - list "Help How to shop Return policy Prices and price tags Contact us FAQ's Gift Card Terms and conditions Damaged articles claim GST rate revision" [ref=f14e1731]:
+                - listitem [ref=f14e1732]:
+                  - link "How to shop" [ref=f14e1733] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/shopping-at-ikea/
+                - listitem [ref=f14e1734]:
+                  - link "Return policy" [ref=f14e1735] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/returns-claims/return-policy/
+                - listitem [ref=f14e1736]:
+                  - link "Prices and price tags" [ref=f14e1737] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/price-guarantee-pub2acecd51/
+                - listitem [ref=f14e1738]:
+                  - link "Contact us" [ref=f14e1739] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/support/
+                - listitem [ref=f14e1740]:
+                  - link "FAQ's" [ref=f14e1741] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/faq-pub7f08ed41/
+                - listitem [ref=f14e1742]:
+                  - link "Gift Card" [ref=f14e1743] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/ikea-gift-cards-pub004138e1/
+                - listitem [ref=f14e1744]:
+                  - link "Terms and conditions" [ref=f14e1745] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/terms-conditions/
+                - listitem [ref=f14e1746]:
+                  - link "Damaged articles claim" [ref=f14e1747] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/track-manage-order/
+                - listitem [ref=f14e1748]:
+                  - link "GST rate revision" [ref=f14e1749] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/files/pdf/8a/8a/8a8a1c23/gst-rate-revision.pdf
+            - listitem [ref=f14e1750]:
+              - heading "About IKEA" [level=3] [ref=f14e1751]
+              - list "About IKEA This is IKEA Careers at IKEA CSR Policy Newsroom Sustainability IKEA Stores IKEA Food IKEA for Business" [ref=f14e1752]:
+                - listitem [ref=f14e1753]:
+                  - link "This is IKEA" [ref=f14e1754] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/
+                - listitem [ref=f14e1755]:
+                  - link "Careers at IKEA" [ref=f14e1756] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/work-with-us/
+                - listitem [ref=f14e1757]:
+                  - link "CSR Policy" [ref=f14e1758] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/csr-policy-ikea-india-private-limited-pubcc43bc70/
+                - listitem [ref=f14e1759]:
+                  - link "Newsroom" [ref=f14e1760] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/newsroom/
+                - listitem [ref=f14e1761]:
+                  - link "Sustainability" [ref=f14e1762] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/sustainable-everyday/
+                - listitem [ref=f14e1763]:
+                  - link "IKEA Stores" [ref=f14e1764] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/
+                - listitem [ref=f14e1765]:
+                  - link "IKEA Food" [ref=f14e1766] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/cat/food-beverages-fb001/
+                - listitem [ref=f14e1767]:
+                  - link "IKEA for Business" [ref=f14e1768] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/ikea-business/
+          - generic [ref=f14e1769]:
+            - generic [ref=f14e1770]:
+              - list [ref=f14e1771]:
+                - listitem [ref=f14e1772]:
+                  - link "Follow IKEA on Facebook" [ref=f14e1773] [cursor=pointer]:
+                    - /url: https://fb.com/IKEAIndia
+                - listitem [ref=f14e1776]:
+                  - link "Follow IKEA on Instagram" [ref=f14e1777] [cursor=pointer]:
+                    - /url: https://www.instagram.com/ikea.india/
+                - listitem [ref=f14e1780]:
+                  - link "Follow IKEA on X" [ref=f14e1781] [cursor=pointer]:
+                    - /url: https://x.com/IKEAIndia
+                - listitem [ref=f14e1784]:
+                  - link "Follow IKEA on Youtube" [ref=f14e1785] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UClQOVyyaLLXOx4YrpQLE01g
+              - list
+            - generic [ref=f14e1788]:
+              - button "Cookie settings" [ref=f14e1790] [cursor=pointer]
+              - button "Change language or country/region, current language is English" [ref=f14e1792] [cursor=pointer]:
+                - generic: INEnglish
+        - generic [ref=f14e1793]:
+          - paragraph [ref=f14e1795]: © Inter IKEA Systems B.V. 2000-2026
+          - list [ref=f14e1797]:
+            - listitem [ref=f14e1798]:
+              - link "Privacy policy" [ref=f14e1799] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/privacy-policy-pub5a22cf61/
+            - listitem [ref=f14e1800]:
+              - link "Cookie policy" [ref=f14e1801] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/cookie-policy-pubffc638db/
+  - region "Cookie consent banner" [active] [ref=f14e1802]:
+    - dialog "You are in control of your own cookies" [ref=f14e1803]:
+      - generic [ref=f14e1804]:
+        - generic [ref=f14e1805]:
+          - generic:
+            - heading "You are in control of your own cookies" [level=2] [ref=f14e1806]
+            - generic [ref=f14e1807]:
+              - paragraph [ref=f14e1808]: "IKEA India and our digital partners use cookies on this site. Some are strictly necessary to run the site but below are the optional ones:"
+              - list [ref=f14e1809]:
+                - listitem [ref=f14e1810]: Used for measuring how the site is used
+                - listitem [ref=f14e1811]: Enabling personalisation of the site
+                - listitem [ref=f14e1812]: For advertising marketing and social media
+              - link "cookie policy, opens in a new tab" [ref=f14e1813] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/cookie-policy/
+                - text: Read more about these cookies
+        - generic [ref=f14e1815]:
+          - button "Ok" [ref=f14e1817] [cursor=pointer]
+          - button "Cookies settings, Opens the preference center dialog" [ref=f14e1818] [cursor=pointer]: Cookies settings

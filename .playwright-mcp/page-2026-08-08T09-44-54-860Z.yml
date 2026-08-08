@@ -1,0 +1,573 @@
+- generic [active] [ref=f12e1]:
+  - banner [ref=f12e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=f12e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f12e6]:
+        - generic [ref=f12e7]:
+          - link "Men" [ref=f12e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f12e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f12e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f12e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f12e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f12e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=f12e27]:
+            - link "Studio" [ref=f12e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=f12e30]: new
+      - generic [ref=f12e31]:
+        - generic [ref=f12e32]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=f12e36] [cursor=pointer]
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=f12e38] [cursor=pointer]
+      - textbox "Search for products, brands and more" [ref=f12e41]
+  - generic [ref=f12e45]:
+    - main [ref=f12e46]:
+      - list [ref=f12e49]:
+        - listitem [ref=f12e50]:
+          - link "Home" [ref=f12e51] [cursor=pointer]:
+            - /url: /?src=bc
+          - text: /
+        - listitem [ref=f12e52]: Ikea
+      - generic [ref=f12e54]:
+        - heading "Ikea" [level=1] [ref=f12e55]
+        - generic [ref=f12e56]: "- 22 items"
+      - generic [ref=f12e57]:
+        - generic [ref=f12e60]:
+          - generic [ref=f12e61]: FILTERS
+          - list [ref=f12e63]:
+            - listitem [ref=f12e64]:
+              - generic [ref=f12e65] [cursor=pointer]: Men
+            - listitem [ref=f12e66]:
+              - generic [ref=f12e67] [cursor=pointer]: Women
+            - listitem [ref=f12e68]:
+              - generic [ref=f12e69] [cursor=pointer]: Boys
+            - listitem [ref=f12e70]:
+              - generic [ref=f12e71] [cursor=pointer]: Girls
+          - generic [ref=f12e72]:
+            - generic [ref=f12e73]: Categories
+            - generic [ref=f12e75] [cursor=pointer]
+            - list [ref=f12e76]:
+              - listitem [ref=f12e77]:
+                - generic [ref=f12e78] [cursor=pointer]:
+                  - text: Home Gift Sets
+                  - generic [ref=f12e79]: (162)
+              - listitem [ref=f12e81]:
+                - generic [ref=f12e82] [cursor=pointer]:
+                  - text: Cups and Mugs
+                  - generic [ref=f12e83]: (20)
+              - listitem [ref=f12e85]:
+                - generic [ref=f12e86] [cursor=pointer]:
+                  - text: Kitchen Trolley
+                  - generic [ref=f12e87]: (6)
+              - listitem [ref=f12e89]:
+                - generic [ref=f12e90] [cursor=pointer]:
+                  - text: Kids Chair
+                  - generic [ref=f12e91]: (4)
+              - listitem [ref=f12e93]:
+                - generic [ref=f12e94] [cursor=pointer]:
+                  - text: Dining Chair
+                  - generic [ref=f12e95]: (4)
+              - listitem [ref=f12e97]:
+                - generic [ref=f12e98] [cursor=pointer]:
+                  - text: Kids Table
+                  - generic [ref=f12e99]: (3)
+              - listitem [ref=f12e101]:
+                - generic [ref=f12e102] [cursor=pointer]:
+                  - text: Wall Shelves
+                  - generic [ref=f12e103]: (1)
+              - listitem [ref=f12e105]:
+                - generic [ref=f12e106] [cursor=pointer]:
+                  - text: Outdoor Table
+                  - generic [ref=f12e107]: (1)
+            - generic [ref=f12e109] [cursor=pointer]: + 3 more
+          - generic [ref=f12e110]:
+            - generic [ref=f12e111]: Brand
+            - generic [ref=f12e113] [cursor=pointer]
+            - list [ref=f12e114]:
+              - listitem [ref=f12e115]:
+                - generic [ref=f12e116] [cursor=pointer]:
+                  - text: ARTBUG
+                  - generic [ref=f12e117]: (168)
+              - listitem [ref=f12e119]:
+                - generic [ref=f12e120] [cursor=pointer]:
+                  - text: ikea
+                  - generic [ref=f12e121]: (22)
+              - listitem [ref=f12e123]:
+                - generic [ref=f12e124] [cursor=pointer]:
+                  - text: The Decor Mart
+                  - generic [ref=f12e125]: (2)
+              - listitem [ref=f12e127]:
+                - generic [ref=f12e128] [cursor=pointer]:
+                  - text: Oye Happy
+                  - generic [ref=f12e129]: (2)
+              - listitem [ref=f12e131]:
+                - generic [ref=f12e132] [cursor=pointer]:
+                  - text: MIAH Decor
+                  - generic [ref=f12e133]: (2)
+              - listitem [ref=f12e135]:
+                - generic [ref=f12e136] [cursor=pointer]:
+                  - text: Storepedia
+                  - generic [ref=f12e137]: (1)
+              - listitem [ref=f12e139]:
+                - generic [ref=f12e140] [cursor=pointer]:
+                  - text: KOLOROBIA
+                  - generic [ref=f12e141]: (1)
+              - listitem [ref=f12e143]:
+                - generic [ref=f12e144] [cursor=pointer]:
+                  - text: Home Centre
+                  - generic [ref=f12e145]: (1)
+            - generic [ref=f12e147] [cursor=pointer]: + 5 more
+          - generic [ref=f12e148]:
+            - generic [ref=f12e149]: Price
+            - generic [ref=f12e151]:
+              - generic [ref=f12e152]:
+                - button [ref=f12e155]
+                - button [ref=f12e157]
+              - generic [ref=f12e159]: ₹1,400 - ₹11,400+
+          - generic [ref=f12e160]:
+            - generic [ref=f12e161]: Color
+            - generic [ref=f12e163] [cursor=pointer]
+            - list [ref=f12e164]:
+              - listitem [ref=f12e165]:
+                - generic [ref=f12e166] [cursor=pointer]:
+                  - text: White
+                  - generic [ref=f12e168]: (7)
+              - listitem [ref=f12e170]:
+                - generic [ref=f12e171] [cursor=pointer]:
+                  - text: Black
+                  - generic [ref=f12e173]: (5)
+              - listitem [ref=f12e175]:
+                - generic [ref=f12e176] [cursor=pointer]:
+                  - text: Blue
+                  - generic [ref=f12e178]: (4)
+              - listitem [ref=f12e180]:
+                - generic [ref=f12e181] [cursor=pointer]:
+                  - text: Sea Green
+                  - generic [ref=f12e183]: (1)
+              - listitem [ref=f12e185]:
+                - generic [ref=f12e186] [cursor=pointer]:
+                  - text: Red
+                  - generic [ref=f12e188]: (1)
+              - listitem [ref=f12e190]:
+                - generic [ref=f12e191] [cursor=pointer]:
+                  - text: Pink
+                  - generic [ref=f12e193]: (1)
+              - listitem [ref=f12e195]:
+                - generic [ref=f12e196] [cursor=pointer]:
+                  - text: Peach
+                  - generic [ref=f12e198]: (1)
+              - listitem [ref=f12e200]:
+                - generic [ref=f12e201] [cursor=pointer]:
+                  - text: Orange
+                  - generic [ref=f12e203]: (1)
+              - listitem [ref=f12e205]:
+                - generic [ref=f12e206] [cursor=pointer]:
+                  - text: Multi
+                  - generic [ref=f12e208]: (1)
+              - listitem [ref=f12e210]:
+                - generic [ref=f12e211] [cursor=pointer]:
+                  - text: Lavender
+                  - generic [ref=f12e213]: (1)
+              - listitem [ref=f12e215]:
+                - generic [ref=f12e216] [cursor=pointer]:
+                  - text: Grey
+                  - generic [ref=f12e218]: (1)
+              - listitem [ref=f12e220]:
+                - generic [ref=f12e221] [cursor=pointer]:
+                  - text: Green
+                  - generic [ref=f12e223]: (1)
+              - listitem [ref=f12e225]:
+                - generic [ref=f12e226] [cursor=pointer]:
+                  - text: Brown
+                  - generic [ref=f12e228]: (1)
+        - generic [ref=f12e231]:
+          - generic [ref=f12e234]:
+            - generic [ref=f12e235]: "Sort by : Recommended"
+            - list [ref=f12e241]:
+              - listitem [ref=f12e242] [cursor=pointer]:
+                - heading "Bundles" [level=4] [ref=f12e244]
+              - listitem [ref=f12e246] [cursor=pointer]:
+                - heading "Country of Origin" [level=4] [ref=f12e248]
+              - listitem [ref=f12e250] [cursor=pointer]:
+                - heading "Size" [level=4] [ref=f12e252]
+              - listitem
+          - generic [ref=f12e255]:
+            - list [ref=f12e256]:
+              - listitem [ref=f12e257]:
+                - link "ikea Black Wooden Rectangle Coffee Table ikea Wooden Coffee table Rs. 6999" [ref=f12e258] [cursor=pointer]:
+                  - /url: coffee-table/ikea/ikea-black-wooden-rectangle-coffee-table/40567855/buy
+                  - img "ikea Black Wooden Rectangle Coffee Table" [ref=f12e264]
+                  - generic [ref=f12e265]:
+                    - heading "ikea" [level=3] [ref=f12e266]
+                    - heading "Wooden Coffee table" [level=4] [ref=f12e267]
+                    - generic [ref=f12e268]: Rs. 6999
+              - listitem [ref=f12e270]:
+                - link "ikea Black 2026 Borosilicate Glass Filter Coffee Maker ikea Uphetta 1l cofee maker Rs. 2999" [ref=f12e271] [cursor=pointer]:
+                  - /url: filter-coffee-maker/ikea/ikea-black-2026-borosilicate-glass-filter-coffee-maker/40578426/buy
+                  - img "ikea Black 2026 Borosilicate Glass Filter Coffee Maker" [ref=f12e277]
+                  - generic [ref=f12e278]:
+                    - heading "ikea" [level=3] [ref=f12e279]
+                    - heading "Uphetta 1l cofee maker" [level=4] [ref=f12e280]
+                    - generic [ref=f12e281]: Rs. 2999
+              - listitem [ref=f12e283]:
+                - link "ikea Pink 2026 Steel Kitchen Trolley ikea Raskog Pink Rs. 6499" [ref=f12e284] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-pink-2026-steel-kitchen-trolley/40745029/buy
+                  - img "ikea Pink 2026 Steel Kitchen Trolley" [ref=f12e290]
+                  - generic [ref=f12e291]:
+                    - heading "ikea" [level=3] [ref=f12e292]
+                    - heading "Raskog Pink" [level=4] [ref=f12e293]
+                    - generic [ref=f12e294]: Rs. 6499
+              - listitem [ref=f12e296]:
+                - link "ikea Wood Regular Outdoor Table ikea Applaro Gatelog Rs. 19990 Only Few Left!" [ref=f12e297] [cursor=pointer]:
+                  - /url: outdoor-table/ikea/ikea-wood-regular-outdoor-table/41371634/buy
+                  - img "ikea Wood Regular Outdoor Table" [ref=f12e303]
+                  - generic [ref=f12e304]:
+                    - heading "ikea" [level=3] [ref=f12e305]
+                    - heading "Applaro Gatelog" [level=4] [ref=f12e306]
+                    - generic [ref=f12e307]: Rs. 19990
+                    - generic [ref=f12e309]: Only Few Left!
+              - listitem [ref=f12e310]:
+                - link "ikea Black 2026 Steel Kitchen Trolley ikea Raskog black Rs. 6499" [ref=f12e311] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-black-2026-steel-kitchen-trolley/40745027/buy
+                  - img "ikea Black 2026 Steel Kitchen Trolley" [ref=f12e317]
+                  - generic [ref=f12e318]:
+                    - heading "ikea" [level=3] [ref=f12e319]
+                    - heading "Raskog black" [level=4] [ref=f12e320]
+                    - generic [ref=f12e321]: Rs. 6499
+              - listitem [ref=f12e323]:
+                - link "ikea Blue 2026 Steel Kitchen Trolley ikea Raskog Blue-grey Rs. 6499" [ref=f12e324] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-blue-2026-steel-kitchen-trolley/40745028/buy
+                  - img "ikea Blue 2026 Steel Kitchen Trolley" [ref=f12e330]
+                  - generic [ref=f12e331]:
+                    - heading "ikea" [level=3] [ref=f12e332]
+                    - heading "Raskog Blue-grey" [level=4] [ref=f12e333]
+                    - generic [ref=f12e334]: Rs. 6499
+              - listitem [ref=f12e336]:
+                - link "ikea White Set of 1 Regular Multi-Utility Organisers ikea Unisex Fabric Organisers Rs. 1499 Only Few Left!" [ref=f12e337] [cursor=pointer]:
+                  - /url: organisers/ikea/ikea-white-set-of-1-regular-multi-utility-organisers/38126539/buy
+                  - img "ikea White Set of 1 Regular Multi-Utility Organisers" [ref=f12e343]
+                  - generic [ref=f12e344]:
+                    - heading "ikea" [level=3] [ref=f12e345]
+                    - heading "Unisex Fabric Organisers" [level=4] [ref=f12e346]
+                    - generic [ref=f12e347]: Rs. 1499
+                    - generic [ref=f12e349]: Only Few Left!
+              - listitem [ref=f12e350]:
+                - link "ikea White 2026 Plastic Kitchen Trolley ikea Vesken White 54x18x71 Rs. 2499" [ref=f12e351] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-white-2026-plastic-kitchen-trolley/40740109/buy
+                  - img "ikea White 2026 Plastic Kitchen Trolley" [ref=f12e357]
+                  - generic [ref=f12e358]:
+                    - heading "ikea" [level=3] [ref=f12e359]
+                    - heading "Vesken White 54x18x71" [level=4] [ref=f12e360]
+                    - generic [ref=f12e361]: Rs. 2499
+              - listitem [ref=f12e363]:
+                - link "ikea White 2026 Steel Kitchen Trolley ikea Rakog White Rs. 6499" [ref=f12e364] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-white-2026-steel-kitchen-trolley/40745030/buy
+                  - img "ikea White 2026 Steel Kitchen Trolley" [ref=f12e370]
+                  - generic [ref=f12e371]:
+                    - heading "ikea" [level=3] [ref=f12e372]
+                    - heading "Rakog White" [level=4] [ref=f12e373]
+                    - generic [ref=f12e374]: Rs. 6499
+              - listitem [ref=f12e376]:
+                - link "ikea Vesken Black Plastic Kitchen Trolley ikea Plastic Kitchen Trolley Rs. 1999" [ref=f12e377] [cursor=pointer]:
+                  - /url: kitchen-trolley/ikea/ikea-vesken-black-plastic-kitchen-trolley/40740108/buy
+                  - img "ikea Vesken Black Plastic Kitchen Trolley" [ref=f12e383]
+                  - generic [ref=f12e384]:
+                    - heading "ikea" [level=3] [ref=f12e385]
+                    - heading "Plastic Kitchen Trolley" [level=4] [ref=f12e386]
+                    - generic [ref=f12e387]: Rs. 1999
+              - listitem [ref=f12e389]:
+                - link "ikea White Metal ikea Baggebo shelving unit Rs. 4999" [ref=f12e390] [cursor=pointer]:
+                  - /url: wall-shelves/ikea/ikea-white-metal/40691477/buy
+                  - img "ikea White Metal" [ref=f12e396]
+                  - generic [ref=f12e397]:
+                    - heading "ikea" [level=3] [ref=f12e398]
+                    - heading "Baggebo shelving unit" [level=4] [ref=f12e399]
+                    - generic [ref=f12e400]: Rs. 4999
+              - listitem [ref=f12e402]:
+                - link "ikea Kids PVC Round Activity Table Rs. 8499" [ref=f12e403] [cursor=pointer]:
+                  - /url: kids-table/ikea/ikea-kids-pvc-round-activity-table/40735632/buy
+                  - generic [ref=f12e408]:
+                    - heading "ikea" [level=3] [ref=f12e409]
+                    - heading "Kids PVC Round Activity Table" [level=4] [ref=f12e410]
+                    - generic [ref=f12e411]: Rs. 8499
+              - listitem [ref=f12e413]:
+                - link "ikea Kids Rectangle Activity Table Rs. 7499" [ref=f12e414] [cursor=pointer]:
+                  - /url: kids-table/ikea/ikea-kids-pvc-rectangle-activity-table/40736603/buy
+                  - generic [ref=f12e419]:
+                    - heading "ikea" [level=3] [ref=f12e420]
+                    - heading "Kids Rectangle Activity Table" [level=4] [ref=f12e421]
+                    - generic [ref=f12e422]: Rs. 7499
+              - listitem [ref=f12e424]:
+                - link "ikea Mammut Blue chair Rs. 1899" [ref=f12e425] [cursor=pointer]:
+                  - /url: kids-chair/ikea/ikea-kids-blue-uv-protection-chair/40735634/buy
+                  - generic [ref=f12e430]:
+                    - heading "ikea" [level=3] [ref=f12e431]
+                    - heading "Mammut Blue chair" [level=4] [ref=f12e432]
+                    - generic [ref=f12e433]: Rs. 1899
+              - listitem [ref=f12e435]:
+                - link "ikea Mammut White chair Rs. 1899" [ref=f12e436] [cursor=pointer]:
+                  - /url: kids-chair/ikea/ikea-kids-white-uv-protection-chair/40735635/buy
+                  - generic [ref=f12e441]:
+                    - heading "ikea" [level=3] [ref=f12e442]
+                    - heading "Mammut White chair" [level=4] [ref=f12e443]
+                    - generic [ref=f12e444]: Rs. 1899
+              - listitem [ref=f12e446]:
+                - link "ikea Mammut White Rs. 7499" [ref=f12e447] [cursor=pointer]:
+                  - /url: kids-table/ikea/ikea-rectangle-shape-activity-table/40735633/buy
+                  - generic [ref=f12e452]:
+                    - heading "ikea" [level=3] [ref=f12e453]
+                    - heading "Mammut White" [level=4] [ref=f12e454]
+                    - generic [ref=f12e455]: Rs. 7499
+              - listitem [ref=f12e457]:
+                - link "ikea Mammut Green chair Rs. 1899" [ref=f12e458] [cursor=pointer]:
+                  - /url: kids-chair/ikea/ikea-kids-green-uv-protection-chair/40736602/buy
+                  - generic [ref=f12e463]:
+                    - heading "ikea" [level=3] [ref=f12e464]
+                    - heading "Mammut Green chair" [level=4] [ref=f12e465]
+                    - generic [ref=f12e466]: Rs. 1899
+              - listitem [ref=f12e468]:
+                - link "ikea Mammut Liliac chair Rs. 1899" [ref=f12e469] [cursor=pointer]:
+                  - /url: kids-chair/ikea/ikea-kids-lavender-uv-protection-chair/40736601/buy
+                  - generic [ref=f12e474]:
+                    - heading "ikea" [level=3] [ref=f12e475]
+                    - heading "Mammut Liliac chair" [level=4] [ref=f12e476]
+                    - generic [ref=f12e477]: Rs. 1899
+              - listitem [ref=f12e479]:
+                - link "ikea 2-Pcs Lightweight Chair Rs. 3999" [ref=f12e480] [cursor=pointer]:
+                  - /url: dining-chair/ikea/ikea-2-pcs-blue-lightweight-chair/40828964/buy
+                  - generic [ref=f12e485]:
+                    - heading "ikea" [level=3] [ref=f12e486]
+                    - heading "2-Pcs Lightweight Chair" [level=4] [ref=f12e487]
+                    - generic [ref=f12e488]: Rs. 3999
+              - listitem [ref=f12e490]:
+                - link "ikea 2-Pcs Lightweight Chair Rs. 3999" [ref=f12e491] [cursor=pointer]:
+                  - /url: dining-chair/ikea/ikea-2-pcs-white-lightweight-chair/40828966/buy
+                  - generic [ref=f12e496]:
+                    - heading "ikea" [level=3] [ref=f12e497]
+                    - heading "2-Pcs Lightweight Chair" [level=4] [ref=f12e498]
+                    - generic [ref=f12e499]: Rs. 3999
+              - listitem [ref=f12e501]:
+                - link "ikea 2-Pcs Lightweight Chair Rs. 3999" [ref=f12e502] [cursor=pointer]:
+                  - /url: dining-chair/ikea/ikea-2-pcs-black-lightweight-chair/40828967/buy
+                  - generic [ref=f12e507]:
+                    - heading "ikea" [level=3] [ref=f12e508]
+                    - heading "2-Pcs Lightweight Chair" [level=4] [ref=f12e509]
+                    - generic [ref=f12e510]: Rs. 3999
+              - listitem [ref=f12e512]:
+                - link "ikea 2-Pcs Lightweight Chair Rs. 3999" [ref=f12e513] [cursor=pointer]:
+                  - /url: dining-chair/ikea/ikea-2-pcs-red-lightweight-chair/40828965/buy
+                  - generic [ref=f12e518]:
+                    - heading "ikea" [level=3] [ref=f12e519]
+                    - heading "2-Pcs Lightweight Chair" [level=4] [ref=f12e520]
+                    - generic [ref=f12e521]: Rs. 3999
+              - listitem [ref=f12e523]
+              - listitem [ref=f12e524]
+              - listitem [ref=f12e525]
+            - list [ref=f12e527]:
+              - listitem: Page 1
+              - listitem: Previous
+              - listitem [ref=f12e528]: Page 1 of 1
+            - generic [ref=f12e531]:
+              - generic [ref=f12e532]: Similar Products
+              - generic [ref=f12e533] [cursor=pointer]: ✕
+    - paragraph [ref=f12e538] [cursor=pointer]: UPTO ₹400 OFF
+  - contentinfo [ref=f12e542]:
+    - generic [ref=f12e543]:
+      - generic [ref=f12e544]:
+        - generic [ref=f12e545]:
+          - paragraph [ref=f12e546]:
+            - link "ONLINE SHOPPING" [ref=f12e547] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=f12e548] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f12e549] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f12e550] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f12e551] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f12e552] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f12e553] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=f12e554] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=f12e555] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=f12e556]: USEFUL LINKS
+          - link "Blog" [ref=f12e557] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=f12e558] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=f12e559] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=f12e560] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=f12e561] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=f12e562] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=f12e563] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=f12e564]:
+          - paragraph [ref=f12e565]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=f12e566] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=f12e567] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=f12e568] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=f12e569] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=f12e570] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=f12e571] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=f12e572] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Privacy policy" [ref=f12e573] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=f12e574] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=f12e575] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=f12e576]:
+          - paragraph [ref=f12e577]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=f12e578]: KEEP IN TOUCH
+          - link [ref=f12e579] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=f12e581]:
+          - generic [ref=f12e585]:
+            - strong [ref=f12e586]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=f12e590]:
+            - strong [ref=f12e591]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=f12e593]:
+        - separator [ref=f12e594]
+        - generic [ref=f12e595]: POPULAR SEARCHES
+        - generic [ref=f12e596]:
+          - link "Adidas |" [ref=f12e597] [cursor=pointer]:
+            - /url: /adidas
+          - link "Arrow |" [ref=f12e598] [cursor=pointer]:
+            - /url: /arrow
+          - link "Fila |" [ref=f12e599] [cursor=pointer]:
+            - /url: /fila
+          - link "Online Shopping |" [ref=f12e600] [cursor=pointer]:
+            - /url: /
+          - link "Nike |" [ref=f12e601] [cursor=pointer]:
+            - /url: /nike
+          - link "Pepe Jeans |" [ref=f12e602] [cursor=pointer]:
+            - /url: /pepe-jeans
+          - link "Puma |" [ref=f12e603] [cursor=pointer]:
+            - /url: /puma
+          - link "United Colors of Benetton |" [ref=f12e604] [cursor=pointer]:
+            - /url: /united-colors-of-benetton
+          - link "Fastrack |" [ref=f12e605] [cursor=pointer]:
+            - /url: /fastrack
+          - link "Shorts |" [ref=f12e606] [cursor=pointer]:
+            - /url: /men-shorts
+          - link "Being Human |" [ref=f12e607] [cursor=pointer]:
+            - /url: /being-human
+          - link "Skirts |" [ref=f12e608] [cursor=pointer]:
+            - /url: /women-shorts-skirts
+          - link "Woodland |" [ref=f12e609] [cursor=pointer]:
+            - /url: /woodland
+          - link "Supra |" [ref=f12e610] [cursor=pointer]:
+            - /url: /supra
+          - link "Dresses |" [ref=f12e611] [cursor=pointer]:
+            - /url: /dresses
+          - link "Clothing |" [ref=f12e612] [cursor=pointer]:
+            - /url: /clothing
+          - link "Jewellery |" [ref=f12e613] [cursor=pointer]:
+            - /url: /jewellery
+          - link "T-shirts |" [ref=f12e614] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Shoes |" [ref=f12e615] [cursor=pointer]:
+            - /url: /shoes
+          - link "Bags |" [ref=f12e616] [cursor=pointer]:
+            - /url: /bags
+          - link "Watches |" [ref=f12e617] [cursor=pointer]:
+            - /url: /watches
+          - link "Caps |" [ref=f12e618] [cursor=pointer]:
+            - /url: /caps
+          - link "Shirts |" [ref=f12e619] [cursor=pointer]:
+            - /url: /shirts
+          - link "Backpacks |" [ref=f12e620] [cursor=pointer]:
+            - /url: /backpacks
+          - link "Flip Flops |" [ref=f12e621] [cursor=pointer]:
+            - /url: /flip-flops
+          - link "Sunglasses |" [ref=f12e622] [cursor=pointer]:
+            - /url: /sunglasses
+          - link "Kurtas |" [ref=f12e623] [cursor=pointer]:
+            - /url: /kurtas
+          - link "Lingerie |" [ref=f12e624] [cursor=pointer]:
+            - /url: /lingerie
+          - link "Jackets |" [ref=f12e625] [cursor=pointer]:
+            - /url: /jackets
+          - link "Skechers |" [ref=f12e626] [cursor=pointer]:
+            - /url: /skechers
+          - link "Saree |" [ref=f12e627] [cursor=pointer]:
+            - /url: /saree
+          - link "Sandals |" [ref=f12e628] [cursor=pointer]:
+            - /url: /sandals
+          - link "Puma Tshirts |" [ref=f12e629] [cursor=pointer]:
+            - /url: /puma-tshirts
+          - link "Woodland Shoes |" [ref=f12e630] [cursor=pointer]:
+            - /url: /woodland-shoes
+          - link "Titan Watches |" [ref=f12e631] [cursor=pointer]:
+            - /url: /titan-watches
+          - link "Fastrack Watches |" [ref=f12e632] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Wrangler Shirts |" [ref=f12e633] [cursor=pointer]:
+            - /url: /wrangler-shirts
+          - link "Adidas Tshirts |" [ref=f12e634] [cursor=pointer]:
+            - /url: /adidas-tshirts
+          - link "Nike Shoes |" [ref=f12e635] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Roadster Shirts |" [ref=f12e636] [cursor=pointer]:
+            - /url: /roadster-shirts
+          - link "Casual Shoes |" [ref=f12e637] [cursor=pointer]:
+            - /url: /casual-shoes
+          - link "Running Shoes |" [ref=f12e638] [cursor=pointer]:
+            - /url: /running-shoes
+          - link "Nike Sports Shoes |" [ref=f12e639] [cursor=pointer]:
+            - /url: /nike-sports-shoes
+          - link "Jeans |" [ref=f12e640] [cursor=pointer]:
+            - /url: /jeans
+          - link "Being Human Tshirts |" [ref=f12e641] [cursor=pointer]:
+            - /url: /being-human-tshirts
+          - link "Converse Shoes |" [ref=f12e642] [cursor=pointer]:
+            - /url: /converse-shoes
+          - link "Cricket Shoes" [ref=f12e643] [cursor=pointer]:
+            - /url: /cricket-shoes
+      - generic [ref=f12e644]:
+        - generic [ref=f12e645]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=f12e646] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=f12e647]: © 2026 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=f12e649] [cursor=pointer]:
+          - /url: https://www.flipkart.com/

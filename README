@@ -1,0 +1,31 @@
+Jira → Playwright Smoke Test Agent
+Two related agent pipelines built with AutoGen AgentChat and MCP:
+
+1. Jira-driven smoke tests
+BugAnalyst fetches specific issues from Jira (via the mcp-atlassian MCP server) and turns them into a step-by-step smoke test flow.
+AutomationAgent executes that flow in a real browser using the Playwright MCP server, taking screenshots and reporting PASS/FAIL/BLOCKED per test.
+python run_smoke_test.py --scenario ikea_myntra
+Scenarios are defined in scenarios.py.
+
+2. Standalone e-commerce smoke tests
+The Automation Analyst creating test case based on the site URL, search term, and expected outcome. The runner script executes the test in a real browser using the Playwright MCP server.
+Takes the Screenshot wherever needed.
+
+Run scenario2.py to execute the standalone e-commerce smoke test.
+
+Setup
+python -m venv .venv
+source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+pip install -r requirements.txt
+
+cp .env.example .env
+# then edit .env with your real OpenAI key and Jira credentials
+You'll also need Node.js installed (for npx @playwright/mcp) and uvx (for uvx mcp-atlassian).
+
+
+Notes
+Credentials are loaded from .env (git-ignored) via python-dotenv — never hardcode keys in source.
+Jira tool exposure is controlled with ENABLED_TOOLS (an explicit whitelist) rather than TOOLSETS, since an unrecognized TOOLSETS value fails closed and silently blocks every Jira tool, whereas an unrecognized tool name in ENABLED_TOOLS is simply skipped.
+Playwright runs non-headless by default; some sites reject headless Chromium at the HTTP/2 handshake level.
+License
+MIT (or your choice)

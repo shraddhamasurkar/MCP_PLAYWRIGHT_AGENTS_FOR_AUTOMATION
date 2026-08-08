@@ -1,0 +1,1127 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e2]:
+    - link "Skip to main content":
+      - /url: "#hnf-content"
+    - banner [ref=f17e3]:
+      - generic [ref=f17e5]:
+        - button "Change language or country/region, current language is English" [ref=f17e7] [cursor=pointer]:
+          - generic: INEnglish
+        - link "Shop and get up to Rs. 5 Lakh back on your business orders. Call on 022 69097444 to know more." [ref=f17e10] [cursor=pointer]:
+          - /url: https://www.ikea.com/in/en/ikea-business/contact-us-pub72a46af0/
+        - generic [ref=f17e15]:
+          - button "Enter postal code" [ref=f17e17] [cursor=pointer]
+          - button "Select store" [ref=f17e18] [cursor=pointer]
+      - generic [ref=f17e20]:
+        - link "IKEA Home" [ref=f17e22] [cursor=pointer]:
+          - /url: https://www.ikea.com/in/en/
+        - navigation "Open the navigation menu" [ref=f17e25]:
+          - button "Products" [ref=f17e26] [cursor=pointer]
+          - button "Rooms" [ref=f17e27] [cursor=pointer]
+          - button "Offers" [ref=f17e28] [cursor=pointer]
+          - button "Inspiration" [ref=f17e29] [cursor=pointer]
+          - button "Design/Support" [ref=f17e30] [cursor=pointer]
+        - search [ref=f17e36]:
+          - generic [ref=f17e37]:
+            - combobox "Search for products, inspiration or new arrivals" [ref=f17e38]
+            - button "Search IKEA products using a photo" [ref=f17e40] [cursor=pointer]
+        - navigation "Shopping links" [ref=f17e41]:
+          - list [ref=f17e42]:
+            - listitem [ref=f17e43]:
+              - link "Hej! Log in" [ref=f17e45] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/profile/login
+            - listitem [ref=f17e46]:
+              - link "Shopping list" [ref=f17e48] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/favourites/
+            - listitem [ref=f17e49]:
+              - link "Shopping bag" [ref=f17e51] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/shoppingcart/
+    - generic:
+      - complementary "Floating action buttons":
+        - button "Start Chat" [ref=f17e53] [cursor=pointer]
+  - main [ref=f17e56]:
+    - article [ref=f17e57]:
+      - generic [ref=f17e60]:
+        - generic [ref=f17e66]:
+          - link "Skip product categories list" [ref=f17e67] [cursor=pointer]:
+            - /url: "#hnf--carousel__hnf-inpage-nav-skip-btn"
+          - list [ref=f17e69]:
+            - listitem [ref=f17e70]:
+              - 'link "Sale: up to 70% off" [ref=f17e71] [cursor=pointer]':
+                - /url: https://www.ikea.com/in/en/offers/
+            - listitem [ref=f17e77]:
+              - link "Storage & organisation" [ref=f17e78] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/storage-organisation-st001/
+            - listitem [ref=f17e81]:
+              - link "Sofas & armchairs" [ref=f17e82] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/sofas-armchairs-700640/
+            - listitem [ref=f17e85]:
+              - link "Office furniture & gaming" [ref=f17e86] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/office-furniture-fu004/
+            - listitem [ref=f17e89]:
+              - link "Beds & mattresses" [ref=f17e90] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/beds-mattresses-bm001/
+            - listitem [ref=f17e93]:
+              - link "Tables & chairs" [ref=f17e94] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/tables-chairs-fu002/
+            - listitem [ref=f17e97]:
+              - link "Kitchenware & tableware" [ref=f17e98] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/kitchenware-tableware-kt001/
+            - listitem [ref=f17e101]:
+              - link "Curtains & blinds" [ref=f17e102] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/curtains-blinds-tl002/
+            - listitem [ref=f17e105]:
+              - link "Home textiles" [ref=f17e106] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/textiles-tl001/
+            - listitem [ref=f17e109]:
+              - link "Home Decor" [ref=f17e110] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-decor-de001/
+            - listitem [ref=f17e113]:
+              - link "Modular kitchens" [ref=f17e114] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/kitchen-furniture-and-accessories-ka001/
+            - listitem [ref=f17e117]:
+              - link "Outdoor products" [ref=f17e118] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/outdoor-products-od001/
+            - listitem [ref=f17e121]:
+              - link "Bathroom products" [ref=f17e122] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/bathroom-products-ba001/
+            - listitem [ref=f17e125]:
+              - link "Lighting" [ref=f17e126] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/lighting-li001/
+            - listitem [ref=f17e129]:
+              - link "Small storage & organisers" [ref=f17e130] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/small-storage-organisers-st007/
+            - listitem [ref=f17e133]:
+              - link "Baby & children" [ref=f17e134] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/baby-children-bc001/
+            - listitem [ref=f17e137]:
+              - link "Laundry & cleaning" [ref=f17e138] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/laundry-cleaning-lc001/
+            - listitem [ref=f17e141]:
+              - link "Pots & plants" [ref=f17e142] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/pots-plants-pp001/
+            - listitem [ref=f17e145]:
+              - link "Food & beverages" [ref=f17e146] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/food-beverages-fb001/
+            - listitem [ref=f17e149]:
+              - link "Home improvement" [ref=f17e150] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-improvement-hi001/
+            - listitem [ref=f17e153]:
+              - link "Smart home" [ref=f17e154] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-smart-hs001/
+            - listitem [ref=f17e157]:
+              - link "Home electronics" [ref=f17e158] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-electronics-he001/
+            - listitem [ref=f17e161]:
+              - link "Pet products" [ref=f17e162] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/pet-products-pt001/
+            - listitem [ref=f17e165]:
+              - link "Christmas Collections" [ref=f17e166] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/christmas-collections-wt001/
+        - heading "Welcome to IKEA India" [level=1] [ref=f17e174]
+        - generic [ref=f17e179]:
+          - generic [ref=f17e181]:
+            - link [ref=f17e182] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE
+              - paragraph [ref=f17e187]: Shop now
+            - generic [ref=f17e191]:
+              - generic [ref=f17e192]: Sorry, your browser doesn’t support embedded videos.
+              - generic [ref=f17e193]:
+                - button "Pause video" [ref=f17e194] [cursor=pointer]
+                - button "View transcript" [ref=f17e195] [cursor=pointer]
+              - paragraph [ref=f17e197]: Sale Up to 70% off + 10% Instant discount* on purchase above Rs. 15,000 on American Express cards.
+          - generic [ref=f17e199]:
+            - link [ref=f17e200] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/offers/deals-on-home-decoration-offers-de001/?sort=PRICE_LOW_TO_HIGH&filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Ade001
+              - paragraph [ref=f17e205]: Up to 70% off* on decor & fragrances
+            - img "An yellow-beige PÄRLHÄGG vase" [ref=f17e210]
+          - generic [ref=f17e212]:
+            - link [ref=f17e213] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/offers/deals-on-kitchenware-tableware-offers-kt001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Akt001
+              - paragraph [ref=f17e218]: Up to 50% off* on dinnerware & serveware
+            - img "A transparent/multicolour HAVSTOBIS food container with lid in the NA" [ref=f17e222]
+          - generic [ref=f17e224]:
+            - link [ref=f17e225] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/search/?group=Deals%20on%20Furniture&filters=f-availability%3AAVAILABLE_ONLINE
+              - paragraph [ref=f17e230]: Up to 50% off* on select furniture
+            - img "A bamboo GRÖNSAKER serving bowl in the NA" [ref=f17e234]
+          - generic [ref=f17e236]:
+            - link [ref=f17e237] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/offers/deals-on-rugs-bedding-home-textiles-offers-tl001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Atl001
+              - paragraph [ref=f17e242]: Up to 70% off* on bedsheets, cushions & more
+            - img "A golden-brown SANELA cushion cover in the bedroom" [ref=f17e247]
+        - generic [ref=f17e253]:
+          - heading "Offers by category" [level=2] [ref=f17e256]
+          - generic [ref=f17e258]:
+            - link "Skip listing" [ref=f17e259] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-dynamic-layout-showcase-cms-5MpSNIaGXlp2s9GPGK56Ci-skip-btn"
+            - list [ref=f17e261]:
+              - listitem [ref=f17e262]:
+                - generic [ref=f17e264]:
+                  - link "Up to 55% off* on bedding" [ref=f17e265] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Atl004
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e272]:
+                - generic [ref=f17e274]:
+                  - link "Up to 40% off* on curtains" [ref=f17e275] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Atl002#product-list-skip
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e282]:
+                - generic [ref=f17e284]:
+                  - link "Up to 25% off* on mirrors" [ref=f17e285] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3A20489
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e292]:
+                - generic [ref=f17e294]:
+                  - link "Up to 40% off* on lighting" [ref=f17e295] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/deals-on-lamps-lighting-offers-li001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Ali001
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e302]:
+                - generic [ref=f17e304]:
+                  - link "Up to 40% off* on bathroom accessories" [ref=f17e305] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/search/?group=Deals%20on%20bathroom%20accessories&filters=f-availability%3AAVAILABLE_ONLINE
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e312]:
+                - generic [ref=f17e314]:
+                  - link "Up to 45% off* on rugs" [ref=f17e315] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/deals-on-rugs-bedding-home-textiles-offers-tl001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3A10653
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e322]:
+                - generic [ref=f17e324]:
+                  - link "Up to 30% off* on artificial flowers" [ref=f17e325] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-type%3AVase%7CArtificial%20potted%20plant%7CArtificial%20flower%7CPlant%20pot&sort=RATING
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e332]:
+                - generic [ref=f17e334]:
+                  - link "Up to 60% off* on candles & candle holders" [ref=f17e335] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3A10760
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e342]:
+                - generic [ref=f17e344]:
+                  - link "Up to 50% off* on outdoor furniture" [ref=f17e345] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/deals-on-outdoor-furniture-products-offers-od001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Aod001&sort=PRICE_HIGH_TO_LOW
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e352]:
+                - generic [ref=f17e354]:
+                  - link "Up to 50% off* on small storage boxes" [ref=f17e355] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/deals-on-home-storage-organisation-offers-st007/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Ast007
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e362]:
+                - generic [ref=f17e364]:
+                  - link "Up to 30% off* on chest of drawers" [ref=f17e365] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Ast004
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e372]:
+                - generic [ref=f17e374]:
+                  - link "Up to 50% off* on children's IKEA" [ref=f17e375] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/deals-on-baby-children-homeware-offers-bc001/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-subcategories%3Abc001
+                  - generic:
+                    - img "[unpopulated]"
+            - generic [ref=f17e383] [cursor=pointer]
+        - generic [ref=f17e389]:
+          - heading "Explore more offers" [level=2] [ref=f17e394]
+          - generic [ref=f17e395]:
+            - link "Skip listing" [ref=f17e396] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-editorial-shelf-rtWjjA7qUHkR7W17r7Ojs-skip-btn"
+            - list [ref=f17e398]:
+              - listitem [ref=f17e399]:
+                - generic [ref=f17e402]:
+                  - generic [ref=f17e403]:
+                    - link [ref=f17e404] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/offers/family-offers/?filters=f-availability%3AAVAILABLE_ONLINE%2Cf-type%3ATrolley%7CStep%20stool
+                      - heading "Flat 15% off* on trolleys and step stools" [level=3] [ref=f17e405]
+                    - paragraph [ref=f17e406]: Valid for IKEA Family members only!
+                  - generic [ref=f17e407]:
+                    - button
+              - listitem [ref=f17e409]:
+                - generic [ref=f17e412]:
+                  - generic [ref=f17e413]:
+                    - link [ref=f17e414] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/search/?group=Flat%2015%25%20Off*%20on%20Kitchen%20Organisers&filters=f-availability%3AAVAILABLE_ONLINE&sort=MOST_POPULAR
+                      - heading "Flat 15% off* on kitchen organisers" [level=3] [ref=f17e415]
+                    - paragraph [ref=f17e416]: Valid for IKEA Family members only!
+                  - generic [ref=f17e417]:
+                    - button
+              - listitem [ref=f17e419]:
+                - generic [ref=f17e422]:
+                  - generic [ref=f17e423]:
+                    - link [ref=f17e424] [cursor=pointer]:
+                      - /url: https://www.ikea.com/in/en/ikea-business/network/
+                      - heading "Shop now and get up to Rs.5 Lakh* back!" [level=3] [ref=f17e425]
+                    - paragraph [ref=f17e426]: Offer on purchases from ₹50,000 for IKEA Business customers. Valid till 31 Aug. T&Cs apply.
+                  - generic [ref=f17e427]:
+                    - button
+            - generic [ref=f17e430] [cursor=pointer]
+        - generic [ref=f17e438]:
+          - heading "Handpicked bundles for your home" [level=2] [ref=f17e441]
+          - generic [ref=f17e443]:
+            - link "Skip listing" [ref=f17e444] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-style-sets-carousel-skip-btn"
+            - list [ref=f17e446]:
+              - listitem [ref=f17e447]:
+                - generic [ref=f17e448]:
+                  - button "A well-coordinated bathroom at ₹1,946, 4 products" [ref=f17e449] [cursor=pointer]
+                  - generic [ref=f17e450]:
+                    - img "Black cylindrical toothbrush holder. Smooth curves, stoneware with polyurethane." [ref=f17e452]
+                    - img "Black soap dispenser, modern design, shiny metal pump, smooth stoneware body, sleek rectangular shape." [ref=f17e454]
+                    - img "EKOLN soap dish, white with black rim, oval, stoneware & polyurethane paint, holds soap & jewellery." [ref=f17e456]
+                    - img "EKOLN black toilet brush, modern sleek design, cylindrical base, stainless steel handle." [ref=f17e458]
+                  - generic [ref=f17e459]:
+                    - generic [ref=f17e460]: A well-coordinated bathroom at ₹1,946
+                    - generic [ref=f17e461]: 4 products
+              - listitem [ref=f17e462]:
+                - generic [ref=f17e463]:
+                  - button "Everything for a rainy day at ₹2,075, 5 products" [ref=f17e464] [cursor=pointer]
+                  - generic [ref=f17e465]:
+                    - img "A black GREJIG shoe rack with a grid design and foldable legs made of steel and polyethylene coating." [ref=f17e467]
+                    - img "Grey rectangular BAGGMUCK mat with dot pattern, contains dirt and water." [ref=f17e469]
+                    - img "Simple brown rectangular doormat with bold black welcome text centre, made of coir fibres." [ref=f17e471]
+                    - img "Black KNALLA umbrella, compact and foldable with polyester fabric and steel frame, ideal for protection in heavy rain." [ref=f17e473]
+                  - generic [ref=f17e474]:
+                    - generic [ref=f17e475]: Everything for a rainy day at ₹2,075
+                    - generic [ref=f17e476]: 5 products
+              - listitem [ref=f17e477]:
+                - generic [ref=f17e478]:
+                  - button "Your cleaning routine, sorted at ₹2,687, 4 products" [ref=f17e479] [cursor=pointer]
+                  - generic [ref=f17e480]:
+                    - img "Pepper spray bottle, green nozzle, measurements, lock" [ref=f17e482]
+                    - img "Three square microfiber cleaning cloths in green, blue, and yellow. Each has a uniform colour and textured surface, perfect for cleaning." [ref=f17e484]
+                    - img "White PEPPRIG floor squeegee with aluminium handle, designed for gentle cleaning and space-saving storage." [ref=f17e486]
+                    - 'img "PEPPRIG cleaning set: microfiber cloths, brushes, telescopic handle, versatile tool attachments." [ref=f17e488]'
+                  - generic [ref=f17e489]:
+                    - generic [ref=f17e490]: Your cleaning routine, sorted at ₹2,687
+                    - generic [ref=f17e491]: 4 products
+              - listitem [ref=f17e492]:
+                - generic [ref=f17e493]:
+                  - button "A less cluttered fridge at ₹1,696, 4 products" [ref=f17e494] [cursor=pointer]
+                  - generic [ref=f17e495]:
+                    - img "KLIPPKAKTUS clear storage boxes, stackable, fridge organisation." [ref=f17e497]
+                    - 'img "KLIPPKAKTUS: clear, rectangular storage box with lid, made of san plastic, built-in handle." [ref=f17e499]'
+                    - 'img "KLIPPKAKTUS: clear storage basket with handles and ventilation, perfect for fridge organisation." [ref=f17e501]'
+                    - img "KLIPPKAKTUS clear plastic turntable, round with raised edges, for fridge, pantry." [ref=f17e503]
+                  - generic [ref=f17e504]:
+                    - generic [ref=f17e505]: A less cluttered fridge at ₹1,696
+                    - generic [ref=f17e506]: 4 products
+              - listitem [ref=f17e507]:
+                - generic [ref=f17e508]:
+                  - button "Create a Bouquet that lasts starting at ₹1,246, 4 products" [ref=f17e509] [cursor=pointer]
+                  - generic [ref=f17e510]:
+                    - 'img "SMYCKA: white orchid branch, recycled plastic, realistic flowers, perfect for vases, durable." [ref=f17e512]'
+                    - img "Artificial green leafy branch, recycled plastic, realistically shaped." [ref=f17e514]
+                    - img "A white STILREN vase made of stoneware with a ridged design. Its cylindrical and elegant, perfect for displaying flowers." [ref=f17e516]
+                    - img "Artificial orange flower stem. Made from recycled plastic and polyester. Realistic looking with green leaves." [ref=f17e518]
+                  - generic [ref=f17e519]:
+                    - generic [ref=f17e520]: Create a Bouquet that lasts starting at ₹1,246
+                    - generic [ref=f17e521]: 4 products
+              - listitem [ref=f17e522]:
+                - generic [ref=f17e523]:
+                  - button "Wardrobe & Storage organiser starting at ₹2,197, 4 products" [ref=f17e524] [cursor=pointer]
+                  - generic [ref=f17e525]:
+                    - img "SKUBB grey fabric wardrobe organiser, hanging shelves with mesh front." [ref=f17e527]
+                    - img "Grey SKUBB organiser box with six compartments for drawer storage." [ref=f17e529]
+                    - img "Two light grey rectangular felt storage boxes for drawers." [ref=f17e531]
+                    - img "KOMPLEMENT hanger, white, hooks rings for accessories, space-saving, espresso." [ref=f17e533]
+                  - generic [ref=f17e534]:
+                    - generic [ref=f17e535]: Wardrobe & Storage organiser starting at ₹2,197
+                    - generic [ref=f17e536]: 4 products
+            - generic [ref=f17e538] [cursor=pointer]
+        - generic [ref=f17e546]:
+          - heading "What’s hot & trending?" [level=2] [ref=f17e549]
+          - generic [ref=f17e551]:
+            - link "Skip listing" [ref=f17e552] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-dynamic-layout-showcase-cms-4rWaofGKZtdakHOalinSr4-skip-btn"
+            - list [ref=f17e554]:
+              - listitem [ref=f17e555]:
+                - generic [ref=f17e557]:
+                  - 'link "Your Home, Your Scent: Discover scented Candles & Potpourri" [ref=f17e558] [cursor=pointer]':
+                    - /url: https://www.ikea.com/in/en/campaigns/fragrance-pubd8e93350/
+                  - generic:
+                    - img "A Vanilla mixed colours TÖRNFÅGEL scented candle in glass in the living room"
+              - listitem [ref=f17e563]:
+                - generic [ref=f17e565]:
+                  - link "IKEA PS 2026 collection - Simple ideas, joyful living" [ref=f17e566] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/cat/ikea-ps-2026-collection-700773/
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e571]: New
+              - listitem [ref=f17e573]:
+                - generic [ref=f17e575]:
+                  - link "Our best-selling products right now" [ref=f17e576] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/cat/best-sellers/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e583]:
+                - generic [ref=f17e585]:
+                  - link "Find your perfect bookshelf based on your reading style" [ref=f17e586] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/rooms/living-room/reading-spaces-pub96b02710/
+                  - generic:
+                    - img "A white TINGBY side table on castors"
+              - listitem [ref=f17e591]:
+                - generic [ref=f17e593]:
+                  - link "In-store bites, delightful prices" [ref=f17e594] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/cat/food-beverages-fb001/#758b2990-07dc-11f1-8c33-452807870f4e
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e599]: IKEA Family price
+            - generic [ref=f17e602] [cursor=pointer]
+        - generic [ref=f17e609]:
+          - link [ref=f17e612] [cursor=pointer]:
+            - /url: https://www.ikea.com/in/en/cat/pax-wardrobe-system-19086/#product-list-skip
+            - paragraph [ref=f17e617]: "PAX: Modular Wardrobes"
+          - generic [ref=f17e623]:
+            - link [ref=f17e624] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/besta-storage-system-46053/#product-list-skip
+              - paragraph [ref=f17e629]: "BESTÅ: Modular Storage"
+            - img "[unpopulated]" [ref=f17e633]
+          - link [ref=f17e636] [cursor=pointer]:
+            - /url: https://www.ikea.com/in/en/campaigns/modular-sofas-pub563cdea0/
+            - paragraph [ref=f17e641]: "Modular Sofas: Adaptable comfort"
+          - generic [ref=f17e647]:
+            - link [ref=f17e648] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/kitchen-furniture-and-accessories-ka001/
+              - paragraph [ref=f17e653]: "Modular Kitchens: Design your space"
+            - img "[unpopulated]" [ref=f17e658]
+        - generic [ref=f17e662]:
+          - heading "Today's best deals" [level=2] [ref=f17e667]
+          - generic [ref=f17e668]: Sale is on!
+          - tablist [ref=f17e671]:
+            - tab "Sale is on!" [selected] [ref=f17e672] [cursor=pointer]
+            - tab "IKEA Family offers" [ref=f17e674] [cursor=pointer]
+            - tab "Our lowest price" [ref=f17e676] [cursor=pointer]
+            - tab "Last chance" [ref=f17e678] [cursor=pointer]
+          - tabpanel [ref=f17e680]:
+            - generic [ref=f17e681]:
+              - generic [ref=f17e687]:
+                - link "Skip listing" [ref=f17e688] [cursor=pointer]:
+                  - /url: "#listing--carousel__product-carousel-1a104b-skip-btn"
+                - list [ref=f17e690]:
+                  - listitem [ref=f17e691]:
+                    - generic [ref=f17e692]:
+                      - generic [ref=f17e693]:
+                        - paragraph [ref=f17e695]: Top seller
+                        - link [ref=f17e696] [cursor=pointer]:
+                          - /url: https://www.ikea.com/in/en/p/skubb-box-set-of-6-dark-grey-00472957/
+                          - img "Six grey fabric storage boxes, stackable, rectangular, zippered, for organising items." [ref=f17e697]
+                          - img "SKUBB grey organiser boxes store socks and accessories, folded on bed." [ref=f17e698]
+                      - generic [ref=f17e701]:
+                        - heading "SKUBB, Box, set of 6, dark grey Box, set of 6, dark grey" [level=3] [ref=f17e703]:
+                          - link "SKUBB, Box, set of 6, dark grey" [ref=f17e705] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/skubb-box-set-of-6-dark-grey-00472957/
+                            - text: SKUBB
+                          - generic [ref=f17e706]: Box, set of 6, dark grey
+                        - generic [ref=f17e708]:
+                          - generic [ref=f17e710]:
+                            - generic [ref=f17e711]: Rs.699
+                            - generic [ref=f17e713]: Rs. 699
+                          - generic [ref=f17e715]:
+                            - generic [ref=f17e716]: Rs.499
+                            - generic [ref=f17e718]: Rs. 499
+                        - generic [ref=f17e719]: 28% off, save Rs.200
+                        - paragraph [ref=f17e723]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 4.8 out of 5 stars. Total reviews: (7472)" [ref=f17e724] [cursor=pointer]':
+                        - generic [ref=f17e725]: "Review: 4.8 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e726]: (7472)
+                      - generic [ref=f17e728]:
+                        - button "Add \"SKUBB Box, set of 6\" to cart" [ref=f17e729] [cursor=pointer]
+                        - button "Save \"SKUBB Box, set of 6\" to shopping list" [ref=f17e730] [cursor=pointer]
+                      - group "More options SKUBB" [ref=f17e731]:
+                        - generic [ref=f17e732]:
+                          - text: More options
+                          - generic [ref=f17e733]: SKUBB
+                        - generic [ref=f17e734] [cursor=pointer]:
+                          - 'radio "Option: SKUBB, Box, set of 6, dark grey" [checked] [ref=f17e735]'
+                          - 'link "Option: SKUBB, Box, set of 6, dark grey Six grey fabric storage boxes, stackable, rectangular, zippered, for organising items." [ref=f17e736]':
+                            - /url: https://www.ikea.com/in/en/p/skubb-box-set-of-6-dark-grey-00472957/
+                            - generic [ref=f17e737]: "Option: SKUBB, Box, set of 6, dark grey"
+                            - img "Six grey fabric storage boxes, stackable, rectangular, zippered, for organising items." [ref=f17e738]
+                        - generic [ref=f17e739] [cursor=pointer]:
+                          - 'radio "Option: SKUBB, Box, set of 6, white" [ref=f17e740]'
+                          - 'link "Option: SKUBB, Box, set of 6, white Six SKUBB boxes, organised in two rows of three, space-saving when flat." [ref=f17e741]':
+                            - /url: https://www.ikea.com/in/en/p/skubb-box-set-of-6-white-20428553/
+                            - generic [ref=f17e742]: "Option: SKUBB, Box, set of 6, white"
+                            - img "Six SKUBB boxes, organised in two rows of three, space-saving when flat." [ref=f17e743]
+                  - listitem [ref=f17e744]:
+                    - generic [ref=f17e745]:
+                      - link [ref=f17e747] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/glimma-unscented-tealight-00144937/
+                        - img "GLIMMA Unscented tealight, 4 hr" [ref=f17e748]
+                        - img "GLIMMA Unscented tealight, 4 hr" [ref=f17e749]
+                      - generic [ref=f17e752]:
+                        - heading "GLIMMA, Unscented tealight, 4 hr Unscented tealight, 4 hr" [level=3] [ref=f17e754]:
+                          - link "GLIMMA, Unscented tealight, 4 hr" [ref=f17e756] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/glimma-unscented-tealight-00144937/
+                            - text: GLIMMA
+                          - generic [ref=f17e757]: Unscented tealight, 4 hr
+                        - generic [ref=f17e759]:
+                          - generic [ref=f17e761]:
+                            - generic [ref=f17e762]:
+                              - generic [ref=f17e763]: Rs.149
+                              - generic [ref=f17e764]: /24 pack
+                            - generic [ref=f17e765]: Rs. 149/24 pack
+                          - generic [ref=f17e767]:
+                            - generic [ref=f17e768]:
+                              - generic [ref=f17e769]: Rs.99
+                              - generic [ref=f17e770]: /24 pack
+                            - generic [ref=f17e771]: Rs. 99/24 pack
+                        - generic [ref=f17e772]: 33% off, save Rs.50
+                        - paragraph [ref=f17e776]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 4.3 out of 5 stars. Total reviews: (58)" [ref=f17e777] [cursor=pointer]':
+                        - generic [ref=f17e778]: "Review: 4.3 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e779]: (58)
+                      - generic [ref=f17e781]:
+                        - button "Add \"GLIMMA Unscented tealight\" to cart" [ref=f17e782] [cursor=pointer]
+                        - button "Save \"GLIMMA Unscented tealight\" to shopping list" [ref=f17e783] [cursor=pointer]
+                  - listitem [ref=f17e784]:
+                    - generic [ref=f17e785]:
+                      - link [ref=f17e787] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/rodgersia-fitted-sheet-pink-white-00579623/
+                        - img "RODGERSIA paisley fitted sheet, peach/red, cotton-viscose, ruffled edges." [ref=f17e788]
+                        - img "Paisley bed, bedside table with lamp & books." [ref=f17e789]
+                      - generic [ref=f17e792]:
+                        - heading "RODGERSIA, Fitted sheet, pink/white, 180x200 cm (71x79 \") Fitted sheet, pink/white, 180x200 cm (71x79 \")" [level=3] [ref=f17e794]:
+                          - link "RODGERSIA, Fitted sheet, pink/white, 180x200 cm (71x79 \")" [ref=f17e796] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/rodgersia-fitted-sheet-pink-white-00579623/
+                            - text: RODGERSIA
+                          - generic [ref=f17e797]: Fitted sheet, pink/white, 180x200 cm (71x79 ")
+                        - generic [ref=f17e799]:
+                          - generic [ref=f17e801]:
+                            - generic [ref=f17e802]: Rs.1,890
+                            - generic [ref=f17e804]: Rs. 1890
+                          - generic [ref=f17e806]:
+                            - generic [ref=f17e807]: Rs.999
+                            - generic [ref=f17e809]: Rs. 999
+                        - generic [ref=f17e810]: 47% off, save Rs.891
+                        - paragraph [ref=f17e814]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 4.8 out of 5 stars. Total reviews: (277)" [ref=f17e815] [cursor=pointer]':
+                        - generic [ref=f17e816]: "Review: 4.8 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e817]: (277)
+                      - generic [ref=f17e819]:
+                        - button "Add \"RODGERSIA Fitted sheet\" to cart" [ref=f17e820] [cursor=pointer]
+                        - button "Save \"RODGERSIA Fitted sheet\" to shopping list" [ref=f17e821] [cursor=pointer]
+                      - group "More options RODGERSIA" [ref=f17e822]:
+                        - generic [ref=f17e823]:
+                          - text: More options
+                          - generic [ref=f17e824]: RODGERSIA
+                        - generic [ref=f17e825] [cursor=pointer]:
+                          - 'radio "Option: RODGERSIA, Fitted sheet, pink/white, 180x200 cm (71x79 \")" [checked] [ref=f17e826]'
+                          - 'link "Option: RODGERSIA, Fitted sheet, pink/white, 180x200 cm (71x79 \") RODGERSIA paisley fitted sheet, peach/red, cotton-viscose, ruffled edges." [ref=f17e827]':
+                            - /url: https://www.ikea.com/in/en/p/rodgersia-fitted-sheet-pink-white-00579623/
+                            - generic [ref=f17e828]: "Option: RODGERSIA, Fitted sheet, pink/white, 180x200 cm (71x79 \")"
+                            - img "RODGERSIA paisley fitted sheet, peach/red, cotton-viscose, ruffled edges." [ref=f17e829]
+                        - generic [ref=f17e830] [cursor=pointer]:
+                          - 'radio "Option: RODGERSIA, Fitted sheet, green/white, 180x200 cm (71x79 \")" [ref=f17e831]'
+                          - 'link "Option: RODGERSIA, Fitted sheet, green/white, 180x200 cm (71x79 \") Paisley-patterned fitted sheet, green/white, cotton-rayon blend, rectangular, ornate floral design." [ref=f17e832]':
+                            - /url: https://www.ikea.com/in/en/p/rodgersia-fitted-sheet-green-white-90579572/
+                            - generic [ref=f17e833]: "Option: RODGERSIA, Fitted sheet, green/white, 180x200 cm (71x79 \")"
+                            - img "Paisley-patterned fitted sheet, green/white, cotton-rayon blend, rectangular, ornate floral design." [ref=f17e834]
+                        - generic [ref=f17e835] [cursor=pointer]:
+                          - 'radio "Option: RODGERSIA, Fitted sheet, grey/white, 180x200 cm (71x79 \")" [ref=f17e836]'
+                          - 'link "Option: RODGERSIA, Fitted sheet, grey/white, 180x200 cm (71x79 \") Paisley fitted sheet, soft cotton blend, elastic edging, up to 26cm depth, elegant." [ref=f17e837]':
+                            - /url: https://www.ikea.com/in/en/p/rodgersia-fitted-sheet-grey-white-10579514/
+                            - generic [ref=f17e838]: "Option: RODGERSIA, Fitted sheet, grey/white, 180x200 cm (71x79 \")"
+                            - img "Paisley fitted sheet, soft cotton blend, elastic edging, up to 26cm depth, elegant." [ref=f17e839]
+                  - listitem [ref=f17e840]:
+                    - generic [ref=f17e841]:
+                      - link [ref=f17e843] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/pansartax-storage-box-with-lid-transparent-grey-blue-00515023/
+                        - img "A PANSARTAX box with a lid, made of transparent, partly recycled plastic, ideal for organising small items." [ref=f17e844]
+                        - img "PANSARTAX recycled plastic storage box on desk, holding chargers, modern & compact." [ref=f17e845]
+                      - generic [ref=f17e848]:
+                        - heading "PANSARTAX, Storage box with lid, transparent grey-blue, 16.5x16.5x16.5 cm (6 ½x6 ½x6 ½ \") Storage box with lid, transparent grey-blue, 16.5x16.5x16.5 cm (6 ½x6 ½x6 ½ \")" [level=3] [ref=f17e850]:
+                          - link "PANSARTAX, Storage box with lid, transparent grey-blue, 16.5x16.5x16.5 cm (6 ½x6 ½x6 ½ \")" [ref=f17e852] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/pansartax-storage-box-with-lid-transparent-grey-blue-00515023/
+                            - text: PANSARTAX
+                          - generic [ref=f17e853]: Storage box with lid, transparent grey-blue, 16.5x16.5x16.5 cm (6 ½x6 ½x6 ½ ")
+                        - generic [ref=f17e855]:
+                          - generic [ref=f17e857]:
+                            - generic [ref=f17e858]: Rs.399
+                            - generic [ref=f17e860]: Rs. 399
+                          - generic [ref=f17e862]:
+                            - generic [ref=f17e863]: Rs.199
+                            - generic [ref=f17e865]: Rs. 199
+                        - generic [ref=f17e866]: 50% off, save Rs.200
+                        - paragraph [ref=f17e870]: Price valid Aug 06 - Aug 19 or while supply lasts
+                      - 'button "Review: 3.7 out of 5 stars. Total reviews: (42)" [ref=f17e871] [cursor=pointer]':
+                        - generic [ref=f17e872]: "Review: 3.7 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e873]: (42)
+                      - generic [ref=f17e875]:
+                        - button "Add \"PANSARTAX Storage box with lid\" to cart" [ref=f17e876] [cursor=pointer]
+                        - button "Save \"PANSARTAX Storage box with lid\" to shopping list" [ref=f17e877] [cursor=pointer]
+                  - listitem [ref=f17e878]:
+                    - generic [ref=f17e879]:
+                      - generic [ref=f17e880]:
+                        - paragraph [ref=f17e882]: Top seller
+                        - link [ref=f17e883] [cursor=pointer]:
+                          - /url: https://www.ikea.com/in/en/p/skubb-storage-with-6-compartments-dark-grey-00472995/
+                          - img "SKUBB grey fabric wardrobe organiser, hanging shelves with mesh front." [ref=f17e884]
+                          - img "A person opens a SKUBB storage box, revealing easy-to-pull compartments for folded clothes. Hook and loop fasteners secure it inside a wardrobe." [ref=f17e885]
+                      - generic [ref=f17e888]:
+                        - heading "SKUBB, Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \") Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")" [level=3] [ref=f17e890]:
+                          - link "SKUBB, Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")" [ref=f17e892] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/skubb-storage-with-6-compartments-dark-grey-00472995/
+                            - text: SKUBB
+                          - generic [ref=f17e893]: Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ ")
+                        - generic [ref=f17e895]:
+                          - generic [ref=f17e897]:
+                            - generic [ref=f17e898]: Rs.999
+                            - generic [ref=f17e900]: Rs. 999
+                          - generic [ref=f17e902]:
+                            - generic [ref=f17e903]: Rs.799
+                            - generic [ref=f17e905]: Rs. 799
+                        - generic [ref=f17e906]: 20% off, save Rs.200
+                        - paragraph [ref=f17e910]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 4.7 out of 5 stars. Total reviews: (2051)" [ref=f17e911] [cursor=pointer]':
+                        - generic [ref=f17e912]: "Review: 4.7 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e913]: (2051)
+                      - generic [ref=f17e915]:
+                        - button "Add \"SKUBB Storage with 6 compartments\" to cart" [ref=f17e916] [cursor=pointer]
+                        - button "Save \"SKUBB Storage with 6 compartments\" to shopping list" [ref=f17e917] [cursor=pointer]
+                      - group "More options SKUBB" [ref=f17e918]:
+                        - generic [ref=f17e919]:
+                          - text: More options
+                          - generic [ref=f17e920]: SKUBB
+                        - generic [ref=f17e921] [cursor=pointer]:
+                          - 'radio "Option: SKUBB, Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")" [checked] [ref=f17e922]'
+                          - 'link "Option: SKUBB, Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \") SKUBB grey fabric wardrobe organiser, hanging shelves with mesh front." [ref=f17e923]':
+                            - /url: https://www.ikea.com/in/en/p/skubb-storage-with-6-compartments-dark-grey-00472995/
+                            - generic [ref=f17e924]: "Option: SKUBB, Storage with 6 compartments, dark grey, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")"
+                            - img "SKUBB grey fabric wardrobe organiser, hanging shelves with mesh front." [ref=f17e925]
+                        - generic [ref=f17e926] [cursor=pointer]:
+                          - 'radio "Option: SKUBB, Storage with 6 compartments, white, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")" [ref=f17e927]'
+                          - 'link "Option: SKUBB, Storage with 6 compartments, white, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \") A white SKUBB storage organiser by IKEA. Its rectangular, made of polyester with multiple shelves for clothes, designed to hang inside wardrobes." [ref=f17e928]':
+                            - /url: https://www.ikea.com/in/en/p/skubb-storage-with-6-compartments-white-80245881/
+                            - generic [ref=f17e929]: "Option: SKUBB, Storage with 6 compartments, white, 35x45x125 cm (13 ¾x17 ¾x49 ¼ \")"
+                            - img "A white SKUBB storage organiser by IKEA. Its rectangular, made of polyester with multiple shelves for clothes, designed to hang inside wardrobes." [ref=f17e930]
+                  - listitem [ref=f17e931]:
+                    - generic [ref=f17e932]:
+                      - generic [ref=f17e933]:
+                        - paragraph [ref=f17e935]: Top seller
+                        - link [ref=f17e936] [cursor=pointer]:
+                          - /url: https://www.ikea.com/in/en/p/malm-chest-of-4-drawers-white-20354646/
+                          - img "White MALM chest with 4 drawers; minimalist design, smooth surfaces." [ref=f17e937]
+                          - img "MALM chest, 4-drawers, minimalist - rattan chair, mirror, green room, storage." [ref=f17e938]
+                      - generic [ref=f17e941]:
+                        - heading "MALM, Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \") Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \")" [level=3] [ref=f17e943]:
+                          - link "MALM, Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \")" [ref=f17e945] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/malm-chest-of-4-drawers-white-20354646/
+                            - text: MALM
+                          - generic [ref=f17e946]: Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 ")
+                        - generic [ref=f17e948]:
+                          - generic [ref=f17e950]:
+                            - generic [ref=f17e951]: Rs.13,990
+                            - generic [ref=f17e953]: Rs. 13990
+                          - generic [ref=f17e955]:
+                            - generic [ref=f17e956]: Rs.10,990
+                            - generic [ref=f17e958]: Rs. 10990
+                        - generic [ref=f17e959]: 21% off, save Rs.3,000
+                        - paragraph [ref=f17e963]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 4.5 out of 5 stars. Total reviews: (2381)" [ref=f17e964] [cursor=pointer]':
+                        - generic [ref=f17e965]: "Review: 4.5 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e966]: (2381)
+                      - generic [ref=f17e968]:
+                        - button "Add \"MALM Chest of 4 drawers\" to cart" [ref=f17e969] [cursor=pointer]
+                        - button "Save \"MALM Chest of 4 drawers\" to shopping list" [ref=f17e970] [cursor=pointer]
+                      - group "More options MALM" [ref=f17e971]:
+                        - generic [ref=f17e972]:
+                          - text: More options
+                          - generic [ref=f17e973]: MALM
+                        - generic [ref=f17e974] [cursor=pointer]:
+                          - 'radio "Option: MALM, Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \")" [checked] [ref=f17e975]'
+                          - 'link "Option: MALM, Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \") White MALM chest with 4 drawers; minimalist design, smooth surfaces." [ref=f17e976]':
+                            - /url: https://www.ikea.com/in/en/p/malm-chest-of-4-drawers-white-20354646/
+                            - generic [ref=f17e977]: "Option: MALM, Chest of 4 drawers, white, 80x100 cm (31 1/2x39 3/8 \")"
+                            - img "White MALM chest with 4 drawers; minimalist design, smooth surfaces." [ref=f17e978]
+                        - generic [ref=f17e979] [cursor=pointer]:
+                          - 'radio "Option: MALM, Chest of 4 drawers, black-brown, 80x100 cm (31 1/2x39 3/8 \")" [ref=f17e980]'
+                          - 'link "Option: MALM, Chest of 4 drawers, black-brown, 80x100 cm (31 1/2x39 3/8 \") Black MALM chest, 4 drawers, dark ash veneer." [ref=f17e981]':
+                            - /url: https://www.ikea.com/in/en/p/malm-chest-of-4-drawers-black-brown-10354623/
+                            - generic [ref=f17e982]: "Option: MALM, Chest of 4 drawers, black-brown, 80x100 cm (31 1/2x39 3/8 \")"
+                            - img "Black MALM chest, 4 drawers, dark ash veneer." [ref=f17e983]
+                  - listitem [ref=f17e984]:
+                    - generic [ref=f17e985]:
+                      - link [ref=f17e987] [cursor=pointer]:
+                        - /url: https://www.ikea.com/in/en/p/chokladhaj-kitchen-countertop-organiser-wood-60605582/
+                        - img "Wooden box, light brown, three tiers, rectangular." [ref=f17e988]
+                        - img "Kitchen counter with CHOKLADHAJ pine box holding utensils, spices, and bottles. Wooden pepper mill and herbs in background, neatly arranged." [ref=f17e989]
+                      - generic [ref=f17e992]:
+                        - heading "CHOKLADHAJ, Kitchen countertop organiser, wood, 20x18x16 cm (7 7/8x7 1/8x6 1/4 \") Kitchen countertop organiser, wood, 20x18x16 cm (7 7/8x7 1/8x6 1/4 \")" [level=3] [ref=f17e994]:
+                          - link "CHOKLADHAJ, Kitchen countertop organiser, wood, 20x18x16 cm (7 7/8x7 1/8x6 1/4 \")" [ref=f17e996] [cursor=pointer]:
+                            - /url: https://www.ikea.com/in/en/p/chokladhaj-kitchen-countertop-organiser-wood-60605582/
+                            - text: CHOKLADHAJ
+                          - generic [ref=f17e997]: Kitchen countertop organiser, wood, 20x18x16 cm (7 7/8x7 1/8x6 1/4 ")
+                        - generic [ref=f17e999]:
+                          - generic [ref=f17e1001]:
+                            - generic [ref=f17e1002]: Rs.749
+                            - generic [ref=f17e1004]: Rs. 749
+                          - generic [ref=f17e1006]:
+                            - generic [ref=f17e1007]: Rs.599
+                            - generic [ref=f17e1009]: Rs. 599
+                        - generic [ref=f17e1010]: 20% off, save Rs.150
+                        - paragraph [ref=f17e1014]: Price valid Jul 23 - Aug 19 or while supply lasts
+                      - 'button "Review: 5 out of 5 stars. Total reviews: (3)" [ref=f17e1015] [cursor=pointer]':
+                        - generic [ref=f17e1016]: "Review: 5 out of 5 stars. Total reviews:"
+                        - generic [ref=f17e1017]: (3)
+                      - generic [ref=f17e1019]:
+                        - button "Add \"CHOKLADHAJ Kitchen countertop organiser\" to cart" [ref=f17e1020] [cursor=pointer]
+                        - button "Save \"CHOKLADHAJ Kitchen countertop organiser\" to shopping list" [ref=f17e1021] [cursor=pointer]
+                  - listitem [ref=f17e1022]
+                  - listitem [ref=f17e1032]
+                  - listitem [ref=f17e1042]
+                  - listitem [ref=f17e1052]
+                  - listitem [ref=f17e1062]
+                  - listitem [ref=f17e1072]
+                  - listitem [ref=f17e1082]
+                  - listitem [ref=f17e1092]
+                  - listitem [ref=f17e1102]
+                - generic [ref=f17e1113] [cursor=pointer]
+              - generic [ref=f17e1118]:
+                - generic [ref=f17e1119]:
+                  - link [ref=f17e1120] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/limited-time-offers/
+                    - heading "Sale is on!" [level=3] [ref=f17e1121]
+                  - paragraph [ref=f17e1122]: Enjoy up to 70% off on your favourites. Offer valid till limited time only.
+                - generic [ref=f17e1123]:
+                  - button
+        - generic [ref=f17e1130]:
+          - heading "Introducing Rewards from IKEA Family!" [level=2] [ref=f17e1133]
+          - generic [ref=f17e1135]:
+            - link "Skip listing" [ref=f17e1136] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-dynamic-layout-showcase-cms-3MIBFPPPTWml3GnT6okfeg-skip-btn"
+            - list [ref=f17e1138]:
+              - listitem [ref=f17e1139]:
+                - generic [ref=f17e1141]:
+                  - link "+1 point for every ₹50 spent at IKEA" [ref=f17e1142] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/new/
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1147]: IKEA Family price
+              - listitem [ref=f17e1149]:
+                - generic [ref=f17e1151]:
+                  - link "Log in to IKEA Family monthly, get 1 point" [ref=f17e1152] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/login/
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1157]: IKEA Family price
+              - listitem [ref=f17e1159]:
+                - generic [ref=f17e1161]:
+                  - link "Get 2 points for saving a wish list once a month." [ref=f17e1162] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/favourites/
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1167]: IKEA Family price
+              - listitem [ref=f17e1169]:
+                - generic [ref=f17e1171]:
+                  - link "5 points for creating an IKEA Family profile" [ref=f17e1172] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/signup/family
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1177]: IKEA Family price
+              - listitem [ref=f17e1179]:
+                - generic [ref=f17e1181]:
+                  - link "Get 20 points for IKEA Family events monthly" [ref=f17e1182] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/events/all
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1187]: IKEA Family price
+              - listitem [ref=f17e1189]:
+                - generic [ref=f17e1191]:
+                  - link "Book a planning once a month and get 25 points" [ref=f17e1192] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/planning-consultation/
+                  - generic:
+                    - img "[unpopulated]"
+                  - generic [ref=f17e1197]: IKEA Family price
+            - generic [ref=f17e1200] [cursor=pointer]
+        - generic [ref=f17e1207]:
+          - generic [ref=f17e1209]:
+            - link [ref=f17e1210] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/rooms/kitchen/how-to/easy-ways-to-organise-your-fridge-pubaec7aa90/
+              - paragraph [ref=f17e1215]: Fridge organisers from Rs. 399
+            - img "[unpopulated]" [ref=f17e1220]
+          - generic [ref=f17e1222]:
+            - link [ref=f17e1223] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/dinnerware-18860/?filters=f-availability%3AAVAILABLE_ONLINE#product-list-skip
+              - paragraph [ref=f17e1228]: Dinnerware from Rs. 69
+            - img "A light pink FÄRGKLAR 18-piece service" [ref=f17e1233]
+          - generic [ref=f17e1235]:
+            - link [ref=f17e1236] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/serveware-16043/?filters=f-availability%3AAVAILABLE_ONLINE#product-list-skip
+              - paragraph [ref=f17e1241]: Serveware from Rs. 99
+            - img "A grey GLADELIG bowl" [ref=f17e1245]
+          - generic [ref=f17e1247]:
+            - link [ref=f17e1248] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/glassware-jugs-18868/?filters=f-availability%3AAVAILABLE_ONLINE#product-list-skip
+              - paragraph [ref=f17e1253]: Glassware from Rs. 49
+            - img "[unpopulated]" [ref=f17e1257]
+          - generic [ref=f17e1259]:
+            - link [ref=f17e1260] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/trolleys-fu005/?filters=f-availability%3AAVAILABLE_ONLINE#product-list-skip
+              - paragraph [ref=f17e1265]: Trolleys from Rs. 899
+            - img "A pink RÅSKOG trolley" [ref=f17e1270]
+        - generic [ref=f17e1276]:
+          - heading "More from IKEA India" [level=2] [ref=f17e1279]
+          - generic [ref=f17e1281]:
+            - link "Skip listing" [ref=f17e1282] [cursor=pointer]:
+              - /url: "#hri--carousel__hri-dynamic-layout-showcase-cms-3nFDjczU32vuKLSB6jGQ0e-skip-btn"
+            - list [ref=f17e1284]:
+              - listitem [ref=f17e1285]:
+                - generic [ref=f17e1287]:
+                  - link "IKEA gift card" [ref=f17e1288] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/ikea-gift-cards-pub004138e1/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1293]:
+                - generic [ref=f17e1295]:
+                  - link "IKEA for business" [ref=f17e1296] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/ikea-business/
+                  - generic:
+                    - img "A Vissle dark yellow/Kabusa dark yellow BINGSTA armchair in the home office"
+              - listitem [ref=f17e1303]:
+                - generic [ref=f17e1305]:
+                  - link "IKEA Food" [ref=f17e1306] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/restaurant/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1311]:
+                - generic [ref=f17e1313]:
+                  - link "Kitchen services" [ref=f17e1314] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1319]:
+                - generic [ref=f17e1321]:
+                  - link "Interior design service" [ref=f17e1322] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/planners/interior-design-planning-pubd77b3be0/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1327]:
+                - generic [ref=f17e1329]:
+                  - link "Click & collect" [ref=f17e1330] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/click-and-collect-shopping-at-ikea-stores-pubada7dae3/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1335]:
+                - generic [ref=f17e1337]:
+                  - link "Personal shopper" [ref=f17e1338] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/personal-shopper-pubdc2b0ed0/
+                  - generic:
+                    - img "[unpopulated]"
+              - listitem [ref=f17e1343]:
+                - generic [ref=f17e1345]:
+                  - link "Sustainability" [ref=f17e1346] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/sustainable-everyday/
+                  - generic:
+                    - img "A stainless steel effect GLYPEN mixer tap"
+              - listitem [ref=f17e1353]:
+                - generic [ref=f17e1355]:
+                  - link "Product recall" [ref=f17e1356] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/about-product-product-recall-pub4a713c1d/
+                  - generic:
+                    - img "[unpopulated]"
+            - generic [ref=f17e1362] [cursor=pointer]
+        - generic [ref=f17e1369]:
+          - generic [ref=f17e1370]:
+            - heading "Looks by you" [level=2] [ref=f17e1371]
+            - paragraph [ref=f17e1373]: Ideas based on your recently viewed products
+          - generic [ref=f17e1374]:
+            - link "Skip listing" [ref=f17e1375] [cursor=pointer]:
+              - /url: "#crec--carousel__carousel-vugc-P0-0-skip-btn"
+            - list [ref=f17e1377]:
+              - listitem [ref=f17e1378]
+              - listitem [ref=f17e1380]
+              - listitem [ref=f17e1382]
+              - listitem [ref=f17e1384]
+              - listitem [ref=f17e1386]
+              - listitem [ref=f17e1388]
+              - listitem [ref=f17e1390]
+              - listitem [ref=f17e1392]
+              - listitem [ref=f17e1394]
+              - listitem [ref=f17e1396]
+              - listitem [ref=f17e1398]
+              - listitem [ref=f17e1400]
+            - generic [ref=f17e1403] [cursor=pointer]
+        - generic [ref=f17e1411]:
+          - generic [ref=f17e1412]:
+            - heading "Design inspiration and modern home ideas" [level=2] [ref=f17e1413]
+            - paragraph [ref=f17e1414]
+          - list [ref=f17e1417]
+          - generic [ref=f17e1431]:
+            - button "Loading…" [disabled]
+        - generic [ref=f17e1435]:
+          - heading [level=3] [ref=f17e1436]:
+            - strong [ref=f17e1437]: Explore our furniture & home furnishing range
+          - paragraph [ref=f17e1438]:
+            - strong [ref=f17e1439]: IKEA is a global leader in life at home.
+          - paragraph [ref=f17e1440]:
+            - text: Whether you just moved into a new home or looking to revamp your current one, we at
+            - link "IKEA" [ref=f17e1441] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/this-is-ikea/?itm_campaign=ikeaindia&itm_element=text&itm_content=thisisikea
+            - text: are here to inspire you with affordable home furniture solutions, there is a piece of
+            - link "furniture" [ref=f17e1442] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/furniture-fu001/?itm_campaign=cat&itm_element=text&itm_content=furniture
+            - text: to every corner of your home. Create a home that is perfect for you.
+          - paragraph [ref=f17e1443]:
+            - text: Shopping at IKEA is a bit different and exciting compared to your shopping at an everyday retail. It is about experiencing solutions first hand and getting to know
+            - link "ideas" [ref=f17e1444] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/ideas/?itm_campaign=ideas&itm_element=text&itm_content=ideas
+            - text: and inspirations that can fit perfectly into your home. That’s why, we offer more than 7500 products, solutions at our store along with home furnishing ideas and services for you to explore.
+          - paragraph [ref=f17e1445]:
+            - text: When you visit
+            - link "IKEA store" [ref=f17e1446] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/stores/?itm_campaign=store&itm_element=text&itm_content=stores
+            - text: ", make yourself at home in our many room settings in the store. Squeeze the upholsteries, feel the oriental rugs, try the"
+            - link "sofa beds" [ref=f17e1447] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/sofa-beds-10663/?itm_campaign=cat&itm_element=text&itm_content=sofabeds
+            - text: and open the
+            - link "cabinets" [ref=f17e1448] [cursor=pointer]:
+              - /url: https://www.ikea.com/in/en/cat/cabinets-10409/?itm_campaign=cat&itm_element=text&itm_content=cabinets
+            - text: to feel the quality. On the
+            - link "price tag" [ref=f17e1449] [cursor=pointer]:
+              - /url: ""
+            - text: ", you’ll find all you need to know about a product, including where in the store you can pick it up."
+          - paragraph [ref=f17e1450]: Since most IKEA furniture is flat-packed, they are quite easy to bring home when you buy from the store.
+          - paragraph [ref=f17e1451]:
+            - strong [ref=f17e1452]:
+              - link "Sofas" [ref=f17e1453] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/sofas-fu003/?itm_campaign=cat&itm_element=link&itm_content=sofasarmchairs
+              - text: "|"
+              - link "Beds" [ref=f17e1454] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/beds-bm003/?itm_campaign=cat&itm_element=link&itm_content=beds
+              - text: "|"
+              - link "Dining" [ref=f17e1455] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/dining-tables-21825/?itm_campaign=cat&itm_element=link&itm_content=diningtables
+              - text: "|"
+              - link "Tv units" [ref=f17e1456] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/tv-media-furniture-10475/?itm_campaign=cat&itm_element=link&itm_content=tvunits
+              - text: "|"
+              - link "Mattresses" [ref=f17e1457] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/mattresses-bm002/?itm_campaign=cat&itm_element=link&itm_content=mattresses
+              - text: "|"
+              - link "Seating" [ref=f17e1458] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/tables-chairs-fu002/?itm_campaign=cat&itm_element=link&itm_content=seating
+              - text: "|"
+              - link "Coffee tables" [ref=f17e1459] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/coffee-tables-10716/?itm_campaign=cat&itm_element=link&itm_content=coffeetable
+              - text: "|"
+              - link "Wardrobes" [ref=f17e1460] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/wardrobes-19053/?itm_campaign=cat&itm_element=link&itm_content=wardrobes
+              - text: "|"
+              - link "Storage" [ref=f17e1461] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/storage-organisation-st001/?itm_campaign=cat&itm_element=link&itm_content=storageorganisation
+              - text: "|"
+              - link "Bookshelves" [ref=f17e1462] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/bookcases-shelving-units-st002/?itm_campaign=cat&itm_element=link&itm_content=bookcases
+              - text: "|"
+              - link "Shoe racks" [ref=f17e1463] [cursor=pointer]:
+                - /url: ""
+              - text: "|"
+              - link "Decor" [ref=f17e1464] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-decor-de001/?itm_campaign=cat&itm_element=link&itm_content=decoration
+              - text: "|"
+              - link "Bathroom" [ref=f17e1465] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/bathroom-products-ba001/?itm_campaign=cat&itm_element=link&itm_content=bathroom
+              - text: "|"
+              - link "Textiles" [ref=f17e1466] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/textiles-tl001/?itm_campaign=cat&itm_element=link&itm_content=textiles
+              - text: "|"
+              - link "Pots & plants" [ref=f17e1467] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/pots-plants-pp001/?itm_campaign=cat&itm_element=link&itm_content=potsandplants
+              - text: "|"
+              - link "Home electronics" [ref=f17e1468] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-electronics-he001/?itm_campaign=cat&itm_element=link&itm_content=homeelectronics
+              - text: "|"
+              - link "Home improvement" [ref=f17e1469] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/home-improvement-hi001/?itm_campaign=cat&itm_element=link&itm_content=homeimprovement
+              - text: "|"
+              - link "Lighting" [ref=f17e1470] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/cat/lighting-li001/?itm_campaign=cat&itm_element=link&itm_content=lighting
+  - generic [ref=f17e1471]:
+    - complementary [ref=f17e1472]:
+      - paragraph [ref=f17e1473]: Tell us about your experience!
+      - button "Share feedback" [ref=f17e1474] [cursor=pointer]
+    - contentinfo [ref=f17e1475]:
+      - generic [ref=f17e1476]:
+        - heading "Footer" [level=2] [ref=f17e1477]
+        - generic [ref=f17e1478]:
+          - generic [ref=f17e1479]:
+            - generic [ref=f17e1480]:
+              - heading "Join IKEA Family" [level=3] [ref=f17e1481]
+              - paragraph [ref=f17e1483]: Enjoy member-only discounts & offers, early access to IKEA sale, delicious food offers and much more. Join for free.
+              - paragraph [ref=f17e1484]:
+                - link "See more" [ref=f17e1485] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/ikea-family/
+              - link "Join the club" [ref=f17e1486] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/profile/signup/?itm_campaign=ikeafamily_signup&itm_element=footercta&itm_content=ikeafamily
+            - generic [ref=f17e1487]:
+              - heading "IKEA Business Network" [level=3] [ref=f17e1488]
+              - paragraph [ref=f17e1490]: Join the membership program for business customers with exciting benefits and features. Join us for free and enjoy member discounts, quick-fix tips, online tutorials and a lot more.
+              - paragraph [ref=f17e1491]:
+                - link "See more" [ref=f17e1492] [cursor=pointer]:
+                  - /url: https://www.ikea.com/in/en/ikea-business/
+              - link "Join now" [ref=f17e1493] [cursor=pointer]:
+                - /url: https://in.accounts.ikea.com/en/identity/biz-signup/network/
+          - list [ref=f17e1495]:
+            - listitem [ref=f17e1496]:
+              - heading "IKEA Family" [level=3] [ref=f17e1497]
+              - list "IKEA Family Log in Join IKEA Family Member offers Workshops & Events" [ref=f17e1498]:
+                - listitem [ref=f17e1499]:
+                  - link "Log in" [ref=f17e1500] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/login
+                - listitem [ref=f17e1501]:
+                  - link "Join IKEA Family" [ref=f17e1502] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/profile/signup/family/
+                - listitem [ref=f17e1503]:
+                  - link "Member offers" [ref=f17e1504] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/offers/family-offers/
+                - listitem [ref=f17e1505]:
+                  - link "Workshops & Events" [ref=f17e1506] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/events/#/store
+            - listitem [ref=f17e1507]:
+              - heading "Services" [level=3] [ref=f17e1508]
+              - list "Services Delivery Service Click & collect Personal shopper Online planning tool Assembly Service Measuring Service Kitchen Planning Installation Service Track & manage your order Customer Service Recycle Program" [ref=f17e1509]:
+                - listitem [ref=f17e1510]:
+                  - link "Delivery Service" [ref=f17e1511] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/delivery-service-pubd5889e60/
+                - listitem [ref=f17e1512]:
+                  - link "Click & collect" [ref=f17e1513] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/click-and-collect-shopping-at-ikea-stores-pubada7dae3/
+                - listitem [ref=f17e1514]:
+                  - link "Personal shopper" [ref=f17e1515] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/personal-shopper-pubdc2b0ed0/
+                - listitem [ref=f17e1516]:
+                  - link "Online planning tool" [ref=f17e1517] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/planners/
+                - listitem [ref=f17e1518]:
+                  - link "Assembly Service" [ref=f17e1519] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/services/assembly/
+                - listitem [ref=f17e1520]:
+                  - link "Measuring Service" [ref=f17e1521] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/measuring-service-pub2ecf8410/
+                - listitem [ref=f17e1522]:
+                  - link "Kitchen Planning" [ref=f17e1523] [cursor=pointer]:
+                    - /url: https://kitchen.planner.ikea.com/in/en/
+                - listitem [ref=f17e1524]:
+                  - link "Installation Service" [ref=f17e1525] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/installation-service-pub7f1a7a60/
+                - listitem [ref=f17e1526]:
+                  - link "Track & manage your order" [ref=f17e1527] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/purchases/lookup/
+                - listitem [ref=f17e1528]:
+                  - link "Customer Service" [ref=f17e1529] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/
+                - listitem [ref=f17e1530]:
+                  - link "Recycle Program" [ref=f17e1531] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/product-guides/sustainable-products/recycle-program-pub1a5a43b0/
+            - listitem [ref=f17e1532]:
+              - heading "Help" [level=3] [ref=f17e1533]
+              - list "Help How to shop Return policy Prices and price tags Contact us FAQ's Gift Card Terms and conditions Damaged articles claim GST rate revision" [ref=f17e1534]:
+                - listitem [ref=f17e1535]:
+                  - link "How to shop" [ref=f17e1536] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/shopping-at-ikea/
+                - listitem [ref=f17e1537]:
+                  - link "Return policy" [ref=f17e1538] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/returns-claims/return-policy/
+                - listitem [ref=f17e1539]:
+                  - link "Prices and price tags" [ref=f17e1540] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/price-guarantee-pub2acecd51/
+                - listitem [ref=f17e1541]:
+                  - link "Contact us" [ref=f17e1542] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/support/
+                - listitem [ref=f17e1543]:
+                  - link "FAQ's" [ref=f17e1544] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/faq-pub7f08ed41/
+                - listitem [ref=f17e1545]:
+                  - link "Gift Card" [ref=f17e1546] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/ikea-gift-cards-pub004138e1/
+                - listitem [ref=f17e1547]:
+                  - link "Terms and conditions" [ref=f17e1548] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/terms-conditions/
+                - listitem [ref=f17e1549]:
+                  - link "Damaged articles claim" [ref=f17e1550] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/customer-service/track-manage-order/
+                - listitem [ref=f17e1551]:
+                  - link "GST rate revision" [ref=f17e1552] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/files/pdf/8a/8a/8a8a1c23/gst-rate-revision.pdf
+            - listitem [ref=f17e1553]:
+              - heading "About IKEA" [level=3] [ref=f17e1554]
+              - list "About IKEA This is IKEA Careers at IKEA CSR Policy Newsroom Sustainability IKEA Stores IKEA Food IKEA for Business" [ref=f17e1555]:
+                - listitem [ref=f17e1556]:
+                  - link "This is IKEA" [ref=f17e1557] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/
+                - listitem [ref=f17e1558]:
+                  - link "Careers at IKEA" [ref=f17e1559] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/work-with-us/
+                - listitem [ref=f17e1560]:
+                  - link "CSR Policy" [ref=f17e1561] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/csr-policy-ikea-india-private-limited-pubcc43bc70/
+                - listitem [ref=f17e1562]:
+                  - link "Newsroom" [ref=f17e1563] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/newsroom/
+                - listitem [ref=f17e1564]:
+                  - link "Sustainability" [ref=f17e1565] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/this-is-ikea/sustainable-everyday/
+                - listitem [ref=f17e1566]:
+                  - link "IKEA Stores" [ref=f17e1567] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/stores/
+                - listitem [ref=f17e1568]:
+                  - link "IKEA Food" [ref=f17e1569] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/cat/food-beverages-fb001/
+                - listitem [ref=f17e1570]:
+                  - link "IKEA for Business" [ref=f17e1571] [cursor=pointer]:
+                    - /url: https://www.ikea.com/in/en/ikea-business/
+          - generic [ref=f17e1572]:
+            - generic [ref=f17e1573]:
+              - list [ref=f17e1574]:
+                - listitem [ref=f17e1575]:
+                  - link "Follow IKEA on Facebook" [ref=f17e1576] [cursor=pointer]:
+                    - /url: https://fb.com/IKEAIndia
+                - listitem [ref=f17e1579]:
+                  - link "Follow IKEA on Instagram" [ref=f17e1580] [cursor=pointer]:
+                    - /url: https://www.instagram.com/ikea.india/
+                - listitem [ref=f17e1583]:
+                  - link "Follow IKEA on X" [ref=f17e1584] [cursor=pointer]:
+                    - /url: https://x.com/IKEAIndia
+                - listitem [ref=f17e1587]:
+                  - link "Follow IKEA on Youtube" [ref=f17e1588] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UClQOVyyaLLXOx4YrpQLE01g
+              - list
+            - generic [ref=f17e1591]:
+              - button "Cookie settings" [ref=f17e1593] [cursor=pointer]
+              - button "Change language or country/region, current language is English" [ref=f17e1595] [cursor=pointer]:
+                - generic: INEnglish
+        - generic [ref=f17e1596]:
+          - paragraph [ref=f17e1598]: © Inter IKEA Systems B.V. 2000-2026
+          - list [ref=f17e1600]:
+            - listitem [ref=f17e1601]:
+              - link "Privacy policy" [ref=f17e1602] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/privacy-policy-pub5a22cf61/
+            - listitem [ref=f17e1603]:
+              - link "Cookie policy" [ref=f17e1604] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/cookie-policy-pubffc638db/
+  - region "Cookie consent banner" [ref=f17e1605]:
+    - dialog "You are in control of your own cookies" [ref=f17e1606]:
+      - generic [ref=f17e1607]:
+        - generic [ref=f17e1608]:
+          - generic:
+            - heading "You are in control of your own cookies" [level=2] [ref=f17e1609]
+            - generic [ref=f17e1610]:
+              - paragraph [ref=f17e1611]: "IKEA India and our digital partners use cookies on this site. Some are strictly necessary to run the site but below are the optional ones:"
+              - list [ref=f17e1612]:
+                - listitem [ref=f17e1613]: Used for measuring how the site is used
+                - listitem [ref=f17e1614]: Enabling personalisation of the site
+                - listitem [ref=f17e1615]: For advertising marketing and social media
+              - link "cookie policy, opens in a new tab" [ref=f17e1616] [cursor=pointer]:
+                - /url: https://www.ikea.com/in/en/customer-service/cookie-policy/
+                - text: Read more about these cookies
+        - generic [ref=f17e1618]:
+          - button "Ok" [ref=f17e1620] [cursor=pointer]
+          - button "Cookies settings, Opens the preference center dialog" [ref=f17e1621] [cursor=pointer]: Cookies settings

@@ -1,0 +1,1135 @@
+- generic [ref=f15e2]:
+  - navigation "Shortcuts menu" [ref=f15e3]:
+    - heading "Skip to" [level=2] [ref=f15e4]
+    - list "Skip to" [ref=f15e5]:
+      - listitem [ref=f15e6]:
+        - link "main content" [ref=f15e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+    - separator [ref=f15e8]
+    - heading "Keyboard shortcuts" [level=2] [ref=f15e9]
+    - list "Keyboard shortcuts" [ref=f15e10]:
+      - listitem [ref=f15e11]:
+        - link "Search, alt, forward slash" [ref=f15e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f15e13]:
+            - generic [ref=f15e14]: Search
+            - generic [ref=f15e15]:
+              - generic [ref=f15e16]: alt
+              - generic [ref=f15e17]: +
+              - generic [ref=f15e18]: /
+      - listitem [ref=f15e19]:
+        - link "Cart, shift, alt, c" [ref=f15e20] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f15e21]:
+            - generic [ref=f15e22]: Cart
+            - generic [ref=f15e23]:
+              - generic [ref=f15e24]: shift
+              - generic [ref=f15e25]: +
+              - generic [ref=f15e26]: alt
+              - generic [ref=f15e27]: +
+              - generic [ref=f15e28]: C
+      - listitem [ref=f15e29]:
+        - link "Home, shift, alt, h" [ref=f15e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f15e31]:
+            - generic [ref=f15e32]: Home
+            - generic [ref=f15e33]:
+              - generic [ref=f15e34]: shift
+              - generic [ref=f15e35]: +
+              - generic [ref=f15e36]: alt
+              - generic [ref=f15e37]: +
+              - generic [ref=f15e38]: H
+      - listitem [ref=f15e39]:
+        - link "Your orders, shift, alt, o" [ref=f15e40] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=f15e41]:
+            - generic [ref=f15e42]: Orders
+            - generic [ref=f15e43]:
+              - generic [ref=f15e44]: shift
+              - generic [ref=f15e45]: +
+              - generic [ref=f15e46]: alt
+              - generic [ref=f15e47]: +
+              - generic [ref=f15e48]: O
+      - listitem [ref=f15e49]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=f15e50] [cursor=pointer]:
+          - generic [ref=f15e51]:
+            - generic [ref=f15e52]: Show/Hide shortcuts
+            - generic [ref=f15e53]:
+              - generic [ref=f15e54]: shift
+              - generic [ref=f15e55]: +
+              - generic [ref=f15e56]: alt
+              - generic [ref=f15e57]: +
+              - generic [ref=f15e58]: Z
+    - generic [ref=f15e59]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=f15e65]:
+    - navigation "Primary" [ref=f15e66]:
+      - generic [ref=f15e67]:
+        - generic [ref=f15e68]:
+          - link "Amazon.in" [ref=f15e70] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Pune 411001 Update location" [ref=f15e73] [cursor=pointer]:
+            - generic [ref=f15e75]:
+              - generic [ref=f15e76]: Delivering to Pune 411001
+              - generic [ref=f15e77]: Update location
+        - search [ref=f15e80]:
+          - generic [ref=f15e83]:
+            - generic [ref=f15e84]: All
+            - combobox "Select the department you want to search in" [ref=f15e87] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=f15e90]
+          - generic "Go" [ref=f15e93] [cursor=pointer]:
+            - button "Go" [ref=f15e94]
+        - generic [ref=f15e96]:
+          - generic [ref=f15e97]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=f15e98] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=f15e101]:
+                - img "India" [ref=f15e102]
+                - generic [ref=f15e103]: EN
+            - button "Expand to Change Language or Country" [ref=f15e104] [cursor=pointer]
+          - generic [ref=f15e105]:
+            - link "Hello, sign in Account & Lists" [ref=f15e106] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=f15e107]: Hello, sign in
+              - generic [ref=f15e109]: Account & Lists
+            - button "Expand Account and Lists" [ref=f15e110] [cursor=pointer]
+          - link "Returns & Orders" [ref=f15e111] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=f15e112]: Returns
+            - generic [ref=f15e113]: "& Orders"
+          - link "0 items in cart" [ref=f15e114] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=f15e115]: "0"
+            - generic [ref=f15e118]: Cart
+      - generic [ref=f15e120]:
+        - button "Open All Categories Menu" [ref=f15e122] [cursor=pointer]:
+          - generic [ref=f15e124]: All
+        - list [ref=f15e128]:
+          - listitem [ref=f15e129]:
+            - generic [ref=f15e130]:
+              - link "Fresh" [ref=f15e131] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=f15e132] [cursor=pointer]
+          - listitem [ref=f15e133]:
+            - link "Prime Video" [ref=f15e135] [cursor=pointer]:
+              - /url: https://www.primevideo.com/offers/nonprimehomepage/ref_=nav_dvm_crs_in_s_gw_bt_dk_p_hamburgr?ref_=avod_desktop_topnav
+          - listitem [ref=f15e136]:
+            - link "Sell" [ref=f15e138] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=f15e139]:
+            - link "Bestsellers" [ref=f15e141] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=f15e142]:
+            - link "Today's Deals" [ref=f15e144] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=f15e145]:
+            - link "Customer Service" [ref=f15e147] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=f15e148]:
+            - link "Mobiles" [ref=f15e150] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=f15e151]:
+            - link "New Releases" [ref=f15e153] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=f15e154]:
+            - generic [ref=f15e155]:
+              - link "Prime" [ref=f15e156] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=f15e157] [cursor=pointer]
+          - listitem [ref=f15e158]:
+            - link "Amazon Pay" [ref=f15e160] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=f15e161]:
+            - link "Electronics" [ref=f15e163] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=f15e164]:
+            - link "Home & Kitchen" [ref=f15e166] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=f15e167]:
+            - link "Fashion" [ref=f15e169] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=f15e170]:
+            - link "Computers" [ref=f15e172] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=f15e173]:
+            - link "Toys & Games" [ref=f15e175] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=f15e176]:
+            - link "Car & Motorbike" [ref=f15e178] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=f15e179]:
+            - link "Sports, Fitness & Outdoors" [ref=f15e181] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=f15e182]:
+            - link "Home Improvement" [ref=f15e184] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=f15e185]:
+            - link "Beauty & Personal Care" [ref=f15e187] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=f15e188]:
+            - link "Gift Cards" [ref=f15e190] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=f15e191]:
+            - link "Video Games" [ref=f15e193] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=f15e194]:
+            - link "Pet Supplies" [ref=f15e196] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=f15e197]:
+            - link "Grocery & Gourmet Foods" [ref=f15e199] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=f15e200]:
+            - link "Custom Products" [ref=f15e202] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=f15e203]:
+            - link "Baby" [ref=f15e205] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=f15e206]:
+            - link "Health, Household & Personal Care" [ref=f15e208] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=f15e209]:
+            - link "AmazonBasics" [ref=f15e211] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=f15e212]:
+            - link "Audible" [ref=f15e214] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=f15e215]:
+            - link "Subscribe & Save" [ref=f15e217] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=f15e218]:
+            - link "Kindle eBooks" [ref=f15e220] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=f15e221]:
+            - link "Books" [ref=f15e223] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=f15e224]:
+            - link "Flights" [ref=f15e226] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+        - link "AugART26_Event" [ref=f15e230] [cursor=pointer]:
+          - /url: /events/greatfreedomsale/?_encoding=UTF8&ref_=nav_swm_event&pf_rd_p=58b3cd79-be31-4d5c-b5d3-794e28d06a12&pf_rd_s=nav-sitewide-msg&pf_rd_t=4201&pf_rd_i=navbar-4201&pf_rd_m=A21TJRUUN4KGV&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ
+          - img "AugART26_Event" [ref=f15e231]
+  - main [ref=f15e233]:
+    - banner [ref=f15e235]:
+      - group "Featured content" [ref=f15e236]:
+        - generic [ref=f15e238]:
+          - button "Previous slide" [disabled] [ref=f15e240] [cursor=pointer]
+          - group [ref=f15e244]:
+            - list [ref=f15e245]:
+              - listitem [ref=f15e246]:
+                - link [ref=f15e249] [cursor=pointer]:
+                  - /url: /events/greatfreedomsale/?_encoding=UTF8&ref_=AA26DO&pd_rd_w=okzaG&content-id=amzn1.sym.d5d75427-4263-44af-9bb7-7bed1ada298b&pf_rd_p=d5d75427-4263-44af-9bb7-7bed1ada298b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=KJnCC&pd_rd_r=c746b184-9892-470f-a70a-8a41f7360aad
+                  - img "Great freedom Sale" [ref=f15e250]
+          - button "Next slide" [ref=f15e252] [cursor=pointer]
+    - generic [ref=f15e255]:
+      - generic [ref=f15e256]:
+        - generic [ref=f15e258]:
+          - heading "Wholesale pricing + 10% Assured cashback" [level=2] [ref=f15e260]
+          - generic [ref=f15e261]:
+            - generic [ref=f15e262]:
+              - link "Up to 40% off | Mobiles" [ref=f15e264] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=UAs9i&content-id=amzn1.sym.b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_p=b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Up to 40% off | Mobiles" [ref=f15e266]
+              - link "Up to 75% off | Luggage" [ref=f15e270] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=UAs9i&content-id=amzn1.sym.b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_p=b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Up to 75% off | Luggage" [ref=f15e272]
+            - generic [ref=f15e275]:
+              - link "Up to 50% off | Small appliances" [ref=f15e277] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=UAs9i&content-id=amzn1.sym.b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_p=b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Up to 50% off | Small appliances" [ref=f15e279]
+              - link "for business purchases" [ref=f15e283] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=UAs9i&content-id=amzn1.sym.b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_p=b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "for business purchases" [ref=f15e285]
+                - generic [ref=f15e286]: For business purchases
+          - link "Wholesale pricing + 10% Assured cashback - See all offers" [ref=f15e289] [cursor=pointer]:
+            - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=UAs9i&content-id=amzn1.sym.b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_p=b6241941-d112-4aee-8bcf-68167b0a238b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+            - generic [ref=f15e290]:
+              - generic [ref=f15e291]: See all offers
+              - generic [ref=f15e292]: See all offers
+        - generic [ref=f15e294]:
+          - heading "Smartphones curated for you" [level=2] [ref=f15e296]
+          - generic [ref=f15e297]:
+            - generic [ref=f15e298]:
+              - link "Budget | Under ₹15,000" [ref=f15e300] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=electronics&rh=n%3A1805560031&dc=&_encoding=UTF8&qid=1782817269&rnid=1318502031&ref=sr_nr_p_36_0_0&low-price=5000&high-price=15400&pd_rd_w=5ML4P&content-id=amzn1.sym.042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_p=042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Budget | Under ₹15,000" [ref=f15e302]
+              - link "Mid-range | ₹15,000 - ₹25,000" [ref=f15e306] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=electronics&rh=n%3A1805560031&dc=&_encoding=UTF8&qid=1782817273&rnid=1318502031&ref=sr_nr_p_36_0_0&low-price=15500&high-price=25900&pd_rd_w=5ML4P&content-id=amzn1.sym.042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_p=042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Mid-range | ₹15,000 - ₹25,000" [ref=f15e308]
+            - generic [ref=f15e311]:
+              - link "Premium | ₹25,000 - ₹45,000" [ref=f15e313] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=electronics&rh=n%3A1805560031&dc=&_encoding=UTF8&qid=1782817276&rnid=1318502031&ref=sr_nr_p_36_0_0&low-price=24600&high-price=45100&pd_rd_w=5ML4P&content-id=amzn1.sym.042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_p=042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Premium | ₹25,000 - ₹45,000" [ref=f15e315]
+              - link "Ultra Premium | Above ₹45,000" [ref=f15e319] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=electronics&rh=n%3A1805560031&dc=&_encoding=UTF8&qid=1782817277&rnid=1318502031&ref=sr_nr_p_36_0_0&low-price=45100&high-price=&pd_rd_w=5ML4P&content-id=amzn1.sym.042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_p=042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Ultra Premium | Above ₹45,000" [ref=f15e321]
+          - link "Smartphones curated for you - See all offers" [ref=f15e325] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=1389401031&ref_=tile5_seeallCLP&pd_rd_w=5ML4P&content-id=amzn1.sym.042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_p=042d46f5-694e-468c-9cb3-67fb658627a2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90
+            - generic [ref=f15e326]:
+              - generic [ref=f15e327]: See all offers
+              - generic [ref=f15e328]: See all offers
+        - generic [ref=f15e330]:
+          - heading "Shop by brand | Deals on top smartphones" [level=2] [ref=f15e332]
+          - generic [ref=f15e333]:
+            - generic [ref=f15e334]:
+              - link "Samsung Galaxy | Savings up to ₹40,000" [ref=f15e336] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=26850977031&pd_rd_w=15OFC&content-id=amzn1.sym.5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_p=5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Samsung Galaxy | Savings up to ₹40,000" [ref=f15e338]
+              - link "OnePlus | Savings up to ₹11,000" [ref=f15e342] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=78382731031&pd_rd_w=15OFC&content-id=amzn1.sym.5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_p=5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "OnePlus | Savings up to ₹11,000" [ref=f15e344]
+            - generic [ref=f15e347]:
+              - link "iQOO | Starting ₹15,999*" [ref=f15e349] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=94070968031&pd_rd_w=15OFC&content-id=amzn1.sym.5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_p=5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "iQOO | Starting ₹15,999*" [ref=f15e351]
+              - link "Redmi | Starting ₹12,499*" [ref=f15e355] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=78420299031&pd_rd_w=15OFC&content-id=amzn1.sym.5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_p=5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90&ref_=pd_hp_d_atf_unk
+                - img "Redmi | Starting ₹12,499*" [ref=f15e357]
+          - link "Shop by brand | Deals on top smartphones - See all offers" [ref=f15e361] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=1389401031&ref_=tile5_seeallCLP&pd_rd_w=15OFC&content-id=amzn1.sym.5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_p=5bb9846f-f7e7-49c4-a376-099dbe75305c&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=4HSp7&pd_rd_r=21afd12c-cef1-4d4f-bc4f-ea1e0303fc90
+            - generic [ref=f15e362]:
+              - generic [ref=f15e363]: See all offers
+              - generic [ref=f15e364]: See all offers
+      - generic [ref=f15e366]:
+        - generic [ref=f15e369]:
+          - generic [ref=f15e370]:
+            - heading "Up to 80% off | Home, kitchen & outdoors" [level=2] [ref=f15e371]
+            - link "See all offers" [ref=f15e373] [cursor=pointer]:
+              - /url: https://www.amazon.in/l/976442031/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+          - generic [ref=f15e374]:
+            - list [ref=f15e376]:
+              - listitem [ref=f15e377]:
+                - link [ref=f15e380] [cursor=pointer]:
+                  - /url: /WHOOP-Peak-Membership-Personalized-Healthspan/dp/B0DY2SWV16/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "WHOOP Peak – 12-Month Membership – 5.0 Health and Fitness Wearable – 24/7 Activity and Sleep Tracker with Heart Rate,..." [ref=f15e381]
+              - listitem [ref=f15e382]:
+                - link [ref=f15e385] [cursor=pointer]:
+                  - /url: /ECOVACS-N50-Self-Emptying-Omni-Station-Zerotangle/dp/B0GKFDM4JZ/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "ECOVACS Deebot N50 Pro Omni 2 in 1 Robotic Vacuum Cleaner & Mop, 2026 New Launch 25000 Pa Suction, Self-Emptying..." [ref=f15e386]
+              - listitem [ref=f15e387]:
+                - link [ref=f15e390] [cursor=pointer]:
+                  - /url: /PHILIPS-Fryer-NA120-00-Technology/dp/B0D14BB5XY/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "PHILIPS Air Fryer NA120/00, 4.2 Litre, Large | uses up to 90% less fat, with Rapid Air Technology" [ref=f15e391]
+              - listitem [ref=f15e392]:
+                - link [ref=f15e395] [cursor=pointer]:
+                  - /url: /Native-M2-Pro-Dispensing-Mineraliser/dp/B0G4CHKBGP/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Native M2 Pro Water Purifier by Urban Company | Preset Touch Dispensing + Battery | Smart Real-time Tracking | 10-Stage..." [ref=f15e396]
+              - listitem [ref=f15e397]:
+                - link [ref=f15e400] [cursor=pointer]:
+                  - /url: /Good-knight-Gold-Flash-Repellent/dp/B07YX8M37J/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Good Knight Flash Liquid Vaporiser Pack Of 4 (45ml Each) | 2x Faster Than Before | Mosquito Repellent Refill | India s..." [ref=f15e401]
+              - listitem [ref=f15e402]:
+                - link [ref=f15e405] [cursor=pointer]:
+                  - /url: /HIT-Mosquito-Killer-Spray-700ml/dp/B07WH38Z6Z/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Hit Flying Insect Killer - Mosquito & Fly Killer Spray (700Ml) | Instant Kill | Protection From Dengue & Malaria, Pack Of 1" [ref=f15e406]
+              - listitem [ref=f15e407]:
+                - link [ref=f15e410] [cursor=pointer]:
+                  - /url: /HIT-Ant1RoachGel-Anti-Roach-Gel/dp/B00YUNKKP8/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Hit Anti Roach Gel - Cockroach Killer (20G) | Kitchen Safe | Odourless | Fast And Convenient, Pack Of 1" [ref=f15e411]
+              - listitem [ref=f15e412]:
+                - link [ref=f15e415] [cursor=pointer]:
+                  - /url: /Aliston-Weighing-accuracy-Precision-Function/dp/B083C6XMKQ/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "ATOM/Aliston K1 Series A121/SF-400 Digital Weighing Machine/Scale (10kg, 1g accuracy) High Precision Scale for Food with..." [ref=f15e416]
+              - listitem [ref=f15e417]:
+                - link [ref=f15e420] [cursor=pointer]:
+                  - /url: /Mounted-Anti-Skid-No-Drill-Installation-Equipment/dp/B0B6NSDR2H/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Slovic Pull up Bar for Home for Kids & Adults [100 KG] | Pull up Bar Wall Mounted with Anti-Skid Grip | No-Drill..." [ref=f15e421]
+              - listitem [ref=f15e422]:
+                - link [ref=f15e425] [cursor=pointer]:
+                  - /url: /HIT-Cockroach-Killer-Spray-700ml/dp/B07WQJLYQM/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "HIT Crawling Insect Killer Cockroach Killer Spray | Instant Kill | Deep-Reach Nozzle | Fresh Fragrance, 700ml" [ref=f15e426]
+              - listitem [ref=f15e427]:
+                - link [ref=f15e430] [cursor=pointer]:
+                  - /url: /RaxonTM-Guard-Filler-Bottom-Strip/dp/B0983PRR2Z/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Raxon Innovation (39 Inches, Pack of 5) PVC Door Guard Gap Filler for Door Bottom Seal Strip - Sound-Proof, Reduce..." [ref=f15e431]
+              - listitem [ref=f15e432]:
+                - link [ref=f15e435] [cursor=pointer]:
+                  - /url: /ToysBuddy-Multi-Function-Grade-Plastic-Fitness/dp/B08F38HSMN/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "ToysBuddy Kick and Play Multi-Function ABS High Grade Plastic Piano Baby Gym and Fitness Rack Products" [ref=f15e436]
+              - listitem [ref=f15e437]:
+                - link [ref=f15e440] [cursor=pointer]:
+                  - /url: /Ezee-Garbage-Bag-inches-Pieces/dp/B06VX8YR6Q/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Ezee Live Life Ezee Way Black Garbage Bags for Dustbin|90 Pcs|Medium 19 X 21 Inches|30 Pcs X Pack of 3, 3 count" [ref=f15e441]
+              - listitem [ref=f15e442]:
+                - link [ref=f15e445] [cursor=pointer]:
+                  - /url: /Pidilite-Purpose-Cleaner-Advance-Bathroom/dp/B01LZSWXWI/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Roff Cera Clean All Purpose Tile, Floor & Wall Cleaner 1 liter Pack of 1, Advance, Bedroom & Bathroom Floors, Removes..." [ref=f15e446]
+              - listitem [ref=f15e447]:
+                - link [ref=f15e450] [cursor=pointer]:
+                  - /url: /Misamo-Enterprise-OIL-DISPENSER-SPRAYER/dp/B0DH4WS3B4/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Misamo Enterprise 2-in-1 Oil Sprayer & Dispenser, 500ml, Black, Pack of 1 | Enjoy fine mist spraying and smooth pouring..." [ref=f15e451]
+              - listitem [ref=f15e452]:
+                - link [ref=f15e455] [cursor=pointer]:
+                  - /url: /Good-Vapourizer-Mosquito-Repellent-Fragrance/dp/B0C86RTS5X/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Good Knight Flash Liquid Vaporiser | Pack Of 4 (45ml Each) | Lavender Fragrance | 2x Faster Than Before | Mosquito..." [ref=f15e456]
+              - listitem [ref=f15e457]:
+                - link [ref=f15e460] [cursor=pointer]:
+                  - /url: /DALUCI-Corner-Shelf-Organizer-Rustproof/dp/B0G4RNDJF6/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "DALUCI Set of 2 Metal Bathroom Corner Shelf Rack | No Drilling Self Adhesive Wall Mounted Storage Organizer for Bathroom..." [ref=f15e461]
+              - listitem [ref=f15e462]:
+                - link [ref=f15e465] [cursor=pointer]:
+                  - /url: /Electric-Stainless-portable-Cool-touch-Single-Touch/dp/B0F54GKQ38/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Milton Rapid Electric Kettle 1.8L | 1500 Watts | Stainless Steel Hot Water portable Electric Kettle for Home, Office |..." [ref=f15e466]
+              - listitem [ref=f15e467]:
+                - link [ref=f15e470] [cursor=pointer]:
+                  - /url: /AGARO-Grand-Vegetables-Stainless-Transparent/dp/B0B257ZYVB/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "AGARO Grand Egg Boiler And Poacher, 2-in1 Boils 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, Stainless..." [ref=f15e471]
+              - listitem [ref=f15e472]:
+                - link [ref=f15e475] [cursor=pointer]:
+                  - /url: /Aquaguard-Aquasaver-Sediment-cleaning-Purification/dp/B0F5PXXWM9/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Aquaguard Delight Aquasaver RO+UV+UF+MC Tech | 2-year filter life | With Mega Sediment filter | 2 Free cleaning service..." [ref=f15e476]
+              - listitem [ref=f15e477]:
+                - link [ref=f15e480] [cursor=pointer]:
+                  - /url: /Atomberg-Intellon-Alkaliser-TDS-Based-Filtration/dp/B0F6CXR97M/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Atomberg Intellon - India’s 1st Adaptive Water Purifier*| RO+UF+UV+Alkaliser | Zero Cost for 2Yrs | 4 Modes | TDS-Based..." [ref=f15e481]
+              - listitem [ref=f15e482]:
+                - link [ref=f15e485] [cursor=pointer]:
+                  - /url: /ECOVACS-N30-White-Technology-TrueMapping/dp/B0FL2458CF/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "ECOVACS DEEBOT N30 White 2 in 1 Robot Vacuum Cleaner & Mop, New Launch, 10000 Pa Suction, 5200mAh Battery, Covers 3500+..." [ref=f15e486]
+              - listitem [ref=f15e487]:
+                - link [ref=f15e490] [cursor=pointer]:
+                  - /url: /Native-Purifier-RO-Copper-Alkaline/dp/B0D79G62J3/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Native M1 Water Purifier by Urban Company | 10-Stage RO+UV+Copper+Alkaline+Mineraliser | No Service for 2 Years |..." [ref=f15e491]
+              - listitem [ref=f15e492]:
+                - link [ref=f15e495] [cursor=pointer]:
+                  - /url: /PHILIPS-NA231-00-Technology-Cooking/dp/B0D1474ZT6/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "PHILIPS Air Fryer NA231/00 with touch panel, 6.2 Litre, Extra Large | with touch panel, uses up to 90% less fat, 1700W,..." [ref=f15e496]
+              - listitem [ref=f15e497]:
+                - link [ref=f15e500] [cursor=pointer]:
+                  - /url: /PowerMax-Fitness-TDM-96B-Treadmill-Bluetooth/dp/B0FHHG2YW4/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "PowerMax Fitness TDM-96B 4HP DC Treadmill for Home | 110KG Max User Running Machine | 14km/hr Top Speed, 4-Level Manual..." [ref=f15e501]
+              - listitem [ref=f15e502]:
+                - link [ref=f15e505] [cursor=pointer]:
+                  - /url: /Lifelong-Treadmill-Brushless-Foldable-LLTM183/dp/B0FD817WFP/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "Lifelong Fit Pro Treadmill 3 HP Peak Dc Brushless Motor 2 Level Manual Incline Walking Machine at 8 km/Hr Speed with Led..." [ref=f15e506]
+              - listitem [ref=f15e507]:
+                - link [ref=f15e510] [cursor=pointer]:
+                  - /url: /KENT-Grand-Purifier-Municipal-Black/dp/B0FSD5MQYK/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "KENT Grand RO Water Purifier | Advanced RO Tech for Sabse Shudh Paani | RO+UF+TDS Control + UV LED Tank | 8L | 20LPH..." [ref=f15e511]
+              - listitem [ref=f15e512]:
+                - link [ref=f15e515] [cursor=pointer]:
+                  - /url: /KENT-Supreme-Alkaline-Purification-Black/dp/B0CB8KG44H/?_encoding=UTF8&pd_rd_w=puXgE&content-id=amzn1.sym.f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_p=f68c36ed-e5ec-47f1-967a-3a7f611a80d5&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_homenKitchen
+                  - img "KENT Supreme Plus Alkaline+Copper RO Water Purifier | RO+UV+UF+Alk +Cu+TDSControl+UV LED Tank|Advanced ROTech for..." [ref=f15e516]
+            - link [ref=f15e517] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=f15e519] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f15e522] [cursor=pointer]
+        - separator [ref=f15e523]
+        - generic [ref=f15e526]:
+          - generic [ref=f15e527]:
+            - heading "Up to 65% off | Best deals on Display TVs" [level=2] [ref=f15e528]
+            - link "Explore more" [ref=f15e530] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ie=UTF8&node=1389396031&pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+          - list [ref=f15e533]:
+            - listitem [ref=f15e534]:
+              - link [ref=f15e536] [cursor=pointer]:
+                - /url: /l/212020497031?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e537]
+            - listitem [ref=f15e538]:
+              - link [ref=f15e540] [cursor=pointer]:
+                - /url: /l/212020491031?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e541]
+            - listitem [ref=f15e542]:
+              - link [ref=f15e544] [cursor=pointer]:
+                - /url: /l/212020517031?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e545]
+            - listitem [ref=f15e546]:
+              - link [ref=f15e548] [cursor=pointer]:
+                - /url: /l/212020533031?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e549]
+            - listitem [ref=f15e550]:
+              - link [ref=f15e552] [cursor=pointer]:
+                - /url: /l/220680541031?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e553]
+            - listitem [ref=f15e554]:
+              - link [ref=f15e556] [cursor=pointer]:
+                - /url: /dp/B0GTZ8DQ2X?th=1&pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e557]
+            - listitem [ref=f15e558]:
+              - link [ref=f15e560] [cursor=pointer]:
+                - /url: /dp/B0GJ48B861?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e561]
+            - listitem [ref=f15e562]:
+              - link [ref=f15e564] [cursor=pointer]:
+                - /url: /dp/B0F2J6QCJB?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e565]
+            - listitem [ref=f15e566]:
+              - link [ref=f15e568] [cursor=pointer]:
+                - /url: /dp/B0DKFBSLSQ?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e569]
+            - listitem [ref=f15e570]:
+              - link [ref=f15e572] [cursor=pointer]:
+                - /url: /dp/B0GTSP7893?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e573]
+            - listitem [ref=f15e574]:
+              - link [ref=f15e576] [cursor=pointer]:
+                - /url: /dp/B0GRWGZQ41?pd_rd_w=3jgGO&content-id=amzn1.sym.933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_p=933967b3-98f8-44d6-b022-5bf2b89976ec&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e577]
+        - separator [ref=f15e579]
+        - generic [ref=f15e581]:
+          - heading "Up to 70% off | International brands" [level=2] [ref=f15e583]
+          - link "Up to 70% off | International brands See all offers" [ref=f15e584] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=21469514031&pd_rd_w=sQ4FG&content-id=amzn1.sym.d66949af-7fe4-4d99-a3fc-d87c8b04747b&pf_rd_p=d66949af-7fe4-4d99-a3fc-d87c8b04747b&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - img "Up to 70% off | International brands" [ref=f15e587]
+            - generic [ref=f15e589]:
+              - generic [ref=f15e590]: See all offers
+              - generic [ref=f15e591]: See all offers
+        - generic [ref=f15e593]:
+          - heading "Up to 70% off | Top curated categories | Emerging brands" [level=2] [ref=f15e595]
+          - generic [ref=f15e596]:
+            - generic [ref=f15e597]:
+              - link "Home decor" [ref=f15e599] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=specialty-aps&srs=26129819031&hidden-keywords=decor%2C%20wall%20arts%2C%20paintings&pd_rd_w=gaar0&content-id=amzn1.sym.13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_p=13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Home decor" [ref=f15e601]
+              - link "Ethnic wear" [ref=f15e605] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=specialty-aps&srs=26129819031&hidden-keywords=ethnic&pd_rd_w=gaar0&content-id=amzn1.sym.13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_p=13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Ethnic wear" [ref=f15e607]
+            - generic [ref=f15e610]:
+              - link "Furnishing" [ref=f15e612] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=specialty-aps&srs=26129819031&hidden-keywords=carpet&pd_rd_w=gaar0&content-id=amzn1.sym.13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_p=13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Furnishing" [ref=f15e614]
+              - link "Beauty products" [ref=f15e618] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=specialty-aps&srs=26129819031&hidden-keywords=makeup%20products&pd_rd_w=gaar0&content-id=amzn1.sym.13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_p=13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Beauty products" [ref=f15e620]
+          - link "Up to 70% off | Top curated categories | Emerging brands - See all offers" [ref=f15e624] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=20378172031&pd_rd_w=gaar0&content-id=amzn1.sym.13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_p=13cf1cd7-005e-43b2-8d18-88d7a2a0fd80&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - generic [ref=f15e625]:
+              - generic [ref=f15e626]: See all offers
+              - generic [ref=f15e627]: See all offers
+        - generic [ref=f15e629]:
+          - heading "Bulk order discounts + Up to 18% GST credit" [level=2] [ref=f15e631]
+          - generic [ref=f15e632]:
+            - generic [ref=f15e633]:
+              - link "Up to 50% off | Laptops" [ref=f15e635] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=pB2IW&content-id=amzn1.sym.c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_p=c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Up to 50% off | Laptops" [ref=f15e637]
+              - link "Min. 50% off | Furniture" [ref=f15e641] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=pB2IW&content-id=amzn1.sym.c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_p=c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Min. 50% off | Furniture" [ref=f15e643]
+            - generic [ref=f15e646]:
+              - link "Up to 50% off | Kitchen appliances" [ref=f15e648] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=pB2IW&content-id=amzn1.sym.c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_p=c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Up to 50% off | Kitchen appliances" [ref=f15e650]
+              - link "for business purchases" [ref=f15e654] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=pB2IW&content-id=amzn1.sym.c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_p=c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "for business purchases" [ref=f15e656]
+                - generic [ref=f15e657]: For business purchases
+          - link "Bulk order discounts + Up to 18% GST credit - See all offers" [ref=f15e660] [cursor=pointer]:
+            - /url: /b/ref=vpr_b2c_pcqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=pB2IW&content-id=amzn1.sym.c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_p=c07b302a-f99f-4293-9ce3-2111448e2442&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - generic [ref=f15e661]:
+              - generic [ref=f15e662]: See all offers
+              - generic [ref=f15e663]: See all offers
+        - separator [ref=f15e664]
+        - generic [ref=f15e666]:
+          - heading "Up to 65% off | Deals on mobiles and accessories" [level=2] [ref=f15e668]
+          - link "Up to 65% off | Deals on mobiles and accessories See all offers" [ref=f15e669] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=1389401031&pd_rd_w=NZGt1&content-id=amzn1.sym.2f4a93df-f4de-4bcd-849f-0be32d0d0e97&pf_rd_p=2f4a93df-f4de-4bcd-849f-0be32d0d0e97&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - img "Up to 65% off | Deals on mobiles and accessories" [ref=f15e672]
+            - generic [ref=f15e674]:
+              - generic [ref=f15e675]: See all offers
+              - generic [ref=f15e676]: See all offers
+        - generic [ref=f15e679]:
+          - generic [ref=f15e680]:
+            - heading "Up to 80% off | Deals on Amazon Brands & more" [level=2] [ref=f15e681]
+            - link "See all deals" [ref=f15e683] [cursor=pointer]:
+              - /url: /events/greatsummersale/13/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+          - list [ref=f15e686]:
+            - listitem [ref=f15e687]:
+              - link [ref=f15e690] [cursor=pointer]:
+                - /url: /AmazonBasics-Vacuum-Compression-Storage-Bags/dp/B07RSCK4XS/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "amazon basics Vacuum Compression Storage Bags with Hand Pump - 12-Pack (3 Jumbo, 3 Large, 3 Medium, 3 Small), Plastic |..." [ref=f15e691]
+            - listitem [ref=f15e692]:
+              - link [ref=f15e695] [cursor=pointer]:
+                - /url: /SONA-ART-CRAFTS-Furniture-Sheesham/dp/B0C1TGPL9M/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "SONA ART & CRAFTS Luxe Solid Sheesham Wood Dining Table Set of 4 Seater Dinner Dinning Table with 4 Chair for Dining..." [ref=f15e696]
+            - listitem [ref=f15e697]:
+              - link [ref=f15e700] [cursor=pointer]:
+                - /url: /Amazon-Brand-Detergent-Colour-Safe-Refreshing/dp/B0CV7J49TQ/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Brand - Presto! Active Wash Detergent Powder | 8 Kg | Tough On Stains | Gentle On Fabrics | Colour-Safe |..." [ref=f15e701]
+            - listitem [ref=f15e702]:
+              - link [ref=f15e705] [cursor=pointer]:
+                - /url: /Symbol-Premium-Casual-Washed-Regular/dp/B0DPKMPH5P/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Symbol Premium Men's Washed Cotton Twill Casual Shirt - Regular Fit | Pure Cotton (Available in Plus Sizes)" [ref=f15e706]
+            - listitem [ref=f15e707]:
+              - link [ref=f15e710] [cursor=pointer]:
+                - /url: /One94Store-Panda-Rechargeable-Lamp-Cute/dp/B0CQGH5DFF/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "One94Store Rechargeable Silicone Panda Night Light for Kids | 7-Color LED Changing Lamp |Adorable Room Decor & Gift for..." [ref=f15e711]
+            - listitem [ref=f15e712]:
+              - link [ref=f15e715] [cursor=pointer]:
+                - /url: /Popsugar-Rechargeable-Control-Headlight-Charging/dp/B0CQK691XQ/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "popsugar Off Roader Rechargeable Remote Control Car | RC Car Monster Truck | 4 Headlight Modes | Lithium Battery |..." [ref=f15e716]
+            - listitem [ref=f15e717]:
+              - link [ref=f15e720] [cursor=pointer]:
+                - /url: /Aluminium-Adapter-Ethernet-100mbps-Delivery/dp/B0BT179DV6/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Basics USB Type-C Hub Dock, 8-in-1 HDCP Aluminium Adapter with 4K HDMI & Ethernet Port,100mbps, Power Delivery,..." [ref=f15e721]
+            - listitem [ref=f15e722]:
+              - link [ref=f15e725] [cursor=pointer]:
+                - /url: /Amazon-Brand-Symactive-Performance-Kickboxing/dp/B0BZ8BMXX9/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Brand - Symactive High Performance Heavy Duty 4 feet Filled Punching Bag with Rust Proof Stainless Steel Hanging..." [ref=f15e726]
+            - listitem [ref=f15e727]:
+              - link [ref=f15e730] [cursor=pointer]:
+                - /url: /Nutty-Oraganics-Brazil-Nuts-Selenium/dp/B0CPY5CK3R/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "NUTTY ORGANICS Brazil Nuts - 250G (Grade A ++ Nuts, Premium Jumbo Size) - Richest Natural Source Of Selenium" [ref=f15e731]
+            - listitem [ref=f15e732]:
+              - link [ref=f15e735] [cursor=pointer]:
+                - /url: /Symbol-Premium-Stretch-T-Shirt-Regular/dp/B0DK9HF7XR/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Symbol Premium Men's Cotton Stretch T-Shirt (Regular Fit)" [ref=f15e736]
+            - listitem [ref=f15e737]:
+              - link [ref=f15e740] [cursor=pointer]:
+                - /url: /Charging-Devices-Simultaneously-Smartphones-Speakers/dp/B0D96HMLYX/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Basics 20000 mAh Power Bank | 22.5W Fast Charging | Dual Output & Input | Charge 3 Devices Simultaneously | for..." [ref=f15e741]
+            - listitem [ref=f15e742]:
+              - link [ref=f15e745] [cursor=pointer]:
+                - /url: /SEZNIK-Handheld-Cleaner-Suction-Mopping/dp/B0D8G9J1P5/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "SEZNIK Vacuum Cleaner for House | Floor Mopping & Wet Spills + Dry Vacuuming | Turbo Sweep 3-in-1 Handheld Vacuum..." [ref=f15e746]
+            - listitem [ref=f15e747]:
+              - link [ref=f15e750] [cursor=pointer]:
+                - /url: /Vedaka-Groundnut-Peanut-Oil-5000/dp/B08CSB83NP/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Brand - Vedaka Cold Pressed Groundnut (Peanut) Oil | 5 L | Cooking Oil | Pure & Unrefined | Contains MUFA & Omega..." [ref=f15e751]
+            - listitem [ref=f15e752]:
+              - link [ref=f15e755] [cursor=pointer]:
+                - /url: /SHOPAZ-Minute-Readymade-Stitched-Unstitched/dp/B0CNXZPZWS/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "SATAZ Women's Ready to Wear Rose Gold Satin Silk Saree with Unstitched Rose Gold Blouse" [ref=f15e756]
+            - listitem [ref=f15e757]:
+              - link [ref=f15e760] [cursor=pointer]:
+                - /url: /Sifoz-Corrector-Straight-Shoulder-Universal/dp/B0BDZPWY73/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Sifoz Free Size Posture Corrector For Men And Women Back Support Belt Back Pain Back Straight And Shoulder Support Belt..." [ref=f15e761]
+            - listitem [ref=f15e762]:
+              - link [ref=f15e765] [cursor=pointer]:
+                - /url: /Amazon-Brand-Solimo-Stainless-Bottle/dp/B0929P7NT1/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Brand - Solimo Stainless Steel Water Bottle, Set of 3, 1 L Each (Blitz)" [ref=f15e766]
+            - listitem [ref=f15e767]:
+              - link [ref=f15e770] [cursor=pointer]:
+                - /url: /Lymio-Shirt-Polo-T-Shirt-Polo-45-Pista-L/dp/B0DP7MQYBJ/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Lymio Polo T Shirt for Men || T Shirt for Man || Collar T Shirt Style Men (Packs Also Available) (Polo-44-47)" [ref=f15e771]
+            - listitem [ref=f15e772]:
+              - link [ref=f15e775] [cursor=pointer]:
+                - /url: /Amazon-Brand-Basketball-Assembly-Suitable/dp/B0CYSS21S6/?_encoding=UTF8&pd_rd_w=XS0uE&content-id=amzn1.sym.dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_p=dd5361b1-15f8-4c33-ad67-f2336ad0f92a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_PB
+                - img "Amazon Brand - Solimo Garden Penguin Slide with Basketball for Indoor & Outdoor Use | for Kids 2-4 Years Old | Safe &..." [ref=f15e776]
+        - separator [ref=f15e778]
+        - generic [ref=f15e781]:
+          - generic [ref=f15e782]:
+            - heading "Up to 40% off | Best deals on smartphones" [level=2] [ref=f15e783]
+            - link "Explore more" [ref=f15e785] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ie=UTF8&node=1389401031&pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+          - list [ref=f15e788]:
+            - listitem [ref=f15e789]:
+              - link [ref=f15e791] [cursor=pointer]:
+                - /url: /dp/B0DSKL9MQ8?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e792]
+            - listitem [ref=f15e793]:
+              - link [ref=f15e795] [cursor=pointer]:
+                - /url: /dp/B0H1WY1D37?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e796]
+            - listitem [ref=f15e797]:
+              - link [ref=f15e799] [cursor=pointer]:
+                - /url: /dp/B0GS5SM6JR?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e800]
+            - listitem [ref=f15e801]:
+              - link [ref=f15e803] [cursor=pointer]:
+                - /url: /dp/B0GWLHVJRH?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e804]
+            - listitem [ref=f15e805]:
+              - link [ref=f15e807] [cursor=pointer]:
+                - /url: /dp/B0H4LBXQDC?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e808]
+            - listitem [ref=f15e809]:
+              - link [ref=f15e811] [cursor=pointer]:
+                - /url: /dp/B0GL8NJDG5?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e812]
+            - listitem [ref=f15e813]:
+              - link [ref=f15e815] [cursor=pointer]:
+                - /url: /dp/B0F7M1338H?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e816]
+            - listitem [ref=f15e817]:
+              - link [ref=f15e819] [cursor=pointer]:
+                - /url: /dp/B0H297XH3K?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e820]
+            - listitem [ref=f15e821]:
+              - link [ref=f15e823] [cursor=pointer]:
+                - /url: /dp/B0FZSWZZW2?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e824]
+            - listitem [ref=f15e825]:
+              - link [ref=f15e827] [cursor=pointer]:
+                - /url: /dp/B0GHQVR1N8?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e828]
+            - listitem [ref=f15e829]:
+              - link [ref=f15e831] [cursor=pointer]:
+                - /url: /dp/B0H5BVP5QH?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e832]
+            - listitem [ref=f15e833]:
+              - link [ref=f15e835] [cursor=pointer]:
+                - /url: /dp/B0GW61YKQK?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e836]
+            - listitem [ref=f15e837]:
+              - link [ref=f15e839] [cursor=pointer]:
+                - /url: /dp/B0GPXTY8V5?pd_rd_w=ngOkD&content-id=amzn1.sym.b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_p=b1839342-d3b9-4aae-b70e-1197f5cb397a&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e840]
+        - separator [ref=f15e842]
+        - generic [ref=f15e844]:
+          - generic "Text reads \"stoa\", \"Panache Collection.\", \"For The Best-Dressed Bedrooms.\" Man in black shirt sits on burgundy bed with matching pillows, flanked by gold table lamps with cream shades in modern bedroom setting." [ref=f15e847]:
+            - link "Sponsored Ad" [ref=f15e848] [cursor=pointer]:
+              - /url: https://www.amazon.in/stores/page/AB198F00-7B5F-49F2-834A-272B14F46787?aaxitk=35e67c3f7eca4f797e0b60c25ca05ee5&ingress=0&visitId=a5b6f895-0886-4d5b-9b45-7665eb024901&aref=CpLa2AE1Nx
+            - img "Sponsored Ad" [ref=f15e851]
+          - button "Leave feedback on Sponsored advertisement" [ref=f15e853] [cursor=pointer]:
+            - generic [ref=f15e854]: Sponsored
+        - separator [ref=f15e856]
+        - generic [ref=f15e858]:
+          - heading "Buy 2 Get 10% off, freebies & more offers" [level=2] [ref=f15e860]
+          - link "Buy 2 Get 10% off, freebies & more offers See all offers" [ref=f15e861] [cursor=pointer]:
+            - /url: /b/?ie=UTF8&node=31818347031&pd_rd_w=G6J1e&content-id=amzn1.sym.267cd3df-8930-4b7a-afee-598825f14cc7&pf_rd_p=267cd3df-8930-4b7a-afee-598825f14cc7&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - img "Buy 2 Get 10% off, freebies & more offers" [ref=f15e864]
+            - generic [ref=f15e866]:
+              - generic [ref=f15e867]: See all offers
+              - generic [ref=f15e868]: See all offers
+        - generic [ref=f15e870]:
+          - heading "Starting ₹75 + Up to ₹100 back* | Pick your next read under budget" [level=2] [ref=f15e872]
+          - generic [ref=f15e873]:
+            - generic [ref=f15e874]:
+              - link "Under ₹299 | Classics" [ref=f15e876] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=stripbooks&rh=n%3A1318159031%2Cp_85%3A10440599031%2Cp_n_deal_type%3A26921224031%2Cp_36%3A-29900&dc=&_encoding=UTF8&qid=1786091922&rnid=1741387031&ref=sr_nr_p_36_0_0&pd_rd_w=igycP&content-id=amzn1.sym.680c4812-39e9-4816-adad-92ae00394880&pf_rd_p=680c4812-39e9-4816-adad-92ae00394880&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Under ₹299 | Classics" [ref=f15e878]
+              - link "Literature & fiction" [ref=f15e882] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=stripbooks&rh=n%3A976389031%2Cn%3A1318157031%2Cp_85%3A10440599031%2Cp_n_deal_type%3A26921224031%2Cp_36%3A-49900&dc=&_encoding=UTF8&qid=1786092010&rnid=1741387031&ref=sr_nr_p_36_0_0&pd_rd_w=igycP&content-id=amzn1.sym.680c4812-39e9-4816-adad-92ae00394880&pf_rd_p=680c4812-39e9-4816-adad-92ae00394880&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Literature & fiction" [ref=f15e884]
+                - generic [ref=f15e885]: Under ₹499 | Literature & fiction
+            - generic [ref=f15e887]:
+              - link "Thriller & mystery" [ref=f15e889] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=stripbooks&rh=n%3A1318161031%2Cp_85%3A10440599031%2Cp_n_deal_type%3A26921224031%2Cp_36%3A35000-50000&dc=&_encoding=UTF8&qid=1786092062&rnid=1741387031&ref=sr_nr_p_36_3&ds=v1%3AEkEE8I79vlN3kZ9uqLY5dShthnT3dxuf6TTqV%2FFrPbM&pd_rd_w=igycP&content-id=amzn1.sym.680c4812-39e9-4816-adad-92ae00394880&pf_rd_p=680c4812-39e9-4816-adad-92ae00394880&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Thriller & mystery" [ref=f15e891]
+                - generic [ref=f15e892]: Under ₹499 | Thriller & mystery
+              - link "Romance fiction" [ref=f15e895] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=stripbooks&rh=n%3A976389031%2Cn%3A1318157031%2Cn%3A1318168031%2Cp_85%3A10440599031%2Cp_n_deal_type%3A26921224031&dc=&_encoding=UTF8&pf_rd_i=976389031&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_s=mobile-hybrid-28&pf_rd_t=30901&qid=1786092182&rnid=1741387031&ref=sr_nr_p_36_0_0&low-price=&high-price=400&pd_rd_w=igycP&content-id=amzn1.sym.680c4812-39e9-4816-adad-92ae00394880&pf_rd_p=680c4812-39e9-4816-adad-92ae00394880&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+                - img "Romance fiction" [ref=f15e897]
+                - generic [ref=f15e898]: Under ₹399 | Romance fiction
+          - link "Starting ₹75 + Up to ₹100 back* | Pick your next read under budget - See all deals" [ref=f15e901] [cursor=pointer]:
+            - /url: /b/ref=inbx_gw_AvdTradeBx/?_encoding=UTF8&ie=UTF8&node=976390031&pd_rd_w=igycP&content-id=amzn1.sym.680c4812-39e9-4816-adad-92ae00394880&pf_rd_p=680c4812-39e9-4816-adad-92ae00394880&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+            - generic [ref=f15e902]:
+              - generic [ref=f15e903]: See all deals
+              - generic [ref=f15e904]: See all deals
+        - separator [ref=f15e905]
+        - generic [ref=f15e908]:
+          - generic [ref=f15e909]:
+            - heading "Up to 65% off | Best Deals on Mobile Accessories" [level=2] [ref=f15e910]
+            - link "Explore more" [ref=f15e912] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ie=UTF8&node=1389402031&pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+          - list [ref=f15e915]:
+            - listitem [ref=f15e916]:
+              - link [ref=f15e918] [cursor=pointer]:
+                - /url: /l/1389402031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e919]
+            - listitem [ref=f15e920]:
+              - link [ref=f15e922] [cursor=pointer]:
+                - /url: /l/205037389031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e923]
+            - listitem [ref=f15e924]:
+              - link [ref=f15e926] [cursor=pointer]:
+                - /url: /l/21541572031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e927]
+            - listitem [ref=f15e928]:
+              - link [ref=f15e930] [cursor=pointer]:
+                - /url: /l/16374629031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e931]
+            - listitem [ref=f15e932]:
+              - link [ref=f15e934] [cursor=pointer]:
+                - /url: /l/1389409031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e935]
+            - listitem [ref=f15e936]:
+              - link [ref=f15e938] [cursor=pointer]:
+                - /url: /l/1389425031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e939]
+            - listitem [ref=f15e940]:
+              - link [ref=f15e942] [cursor=pointer]:
+                - /url: /l/17503533031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e943]
+            - listitem [ref=f15e944]:
+              - link [ref=f15e946] [cursor=pointer]:
+                - /url: /l/17503533031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e947]
+            - listitem [ref=f15e948]:
+              - link [ref=f15e950] [cursor=pointer]:
+                - /url: /l/221151777031?pd_rd_w=0hxSJ&content-id=amzn1.sym.d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_p=d1c62502-d706-4ace-b66d-13f57ab80fb6&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e951]
+        - separator [ref=f15e953]
+        - generic [ref=f15e956]:
+          - generic [ref=f15e957]:
+            - heading "Up to 65% off | Best deals on Televisions & Projectors" [level=2] [ref=f15e958]
+            - link "Explore more" [ref=f15e960] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ie=UTF8&node=1389396031&pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_unk
+          - list [ref=f15e963]:
+            - listitem [ref=f15e964]:
+              - link [ref=f15e966] [cursor=pointer]:
+                - /url: /dp/B0GXV5313B?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e967]
+            - listitem [ref=f15e968]:
+              - link [ref=f15e970] [cursor=pointer]:
+                - /url: /dp/B0F6YVKDR2?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e971]
+            - listitem [ref=f15e972]:
+              - link [ref=f15e974] [cursor=pointer]:
+                - /url: /dp/B0FN7WG453?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e975]
+            - listitem [ref=f15e976]:
+              - link [ref=f15e978] [cursor=pointer]:
+                - /url: /dp/B0FF5H4PGD?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e979]
+            - listitem [ref=f15e980]:
+              - link [ref=f15e982] [cursor=pointer]:
+                - /url: /dp/B0GTZ8WM5W?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e983]
+            - listitem [ref=f15e984]:
+              - link [ref=f15e986] [cursor=pointer]:
+                - /url: /dp/B0F3HWJXZ5?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e987]
+            - listitem [ref=f15e988]:
+              - link [ref=f15e990] [cursor=pointer]:
+                - /url: /dp/B0DKFBSLSQ?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e991]
+            - listitem [ref=f15e992]:
+              - link [ref=f15e994] [cursor=pointer]:
+                - /url: /dp/B0FQNP8XVR?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e995]
+            - listitem [ref=f15e996]:
+              - link [ref=f15e998] [cursor=pointer]:
+                - /url: /dp/B0GZGJ13Y5?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e999]
+            - listitem [ref=f15e1000]:
+              - link [ref=f15e1002] [cursor=pointer]:
+                - /url: /dp/B0F3JKY28G?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e1003]
+            - listitem [ref=f15e1004]:
+              - link [ref=f15e1006] [cursor=pointer]:
+                - /url: /dp/B0F7XB9562?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e1007]
+            - listitem [ref=f15e1008]:
+              - link [ref=f15e1010] [cursor=pointer]:
+                - /url: /dp/B0GJ48B861?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e1011]
+            - listitem [ref=f15e1012]:
+              - link [ref=f15e1014] [cursor=pointer]:
+                - /url: /dp/B0F2J6QCJB?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e1015]
+            - listitem [ref=f15e1016]:
+              - link [ref=f15e1018] [cursor=pointer]:
+                - /url: /dp/B0GRWGZQ41?pd_rd_w=pebcD&content-id=amzn1.sym.6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_p=6ab921f0-bd4d-426c-a02f-e7b696ed9ae2&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202
+                - img "Shop now" [ref=f15e1019]
+        - separator [ref=f15e1021]
+        - generic [ref=f15e1024]:
+          - generic [ref=f15e1025]:
+            - heading "Up to 70% off on | Bestselling smartwatches" [level=2] [ref=f15e1026]
+            - link "See all offers" [ref=f15e1028] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&hidden-keywords=B0CHY4KRBT%7CB0BRKXXPZ7%7CB0B5LVS732%7CB0BF563HB4%7CB08YNSQDJ4%7CB0CHY1ZVXM%7CB0CHY3LN62%7CB0CVN3NK42%7CB0CHY1NVLP%7CB0CG1X67V1%7CB0B852Z6GY%7CB0CH8BY8DG%7CB0CHY2VRLF%7CB0BDK89GL2%7CB0CHY2PD6V%7CB0BRQFNHQS%7CB0CHY22BSV%7CB0B3RRWSF6%7CB0CHY32Q5T%7CB0CHXZY62G%7CB0CHY3GK4T%7CB0CHY11Z6T%7CB0BJ72WZQ7%7CB0BF54972T%7CB09DG4FJTB%7CB0BN1X7ZVT%7CB0BRMYD4XZ%7CB0CHY1YWY2%7CB0BF4YBLPX%7CB0B5LW5DFQ%7CB0CHY1PQJ8%7CB0CHY13JX8%7CB0CHY2WK67%7CB0B6BPX5S9%7CB0CHXY64PV%7CB0CQ4KTCH1%7CB0C497MSQN%7CB0BRKYMS7Y%7CB0CHY1Z4RX%7CB0B853MRMY%7CB0C5X2MGX3%7CB0BMVT1R78%7CB0BVR4DSGB%7CB0BY2NM7C8%7CB0CQ4JT6NT%7CB0CHY26LK8%7CB0B3N7LR6K%7CB0CHY1SNJ2%7CB0B6BQ711Q%7CB0C4T9J84B%7CB0C5D7LV7V%7CB0CPPJ4YH8%7CB0CH8MRQ1Q%7CB0BVR8CGJW%7CB0BRKZG8GH%7CB09DG72CFB%7CB0CHY4FRTG%7CB0CHY11W7J%7CB096VF5YYF%7CB0C4Q6DMT6%7CB0CHY34RBM%7CB0CVN3PBF8%7CB0BVR92TZK%7CB0CHY4HZCQ%7CB0B3RS9DNF%7CB0CHY2CX9W%7CB0BRQFWJ35%7CB0C496V772%7CB0CCNJH3SQ%7CB0B85414K1%7CB0CCNKMBS1%7CB0CHY1V4FX%7CB0B3RSDSZ3%7CB0CHY1Z3FW%7CB0B855X6W2%7CB0CG1Y3336%7CB0C497XVG9%7CB0CH88VB4S%7CB0CHY1WVGY%7CB0CR3C4GNW&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+          - list [ref=f15e1031]:
+            - listitem [ref=f15e1032]:
+              - link [ref=f15e1035] [cursor=pointer]:
+                - /url: /Smartwatch-Display-Animated-Functional-Multiple/dp/B0FLF44GTQ/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports..." [ref=f15e1036]
+            - listitem [ref=f15e1037]:
+              - link [ref=f15e1040] [cursor=pointer]:
+                - /url: /Discovery-Metallic-Animated-Watchfaces-Bluetooth/dp/B0G1T2GZP9/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Boat Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports..." [ref=f15e1041]
+            - listitem [ref=f15e1042]:
+              - link [ref=f15e1045] [cursor=pointer]:
+                - /url: /boAt-Smartwatch-Charging-Functional-Tracking/dp/B0GX9JK9SN/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Storm Call 4 India's first Smartwatch with Type-C Charging,1.96”(4.97 cm) HD Display, Functional Crown, BT Calling,..." [ref=f15e1046]
+            - listitem [ref=f15e1047]:
+              - link [ref=f15e1050] [cursor=pointer]:
+                - /url: /Noise-Launched-Display-Calling-Battery/dp/B0CG1Y3336/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Vortex Plus 1.46 AMOLED Display, AoD, BT Calling, Sleek Metal Finish, 7 Days Battery Life, All New OS with 100+..." [ref=f15e1051]
+            - listitem [ref=f15e1052]:
+              - link [ref=f15e1055] [cursor=pointer]:
+                - /url: /Noise-Advanced-Bluetooth-Brightness-Smartwatch/dp/B0B6BLTGTT/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Pulse 2 Max 1.85\" Display, Bluetooth Calling Smart Watch, 10 Days Battery, 550 NITS Brightness, Smart DND, 100..." [ref=f15e1056]
+            - listitem [ref=f15e1057]:
+              - link [ref=f15e1060] [cursor=pointer]:
+                - /url: /Wave-Smartwatch-Animated-Functional-Multiple/dp/B0FLF38P8G/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports..." [ref=f15e1061]
+            - listitem [ref=f15e1062]:
+              - link [ref=f15e1065] [cursor=pointer]:
+                - /url: /Discovery-Metallic-Animated-Watchfaces-Bluetooth/dp/B0G1T4R5F5/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports..." [ref=f15e1066]
+            - listitem [ref=f15e1067]:
+              - link [ref=f15e1070] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Calling-Assistance-Monitoring/dp/B0B854R7NS/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Ninja Call Pro Bluetooth Calling Smart Watch, 1.69″ HD Display,Dual Chip,AI Voice Assistant, 120+ Sports..." [ref=f15e1071]
+            - listitem [ref=f15e1072]:
+              - link [ref=f15e1075] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Assistant-Monitoring-Burgandy/dp/B0DY7YPBJL/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Phoenix Pro Round Smart Watch 1.39\" HD Display with Bluetooth Calling, AI Voice Assistant, SpO2 & Heart Rate..." [ref=f15e1076]
+            - listitem [ref=f15e1077]:
+              - link [ref=f15e1080] [cursor=pointer]:
+                - /url: /Noise-Launched-Bluetooth-Calling-Tracking/dp/B0BJ72WZQ7/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces,..." [ref=f15e1081]
+            - listitem [ref=f15e1082]:
+              - link [ref=f15e1085] [cursor=pointer]:
+                - /url: /Redmi-Smartwatch-390%C3%97450-Bluetooth-Calling/dp/B0FSLPCHBX/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "REDMI Watch Move 1.85 Premium AmoLED,14 Day Battery,Best Accuracy,Dual Core Processor Smartwatch (Black Drift Strap,..." [ref=f15e1086]
+            - listitem [ref=f15e1087]:
+              - link [ref=f15e1090] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Calling-Assistance-Resolution/dp/B0BF57RN3K/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Ninja Call Pro Plus Bluetooth Calling Smart Watch, 1.83″ HD Display, AI Voice Assistant, 120+ Sports Modes,..." [ref=f15e1091]
+            - listitem [ref=f15e1092]:
+              - link [ref=f15e1095] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Calling-Assistance-Resolution/dp/B0BF563HB4/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Ninja Call Pro Plus Bluetooth Calling Smart Watch, 1.83″ HD Display, AI Voice Assistant, 120+ Sports Modes,..." [ref=f15e1096]
+            - listitem [ref=f15e1097]:
+              - link [ref=f15e1100] [cursor=pointer]:
+                - /url: /Fire%E2%80%91Boltt-Bluetooth-Assistant-Rotating-Waterproof/dp/B0CMF25TKG/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire‑Boltt Rise Smart Watch 1.85″ HD Display with Bluetooth Calling, AI Voice Assistant, Rotating Crown,SpO2 & Heart..." [ref=f15e1101]
+            - listitem [ref=f15e1102]:
+              - link [ref=f15e1105] [cursor=pointer]:
+                - /url: /Smartwatch-Display-Animated-Functional-Multiple/dp/B0FLF41YJ4/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports..." [ref=f15e1106]
+            - listitem [ref=f15e1107]:
+              - link [ref=f15e1110] [cursor=pointer]:
+                - /url: /Redmi-Smartwatch-390%C3%97450-Bluetooth-Calling/dp/B0FSLSGHN8/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "REDMI Watch Move 1.85 Premium AmoLED,14 Day Battery,Best Accuracy,Dual Core Processor Smartwatch (Silver Sprint Strap,..." [ref=f15e1111]
+            - listitem [ref=f15e1112]:
+              - link [ref=f15e1115] [cursor=pointer]:
+                - /url: /Fire-Boltt-Stainless-Bluetooth-Assistant-Monitoring/dp/B0DT9ZPRRB/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Phoenix Pro Round Smart Watch 1.39\" Display with Bluetooth Calling, AI Voice Assistant,SpO2 & Heart Rate..." [ref=f15e1116]
+            - listitem [ref=f15e1117]:
+              - link [ref=f15e1120] [cursor=pointer]:
+                - /url: /Fire-Boltt-Stainless-Bluetooth-Smartwatch-Monitoring/dp/B0BY2PWDFQ/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Phoenix Ultra Smart Watch 1.39\" HD Display, Bluetooth Calling, AI Voice Assistant, 120 Sports Modes, IP67..." [ref=f15e1121]
+            - listitem [ref=f15e1122]:
+              - link [ref=f15e1125] [cursor=pointer]:
+                - /url: /Noise-Smartwatch-Calling-Tracking-Monitoring/dp/B0CQ4KTCH1/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39\" Display, Metal Build, 100+ Watch Faces, IP68, Sleep..." [ref=f15e1126]
+            - listitem [ref=f15e1127]:
+              - link [ref=f15e1130] [cursor=pointer]:
+                - /url: /Noise-Switchable-Bumpers-Learning-Parental/dp/B0FC6BG26T/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Junior Champ 3 Smart Watch for Kids | 3-in-1 Look with 2 Switchable Bumpers, in-Built Learning Hub, Habit Builder,..." [ref=f15e1131]
+            - listitem [ref=f15e1132]:
+              - link [ref=f15e1135] [cursor=pointer]:
+                - /url: /Noise-Switchable-Bumpers-Learning-Parental/dp/B0FC69FZ5N/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Junior Champ 3 Smart Watch for Kids | 3-in-1 Look with 2 Switchable Bumpers, in-Built Learning Hub, Habit Builder,..." [ref=f15e1136]
+            - listitem [ref=f15e1137]:
+              - link [ref=f15e1140] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Calling-Smartwatch-Assistance/dp/B0BY2QJJ8J/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Talk Round Smart Watch 1.39″ TFT Display with Bluetooth Calling, Dual Button, Voice Assistance, SPO₂ & Heart..." [ref=f15e1141]
+            - listitem [ref=f15e1142]:
+              - link [ref=f15e1145] [cursor=pointer]:
+                - /url: /Fire-Boltt-Launched-Display-Bluetooth-Assistance/dp/B0C497MSQN/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Ninja Call Pro Max Bluetooth Calling Smart Watch, 2.01\" HD Display, 120+ Sports Modes, Health Suite, AI Voice..." [ref=f15e1146]
+            - listitem [ref=f15e1147]:
+              - link [ref=f15e1150] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Rotating-Waterproof-Smartwatch/dp/B0FP2D6Z16/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Axiom Round Smart Watch 1.43″ Super AMOLED Display with Always‑On Mode, Bluetooth Calling, Rotating Crown,..." [ref=f15e1151]
+            - listitem [ref=f15e1152]:
+              - link [ref=f15e1155] [cursor=pointer]:
+                - /url: /Fire-Boltt-Bluetooth-Rotating-Assistant-Monitoring/dp/B0DSF14WQZ/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire-Boltt Rise Smart Watch 1.85″ with Bluetooth Calling, AI Voice Assistant, Rotating Crown, SpO2 & Heart Rate Monitor,..." [ref=f15e1156]
+            - listitem [ref=f15e1157]:
+              - link [ref=f15e1160] [cursor=pointer]:
+                - /url: /Smartwatch-Animated-Functional-Multiple-Metallic/dp/B0FLF35YV4/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports..." [ref=f15e1161]
+            - listitem [ref=f15e1162]:
+              - link [ref=f15e1165] [cursor=pointer]:
+                - /url: /Noise-Smartwatch-Calling-Tracking-Monitoring/dp/B0CQ4HSR2D/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39\" Display, Metal Build, 100+ Watch Faces, IP68, Sleep..." [ref=f15e1166]
+            - listitem [ref=f15e1167]:
+              - link [ref=f15e1170] [cursor=pointer]:
+                - /url: /Fire%E2%80%91Boltt-Bluetooth-Assistant-Waterproof-Smartwatch/dp/B0BF54972T/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Fire‑Boltt Ninja Call Pro Plus Bluetooth Calling Smart Watch, 1.83″ HD Display,AI Voice Assistant, 120+ Sports Modes,..." [ref=f15e1171]
+            - listitem [ref=f15e1172]:
+              - link [ref=f15e1175] [cursor=pointer]:
+                - /url: /Noise-Advanced-Bluetooth-Brightness-Smartwatch/dp/B0B6BPX5S9/?_encoding=UTF8&pd_rd_w=PmBKt&content-id=amzn1.sym.bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_p=bedde060-9032-44eb-bf3c-cc7daf2a8e69&pf_rd_r=MEFFHYFM8GYFPYKM7WDQ&pd_rd_wg=MtW9w&pd_rd_r=f05f2cd3-4169-416e-b2f3-e285b48bc202&ref_=pd_hp_d_btf_CEPC_Smartwatches
+                - img "Noise Pulse 2 Max 1.85\" Display, Bluetooth Calling Smart Watch, 10 Days Battery, 550 NITS Brightness, Smart DND, 100..." [ref=f15e1176]
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=f15e1178]:
+    - button "Back to top" [ref=f15e1179] [cursor=pointer]
+    - generic [ref=f15e1181]:
+      - generic [ref=f15e1182]:
+        - heading "Get to Know Us" [level=6] [ref=f15e1183]
+        - list [ref=f15e1184]:
+          - listitem [ref=f15e1185]:
+            - link "About Amazon" [ref=f15e1186] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f15e1187]:
+            - link "Careers" [ref=f15e1188] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=f15e1189]:
+            - link "Press Releases" [ref=f15e1190] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=f15e1191]:
+            - link "Amazon Science" [ref=f15e1192] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=f15e1194]:
+        - heading "Connect with Us" [level=6] [ref=f15e1195]
+        - list [ref=f15e1196]:
+          - listitem [ref=f15e1197]:
+            - link "Facebook" [ref=f15e1198] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=f15e1199]:
+            - link "Twitter" [ref=f15e1200] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=f15e1201]:
+            - link "Instagram" [ref=f15e1202] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=f15e1204]:
+        - heading "Make Money with Us" [level=6] [ref=f15e1205]
+        - list [ref=f15e1206]:
+          - listitem [ref=f15e1207]:
+            - link "Sell on Amazon" [ref=f15e1208] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=f15e1209]:
+            - link "Sell under Amazon Accelerator" [ref=f15e1210] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=f15e1211]:
+            - link "Protect and Build Your Brand" [ref=f15e1212] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=f15e1213]:
+            - link "Amazon Global Selling" [ref=f15e1214] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=f15e1215]:
+            - link "Supply to Amazon" [ref=f15e1216] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=f15e1217]:
+            - link "Become an Affiliate" [ref=f15e1218] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=f15e1219]:
+            - link "Fulfilment by Amazon" [ref=f15e1220] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=f15e1221]:
+            - link "Advertise Your Products" [ref=f15e1222] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=f15e1223]:
+            - link "Amazon Pay on Merchants" [ref=f15e1224] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=f15e1226]:
+        - heading "Let Us Help You" [level=6] [ref=f15e1227]
+        - list [ref=f15e1228]:
+          - listitem [ref=f15e1229]:
+            - link "Your Account" [ref=f15e1230] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=f15e1231]:
+            - link "Returns Centre" [ref=f15e1232] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=f15e1233]:
+            - link "Recalls and Product Safety Alerts" [ref=f15e1234] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=f15e1235]:
+            - link "100% Purchase Protection" [ref=f15e1236] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=f15e1237]:
+            - link "Amazon App Download" [ref=f15e1238] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=f15e1239]:
+            - link "Help" [ref=f15e1240] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=f15e1242]:
+      - link "Amazon India Home" [ref=f15e1245] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=f15e1248]:
+        - generic [ref=f15e1249]:
+          - link "Choose a language for shopping. Current selection is English." [ref=f15e1250] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=f15e1252]: English
+          - button "Expand to Change Language or Country" [ref=f15e1253] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=f15e1254] [cursor=pointer]:
+          - generic [ref=f15e1256]: India
+    - generic "More on Amazon" [ref=f15e1257]:
+      - generic "More on Amazon" [ref=f15e1258]:
+        - list [ref=f15e1259]:
+          - listitem [ref=f15e1260]:
+            - link [ref=f15e1261] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=f15e1262]
+              - generic [ref=f15e1263]: Books, art& collectibles
+          - listitem [ref=f15e1264]
+          - listitem [ref=f15e1265]:
+            - link [ref=f15e1266] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=f15e1267]
+              - generic [ref=f15e1268]: Scalable CloudComputing Services
+          - listitem [ref=f15e1269]
+          - listitem [ref=f15e1270]:
+            - link [ref=f15e1271] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=f15e1272]
+              - generic [ref=f15e1273]: DownloadAudio Books
+          - listitem [ref=f15e1274]
+          - listitem [ref=f15e1275]:
+            - link [ref=f15e1276] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=f15e1277]
+              - generic [ref=f15e1278]: Movies, TV& Celebrities
+        - list [ref=f15e1279]:
+          - listitem [ref=f15e1280]:
+            - link [ref=f15e1281] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=f15e1282]
+              - generic [ref=f15e1283]: DesignerFashion Brands
+          - listitem [ref=f15e1284]
+          - listitem [ref=f15e1285]:
+            - link [ref=f15e1286] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=f15e1287]
+              - generic [ref=f15e1288]: Everything ForYour Business
+          - listitem [ref=f15e1289]
+          - listitem [ref=f15e1290]:
+            - link "Amazon Music Stream millions of songs" [ref=f15e1291] [cursor=pointer]:
+              - /url: /music/player?ref=footer_apm
+              - heading "Amazon Music" [level=5] [ref=f15e1292]
+              - generic [ref=f15e1293]: Stream millions of songs
+          - listitem [ref=f15e1294]
+          - listitem [ref=f15e1295]
+    - generic [ref=f15e1296]:
+      - list [ref=f15e1297]:
+        - listitem [ref=f15e1298]:
+          - link "Conditions of Use & Sale" [ref=f15e1299] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=f15e1300]:
+          - link "Privacy Notice" [ref=f15e1301] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=f15e1302]:
+          - link "Interest-Based Ads" [ref=f15e1303] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=f15e1304]: © 1996-2026, Amazon.com, Inc. or its affiliates

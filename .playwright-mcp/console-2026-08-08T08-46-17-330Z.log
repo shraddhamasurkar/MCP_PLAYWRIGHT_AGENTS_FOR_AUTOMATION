@@ -1,0 +1,4 @@
+[    1305ms] [LOG] ServiceWorker registered ServiceWorkerRegistration @ https://www.myntra.com/:117
+[   27760ms] [WARNING] [Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications. @ https://www.myntra.com/shirt?rawQuery=Shirt:112
+[   27794ms] [WARNING] [Meta Pixel] - Invalid parameter format for currency. Please refer https://developers.facebook.com/docs/meta-pixel/reference/ for valid parameter specifications. @ https://www.myntra.com/shirt?rawQuery=Shirt:112
+[   28143ms] [LOG] ServiceWorker registered ServiceWorkerRegistration @ https://www.myntra.com/shirt?rawQuery=Shirt:112

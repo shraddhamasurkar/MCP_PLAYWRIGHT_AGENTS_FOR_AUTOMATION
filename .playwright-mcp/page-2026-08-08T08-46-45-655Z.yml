@@ -1,0 +1,1147 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=f5e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f5e6]:
+        - generic [ref=f5e7]:
+          - link "Men" [ref=f5e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f5e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f5e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f5e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f5e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f5e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=f5e27]:
+            - link "Studio" [ref=f5e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=f5e30]: new
+      - generic [ref=f5e31]:
+        - generic [ref=f5e32]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=f5e36] [cursor=pointer]
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=f5e38] [cursor=pointer]
+      - textbox "Search for products, brands and more" [ref=f5e41]
+  - generic [ref=f5e45]:
+    - main [ref=f5e46]:
+      - list [ref=f5e49]:
+        - listitem [ref=f5e50]:
+          - link "Home" [ref=f5e51] [cursor=pointer]:
+            - /url: /?src=bc
+          - text: /
+        - listitem [ref=f5e52]:
+          - link "Clothing" [ref=f5e53] [cursor=pointer]:
+            - /url: /clothing?src=bc
+          - text: /
+        - listitem [ref=f5e54]:
+          - link "Shirts" [ref=f5e55] [cursor=pointer]:
+            - /url: /shirts?src=bc
+          - text: /
+        - listitem [ref=f5e56]: Shirt
+      - generic [ref=f5e58]:
+        - heading "Shirt" [level=1] [ref=f5e59]
+        - generic [ref=f5e60]: "- 345307 items"
+      - generic [ref=f5e61]:
+        - generic [ref=f5e64]:
+          - generic [ref=f5e65]: FILTERS
+          - list [ref=f5e67]:
+            - listitem [ref=f5e68]:
+              - generic [ref=f5e69] [cursor=pointer]: Men
+            - listitem [ref=f5e70]:
+              - generic [ref=f5e71] [cursor=pointer]: Women
+            - listitem [ref=f5e72]:
+              - generic [ref=f5e73] [cursor=pointer]: Boys
+            - listitem [ref=f5e74]:
+              - generic [ref=f5e75] [cursor=pointer]: Girls
+          - generic [ref=f5e76]:
+            - generic [ref=f5e77]: Brand
+            - generic [ref=f5e79] [cursor=pointer]
+            - list [ref=f5e80]:
+              - listitem [ref=f5e81]:
+                - generic [ref=f5e82] [cursor=pointer]:
+                  - text: Roadster
+                  - generic [ref=f5e83]: (8849)
+              - listitem [ref=f5e85]:
+                - generic [ref=f5e86] [cursor=pointer]:
+                  - text: HIGHLANDER
+                  - generic [ref=f5e87]: (8475)
+              - listitem [ref=f5e89]:
+                - generic [ref=f5e90] [cursor=pointer]:
+                  - text: Crimsoune Club
+                  - generic [ref=f5e91]: (7758)
+              - listitem [ref=f5e93]:
+                - generic [ref=f5e94] [cursor=pointer]:
+                  - text: Van Heusen
+                  - generic [ref=f5e95]: (5204)
+              - listitem [ref=f5e97]:
+                - generic [ref=f5e98] [cursor=pointer]:
+                  - text: CAHOOT
+                  - generic [ref=f5e99]: (4768)
+              - listitem [ref=f5e101]:
+                - generic [ref=f5e102] [cursor=pointer]:
+                  - text: Allen Solly
+                  - generic [ref=f5e103]: (4645)
+              - listitem [ref=f5e105]:
+                - generic [ref=f5e106] [cursor=pointer]:
+                  - text: Mast & Harbour
+                  - generic [ref=f5e107]: (4630)
+              - listitem [ref=f5e109]:
+                - generic [ref=f5e110] [cursor=pointer]:
+                  - text: HERE&NOW
+                  - generic [ref=f5e111]: (4621)
+            - generic [ref=f5e113] [cursor=pointer]: + 3176 more
+          - generic [ref=f5e114]:
+            - generic [ref=f5e115]: Price
+            - generic [ref=f5e117]:
+              - generic [ref=f5e118]:
+                - button [ref=f5e121]
+                - button [ref=f5e123]
+              - generic [ref=f5e125]: ₹100 - ₹10,100+
+          - generic [ref=f5e126]:
+            - generic [ref=f5e127]: Color
+            - generic [ref=f5e129] [cursor=pointer]
+            - list [ref=f5e130]:
+              - listitem [ref=f5e131]:
+                - generic [ref=f5e132] [cursor=pointer]:
+                  - text: Blue
+                  - generic [ref=f5e134]: (53400)
+              - listitem [ref=f5e136]:
+                - generic [ref=f5e137] [cursor=pointer]:
+                  - text: White
+                  - generic [ref=f5e139]: (48076)
+              - listitem [ref=f5e141]:
+                - generic [ref=f5e142] [cursor=pointer]:
+                  - text: Black
+                  - generic [ref=f5e144]: (32452)
+              - listitem [ref=f5e146]:
+                - generic [ref=f5e147] [cursor=pointer]:
+                  - text: Green
+                  - generic [ref=f5e149]: (29217)
+              - listitem [ref=f5e151]:
+                - generic [ref=f5e152] [cursor=pointer]:
+                  - text: Grey
+                  - generic [ref=f5e154]: (20610)
+              - listitem [ref=f5e156]:
+                - generic [ref=f5e157] [cursor=pointer]:
+                  - text: Navy Blue
+                  - generic [ref=f5e159]: (19138)
+              - listitem [ref=f5e161]:
+                - generic [ref=f5e162] [cursor=pointer]:
+                  - text: Beige
+                  - generic [ref=f5e164]: (16660)
+            - generic [ref=f5e166] [cursor=pointer]: + 44 more
+          - generic [ref=f5e168]:
+            - generic [ref=f5e169]: Discount Range
+            - list [ref=f5e170]:
+              - listitem [ref=f5e171]:
+                - generic [ref=f5e172] [cursor=pointer]: 10% and above
+              - listitem [ref=f5e173]:
+                - generic [ref=f5e174] [cursor=pointer]: 20% and above
+              - listitem [ref=f5e175]:
+                - generic [ref=f5e176] [cursor=pointer]: 30% and above
+              - listitem [ref=f5e177]:
+                - generic [ref=f5e178] [cursor=pointer]: 40% and above
+              - listitem [ref=f5e179]:
+                - generic [ref=f5e180] [cursor=pointer]: 50% and above
+              - listitem [ref=f5e181]:
+                - generic [ref=f5e182] [cursor=pointer]: 60% and above
+              - listitem [ref=f5e183]:
+                - generic [ref=f5e184] [cursor=pointer]: 70% and above
+              - listitem [ref=f5e185]:
+                - generic [ref=f5e186] [cursor=pointer]: 80% and above
+              - listitem [ref=f5e187]:
+                - generic [ref=f5e188] [cursor=pointer]: 90% and above
+        - generic [ref=f5e190]:
+          - generic [ref=f5e193]:
+            - generic [ref=f5e194]: "Sort by : Recommended"
+            - list [ref=f5e200]:
+              - listitem [ref=f5e201] [cursor=pointer]:
+                - heading "Add-Ons" [level=4] [ref=f5e203]
+              - listitem [ref=f5e205] [cursor=pointer]:
+                - heading "Bundles" [level=4] [ref=f5e207]
+              - listitem [ref=f5e209] [cursor=pointer]:
+                - heading "Collar" [level=4] [ref=f5e211]
+              - listitem [ref=f5e213] [cursor=pointer]:
+                - heading "Country of Origin" [level=4] [ref=f5e215]
+              - listitem [ref=f5e217] [cursor=pointer]:
+                - heading "Fabrics" [level=4] [ref=f5e219]
+              - listitem [ref=f5e221] [cursor=pointer]:
+                - heading "Fashion Trends" [level=4] [ref=f5e223]
+              - listitem [ref=f5e225] [cursor=pointer]:
+                - heading "Features" [level=4] [ref=f5e227]
+              - listitem [ref=f5e229] [cursor=pointer]:
+                - generic [ref=f5e230]: + 20 more
+          - generic [ref=f5e233]:
+            - list [ref=f5e234]:
+              - listitem [ref=f5e235]:
+                - generic [ref=f5e236]:
+                  - generic [ref=f5e237]: "4.2"
+                  - generic [ref=f5e239]:
+                    - generic [ref=f5e240]: "|"
+                    - text: 30k
+                - generic [ref=f5e241]: AD
+                - link "HIGHLANDER Men Checked Casual Slim Fit Shirt HIGHLANDER Men Slim Fit Casual Shirt Rs. 499Rs. 1999(75% OFF)" [ref=f5e242] [cursor=pointer]:
+                  - /url: shirts/highlander/highlander-men-checked-casual-slim-fit-shirt/21472036/buy
+                  - img "HIGHLANDER Men Checked Casual Slim Fit Shirt" [ref=f5e248]
+                  - generic [ref=f5e249]:
+                    - heading "HIGHLANDER" [level=3] [ref=f5e250]
+                    - heading "Men Slim Fit Casual Shirt" [level=4] [ref=f5e251]
+                    - generic [ref=f5e252]:
+                      - generic [ref=f5e253]:
+                        - generic [ref=f5e254]: Rs. 499
+                        - generic [ref=f5e255]: Rs. 1999
+                      - text: (75% OFF)
+              - listitem [ref=f5e256]:
+                - generic [ref=f5e257]:
+                  - generic [ref=f5e258]: "5"
+                  - generic [ref=f5e260]:
+                    - generic [ref=f5e261]: "|"
+                    - text: "6"
+                - link "Marks & Spencer Boys Casual Shirt Marks & Spencer Casual Shirt Rs. 779Rs. 1999(61% OFF) Only Few Left!" [ref=f5e262] [cursor=pointer]:
+                  - /url: shirts/marks+%26+spencer/marks--spencer-boys-casual-shirt/39270726/buy
+                  - img "Marks & Spencer Boys Casual Shirt" [ref=f5e268]
+                  - generic [ref=f5e269]:
+                    - heading "Marks & Spencer" [level=3] [ref=f5e270]
+                    - heading "Casual Shirt" [level=4] [ref=f5e271]
+                    - generic [ref=f5e272]:
+                      - generic [ref=f5e273]:
+                        - generic [ref=f5e274]: Rs. 779
+                        - generic [ref=f5e275]: Rs. 1999
+                      - text: (61% OFF)
+                    - generic [ref=f5e276]: Only Few Left!
+              - listitem [ref=f5e277]:
+                - generic [ref=f5e278]:
+                  - generic [ref=f5e279]: "4.6"
+                  - generic [ref=f5e281]:
+                    - generic [ref=f5e282]: "|"
+                    - text: "499"
+                - link "United Colors of Benetton Boys Roll-Up Sleeves Pure Cotton Shirt United Colors of Benetton Boys Pure Cotton Shirt Rs. 539Rs. 1499(64% OFF)" [ref=f5e283] [cursor=pointer]:
+                  - /url: shirts/united+colors+of+benetton/united-colors-of-benetton-boys-roll-up-sleeves-pure-cotton-shirt/36389985/buy
+                  - img "United Colors of Benetton Boys Roll-Up Sleeves Pure Cotton Shirt" [ref=f5e289]
+                  - generic [ref=f5e290]:
+                    - heading "United Colors of Benetton" [level=3] [ref=f5e291]
+                    - heading "Boys Pure Cotton Shirt" [level=4] [ref=f5e292]
+                    - generic [ref=f5e293]:
+                      - generic [ref=f5e294]:
+                        - generic [ref=f5e295]: Rs. 539
+                        - generic [ref=f5e296]: Rs. 1499
+                      - text: (64% OFF)
+              - listitem [ref=f5e297]:
+                - generic [ref=f5e298]:
+                  - generic [ref=f5e299]: "4.4"
+                  - generic [ref=f5e301]:
+                    - generic [ref=f5e302]: "|"
+                    - text: "305"
+                - link "NautiNati Disney Boys Cotton Lion King Graphic Print Half Sleeve Shirt Nauti Nati Casual Shirt Rs. 399Rs. 1499(73% OFF) Only Few Left!" [ref=f5e303] [cursor=pointer]:
+                  - /url: shirts/nauti+nati/nautinati-disney-boys-cotton-lion-king-graphic-print-half-sleeve-shirt/34047805/buy
+                  - img "NautiNati Disney Boys Cotton Lion King Graphic Print Half Sleeve Shirt" [ref=f5e309]
+                  - generic [ref=f5e310]:
+                    - heading "Nauti Nati" [level=3] [ref=f5e311]
+                    - heading "Casual Shirt" [level=4] [ref=f5e312]
+                    - generic [ref=f5e313]:
+                      - generic [ref=f5e314]:
+                        - generic [ref=f5e315]: Rs. 399
+                        - generic [ref=f5e316]: Rs. 1499
+                      - text: (73% OFF)
+                    - generic [ref=f5e317]: Only Few Left!
+              - listitem [ref=f5e318]:
+                - link "AGNIVAR COLLECTION Men Comfort Tartan Checks Checked Casual Shirt AGNIVAR COLLECTION Premium Check Shirt Rs. 572Rs. 1899(70% OFF)" [ref=f5e319] [cursor=pointer]:
+                  - /url: shirts/agnivar+collection/agnivar-collection-men-comfort-tartan-checks-checked-casual-shirt/44918386/buy
+                  - img "AGNIVAR COLLECTION Men Comfort Tartan Checks Checked Casual Shirt" [ref=f5e325]
+                  - generic [ref=f5e326]:
+                    - heading "AGNIVAR COLLECTION" [level=3] [ref=f5e327]
+                    - heading "Premium Check Shirt" [level=4] [ref=f5e328]
+                    - generic [ref=f5e329]:
+                      - generic [ref=f5e330]:
+                        - generic [ref=f5e331]: Rs. 572
+                        - generic [ref=f5e332]: Rs. 1899
+                      - text: (70% OFF)
+              - listitem [ref=f5e333]:
+                - generic [ref=f5e334]:
+                  - generic [ref=f5e335]: "4.4"
+                  - generic [ref=f5e337]:
+                    - generic [ref=f5e338]: "|"
+                    - text: "281"
+                - link "H&M Easy-Iron Shirt H&M Easy-Iron Shirt Rs. 999" [ref=f5e339] [cursor=pointer]:
+                  - /url: shirts/h%26m/hm-easy-iron-shirt/32494216/buy
+                  - img "H&M Easy-Iron Shirt" [ref=f5e345]
+                  - generic [ref=f5e346]:
+                    - heading "H&M" [level=3] [ref=f5e347]
+                    - heading "Easy-Iron Shirt" [level=4] [ref=f5e348]
+                    - generic [ref=f5e349]: Rs. 999
+              - listitem [ref=f5e351]:
+                - generic [ref=f5e352]:
+                  - generic [ref=f5e353]: "4.6"
+                  - generic [ref=f5e355]:
+                    - generic [ref=f5e356]: "|"
+                    - text: "499"
+                - link "United Colors of Benetton Boys Cotton Casual Shirt United Colors of Benetton Boys Cotton Casual Shirt Rs. 584Rs. 1499(61% OFF)" [ref=f5e357] [cursor=pointer]:
+                  - /url: shirts/united+colors+of+benetton/united-colors-of-benetton-boys-cotton-casual-shirt/36389993/buy
+                  - img "United Colors of Benetton Boys Cotton Casual Shirt" [ref=f5e363]
+                  - generic [ref=f5e364]:
+                    - heading "United Colors of Benetton" [level=3] [ref=f5e365]
+                    - heading "Boys Cotton Casual Shirt" [level=4] [ref=f5e366]
+                    - generic [ref=f5e367]:
+                      - generic [ref=f5e368]:
+                        - generic [ref=f5e369]: Rs. 584
+                        - generic [ref=f5e370]: Rs. 1499
+                      - text: (61% OFF)
+              - listitem [ref=f5e371]:
+                - generic [ref=f5e372]:
+                  - generic [ref=f5e373]: "4.4"
+                  - generic [ref=f5e375]:
+                    - generic [ref=f5e376]: "|"
+                    - text: 4.9k
+                - generic [ref=f5e377]: AD
+                - link "DAMENSCH Full Sleeve Cotton Pique Shirt DAMENSCH Constant Pique Cotton Shirt Rs. 1349Rs. 1799(25% OFF)" [ref=f5e378] [cursor=pointer]:
+                  - /url: shirts/damensch/damensch-full-sleeve-cotton-pique-shirt/22286998/buy
+                  - img "DAMENSCH Full Sleeve Cotton Pique Shirt" [ref=f5e384]
+                  - generic [ref=f5e385]:
+                    - heading "DAMENSCH" [level=3] [ref=f5e386]
+                    - heading "Constant Pique Cotton Shirt" [level=4] [ref=f5e387]
+                    - generic [ref=f5e388]:
+                      - generic [ref=f5e389]:
+                        - generic [ref=f5e390]: Rs. 1349
+                        - generic [ref=f5e391]: Rs. 1799
+                      - text: (25% OFF)
+              - listitem [ref=f5e392]:
+                - link "Marks & Spencer Boys Checked Spread Collar Long Sleeves Pure Cotton Shirt Marks & Spencer Boys Pure Cotton Shirt Rs. 899Rs. 1799(50% OFF) Only Few Left!" [ref=f5e393] [cursor=pointer]:
+                  - /url: shirts/marks+%26+spencer/marks--spencer-boys-checked-spread-collar-long-sleeves-pure-cotton-shirt/36979896/buy
+                  - img "Marks & Spencer Boys Checked Spread Collar Long Sleeves Pure Cotton Shirt" [ref=f5e399]
+                  - generic [ref=f5e400]:
+                    - heading "Marks & Spencer" [level=3] [ref=f5e401]
+                    - heading "Boys Pure Cotton Shirt" [level=4] [ref=f5e402]
+                    - generic [ref=f5e403]:
+                      - generic [ref=f5e404]:
+                        - generic [ref=f5e405]: Rs. 899
+                        - generic [ref=f5e406]: Rs. 1799
+                      - text: (50% OFF)
+                    - generic [ref=f5e407]: Only Few Left!
+              - listitem [ref=f5e408]:
+                - link "Maroosh Women Modern Striped Cotton Casual Shirt Maroosh Modern Striped Cotton Shirt Rs. 781Rs. 2861(73% OFF)" [ref=f5e409] [cursor=pointer]:
+                  - /url: shirts/maroosh/maroosh-women-modern-striped-cotton-casual-shirt/44848428/buy
+                  - img "Maroosh Women Modern Striped Cotton Casual Shirt" [ref=f5e415]
+                  - generic [ref=f5e416]:
+                    - heading "Maroosh" [level=3] [ref=f5e417]
+                    - heading "Modern Striped Cotton Shirt" [level=4] [ref=f5e418]
+                    - generic [ref=f5e419]:
+                      - generic [ref=f5e420]:
+                        - generic [ref=f5e421]: Rs. 781
+                        - generic [ref=f5e422]: Rs. 2861
+                      - text: (73% OFF)
+              - listitem [ref=f5e423]:
+                - generic [ref=f5e424]:
+                  - generic [ref=f5e425]: "4.2"
+                  - generic [ref=f5e427]:
+                    - generic [ref=f5e428]: "|"
+                    - text: 221.2k
+                - generic [ref=f5e429]: AD
+                - link "HIGHLANDER Men White Slim Fit Casual Shirt HIGHLANDER Slim Fit Casual Shirt Rs. 519Rs. 1999(74% OFF)" [ref=f5e430] [cursor=pointer]:
+                  - /url: shirts/highlander/highlander-men-white-slim-fit-casual-shirt/19694418/buy
+                  - img "HIGHLANDER Men White Slim Fit Casual Shirt" [ref=f5e436]
+                  - generic [ref=f5e437]:
+                    - heading "HIGHLANDER" [level=3] [ref=f5e438]
+                    - heading "Slim Fit Casual Shirt" [level=4] [ref=f5e439]
+                    - generic [ref=f5e440]:
+                      - generic [ref=f5e441]:
+                        - generic [ref=f5e442]: Rs. 519
+                        - generic [ref=f5e443]: Rs. 1999
+                      - text: (74% OFF)
+              - listitem [ref=f5e444]:
+                - generic [ref=f5e445]:
+                  - generic [ref=f5e446]: "4.1"
+                  - generic [ref=f5e448]:
+                    - generic [ref=f5e449]: "|"
+                    - text: "111"
+                - link "Marks & Spencer Slim Fit Formal Shirt Rs. 863Rs. 1799(52% OFF)" [ref=f5e450] [cursor=pointer]:
+                  - /url: shirts/marks+%26+spencer/marks--spencer-slim-fit-easy-iron-cotton-blend-shirt/30106729/buy
+                  - generic [ref=f5e455]:
+                    - heading "Marks & Spencer" [level=3] [ref=f5e456]
+                    - heading "Slim Fit Formal Shirt" [level=4] [ref=f5e457]
+                    - generic [ref=f5e458]:
+                      - generic [ref=f5e459]:
+                        - generic [ref=f5e460]: Rs. 863
+                        - generic [ref=f5e461]: Rs. 1799
+                      - text: (52% OFF)
+              - listitem [ref=f5e462]:
+                - generic [ref=f5e463]:
+                  - generic [ref=f5e464]: "4.6"
+                  - generic [ref=f5e466]:
+                    - generic [ref=f5e467]: "|"
+                    - text: "115"
+                - link "Purple United Kids Boys Casual Denim Shirt Rs. 949Rs. 2499(62% OFF)" [ref=f5e468] [cursor=pointer]:
+                  - /url: shirts/purple+united+kids/purple-united-kids-boys-denim-easy-layering-durable-fabric-all-day-comfort-casual-shirt/36318463/buy
+                  - generic [ref=f5e473]:
+                    - heading "Purple United Kids" [level=3] [ref=f5e474]
+                    - heading "Boys Casual Denim Shirt" [level=4] [ref=f5e475]
+                    - generic [ref=f5e476]:
+                      - generic [ref=f5e477]:
+                        - generic [ref=f5e478]: Rs. 949
+                        - generic [ref=f5e479]: Rs. 2499
+                      - text: (62% OFF)
+              - listitem [ref=f5e480]:
+                - generic [ref=f5e481]:
+                  - generic [ref=f5e482]: "4.5"
+                  - generic [ref=f5e484]:
+                    - generic [ref=f5e485]: "|"
+                    - text: "41"
+                - generic [ref=f5e486]: AD
+                - link "RARE ONES Printed Cotton Shirt Rs. 949Rs. 1899(50% OFF)" [ref=f5e487] [cursor=pointer]:
+                  - /url: shirts/rare+ones/rare-ones-boys-micro-checks-printed-spread-collar-short-sleeves-casual-cotton-shirt/34290488/buy
+                  - generic [ref=f5e492]:
+                    - heading "RARE ONES" [level=3] [ref=f5e493]
+                    - heading "Printed Cotton Shirt" [level=4] [ref=f5e494]
+                    - generic [ref=f5e495]:
+                      - generic [ref=f5e496]:
+                        - generic [ref=f5e497]: Rs. 949
+                        - generic [ref=f5e498]: Rs. 1899
+                      - text: (50% OFF)
+              - listitem [ref=f5e499]:
+                - generic [ref=f5e500]:
+                  - generic [ref=f5e501]: "4.6"
+                  - generic [ref=f5e503]:
+                    - generic [ref=f5e504]: "|"
+                    - text: "499"
+                - link "United Colors of Benetton Boys Cotton Casual Shirt Rs. 569Rs. 1499(62% OFF) Only Few Left!" [ref=f5e505] [cursor=pointer]:
+                  - /url: shirts/united+colors+of+benetton/united-colors-of-benetton-boys-cotton-casual-shirt/36389990/buy
+                  - generic [ref=f5e510]:
+                    - heading "United Colors of Benetton" [level=3] [ref=f5e511]
+                    - heading "Boys Cotton Casual Shirt" [level=4] [ref=f5e512]
+                    - generic [ref=f5e513]:
+                      - generic [ref=f5e514]:
+                        - generic [ref=f5e515]: Rs. 569
+                        - generic [ref=f5e516]: Rs. 1499
+                      - text: (62% OFF)
+                    - generic [ref=f5e517]: Only Few Left!
+              - listitem [ref=f5e518]:
+                - link "HERE&NOW Men Slim Fit Casual Shirt Rs. 457Rs. 1999(77% OFF)" [ref=f5e519] [cursor=pointer]:
+                  - /url: shirts/here%26now/herenow-men-slim-fit-casual-shirt/44913623/buy
+                  - generic [ref=f5e524]:
+                    - heading "HERE&NOW" [level=3] [ref=f5e525]
+                    - heading "Men Slim Fit Casual Shirt" [level=4] [ref=f5e526]
+                    - generic [ref=f5e527]:
+                      - generic [ref=f5e528]:
+                        - generic [ref=f5e529]: Rs. 457
+                        - generic [ref=f5e530]: Rs. 1999
+                      - text: (77% OFF)
+              - listitem [ref=f5e531]:
+                - generic [ref=f5e532]:
+                  - generic [ref=f5e533]: "4.5"
+                  - generic [ref=f5e535]:
+                    - generic [ref=f5e536]: "|"
+                    - text: "114"
+                - generic [ref=f5e537]: AD
+                - link "Park Avenue Slim Fit Opaque Formal Shirt Rs. 999Rs. 2399(58% OFF)" [ref=f5e538] [cursor=pointer]:
+                  - /url: shirts/park+avenue/park-avenue-micro-checks-cotton-spread-collar-checked-opaque-slim-fit-formal-shirt/26995528/buy
+                  - generic [ref=f5e543]:
+                    - heading "Park Avenue" [level=3] [ref=f5e544]
+                    - heading "Slim Fit Opaque Formal Shirt" [level=4] [ref=f5e545]
+                    - generic [ref=f5e546]:
+                      - generic [ref=f5e547]:
+                        - generic [ref=f5e548]: Rs. 999
+                        - generic [ref=f5e549]: Rs. 2399
+                      - text: (58% OFF)
+              - listitem [ref=f5e550]:
+                - generic [ref=f5e551]:
+                  - generic [ref=f5e552]: "4.4"
+                  - generic [ref=f5e554]:
+                    - generic [ref=f5e555]: "|"
+                    - text: 14.9k
+                - link "HERE&NOW Slim Fit Casual Shirt Rs. 651Rs. 1999(67% OFF)" [ref=f5e556] [cursor=pointer]:
+                  - /url: shirts/here%26now/herenow-men-slim-fit-printed-casual-shirt/39044054/buy
+                  - generic [ref=f5e561]:
+                    - heading "HERE&NOW" [level=3] [ref=f5e562]
+                    - heading "Slim Fit Casual Shirt" [level=4] [ref=f5e563]
+                    - generic [ref=f5e564]:
+                      - generic [ref=f5e565]:
+                        - generic [ref=f5e566]: Rs. 651
+                        - generic [ref=f5e567]: Rs. 1999
+                      - text: (67% OFF)
+              - listitem [ref=f5e568]:
+                - generic [ref=f5e569]:
+                  - generic [ref=f5e570]: "4.2"
+                  - generic [ref=f5e572]:
+                    - generic [ref=f5e573]: "|"
+                    - text: 11.3k
+                - link "MISCHIEF MONKEY Tailored Fi Casual Shirt Rs. 605Rs. 2088(71% OFF)" [ref=f5e574] [cursor=pointer]:
+                  - /url: shirts/mischief+monkey/mischief-monkey-classic-tailored-fit-button-down-collar-long-sleeves-cotton-casual-shirt/28420390/buy
+                  - generic [ref=f5e579]:
+                    - heading "MISCHIEF MONKEY" [level=3] [ref=f5e580]
+                    - heading "Tailored Fi Casual Shirt" [level=4] [ref=f5e581]
+                    - generic [ref=f5e582]:
+                      - generic [ref=f5e583]:
+                        - generic [ref=f5e584]: Rs. 605
+                        - generic [ref=f5e585]: Rs. 2088
+                      - text: (71% OFF)
+              - listitem [ref=f5e586]:
+                - generic [ref=f5e587]:
+                  - generic [ref=f5e588]: "4.4"
+                  - generic [ref=f5e590]:
+                    - generic [ref=f5e591]: "|"
+                    - text: "720"
+                - generic [ref=f5e592]: AD
+                - link "U.S. Polo Assn. Denim Co. Slim Fit Pure Cotton Shirt Rs. 1055Rs. 2199(52% OFF)" [ref=f5e593] [cursor=pointer]:
+                  - /url: shirts/u.s.+polo+assn.+denim+co./us-polo-assn-denim-co-spread-collar-slim-fit-pure-cotton-casual-shirt/23756264/buy
+                  - generic [ref=f5e598]:
+                    - heading "U.S. Polo Assn. Denim Co." [level=3] [ref=f5e599]
+                    - heading "Slim Fit Pure Cotton Shirt" [level=4] [ref=f5e600]
+                    - generic [ref=f5e601]:
+                      - generic [ref=f5e602]:
+                        - generic [ref=f5e603]: Rs. 1055
+                        - generic [ref=f5e604]: Rs. 2199
+                      - text: (52% OFF)
+              - listitem [ref=f5e605]:
+                - generic [ref=f5e606]:
+                  - generic [ref=f5e607]: "4.7"
+                  - generic [ref=f5e609]:
+                    - generic [ref=f5e610]: "|"
+                    - text: "45"
+                - link "Hopscotch Kids-Boys Cotton Casual Shirts Rs. 550Rs. 1009(45% OFF)" [ref=f5e611] [cursor=pointer]:
+                  - /url: shirts/hopscotch/hopscotch-kids-boys-cotton-comfort-casual-shirts/36416240/buy
+                  - generic [ref=f5e616]:
+                    - heading "Hopscotch" [level=3] [ref=f5e617]
+                    - heading "Kids-Boys Cotton Casual Shirts" [level=4] [ref=f5e618]
+                    - generic [ref=f5e619]:
+                      - generic [ref=f5e620]:
+                        - generic [ref=f5e621]: Rs. 550
+                        - generic [ref=f5e622]: Rs. 1009
+                      - text: (45% OFF)
+              - listitem [ref=f5e623]:
+                - link "US MORATIO AMERICA Casual Shirt Rs. 449Rs. 999(55% OFF)" [ref=f5e624] [cursor=pointer]:
+                  - /url: shirts/us+moratio+america/us-moratio-america-men-checked-casual-shirt/44563042/buy
+                  - generic [ref=f5e629]:
+                    - heading "US MORATIO AMERICA" [level=3] [ref=f5e630]
+                    - heading "Casual Shirt" [level=4] [ref=f5e631]
+                    - generic [ref=f5e632]:
+                      - generic [ref=f5e633]:
+                        - generic [ref=f5e634]: Rs. 449
+                        - generic [ref=f5e635]: Rs. 999
+                      - text: (55% OFF)
+              - listitem [ref=f5e636]:
+                - generic [ref=f5e637]:
+                  - generic [ref=f5e638]: "4.4"
+                  - generic [ref=f5e640]:
+                    - generic [ref=f5e641]: "|"
+                    - text: "459"
+                - generic [ref=f5e642]: AD
+                - link "Snitch Men Plus Size Casual Shirt Rs. 1199" [ref=f5e643] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-men-smart-button-down-collar-solid-cotton-slim-fit-casual-shirt/30579986/buy
+                  - generic [ref=f5e648]:
+                    - heading "Snitch" [level=3] [ref=f5e649]
+                    - heading "Men Plus Size Casual Shirt" [level=4] [ref=f5e650]
+                    - generic [ref=f5e651]: Rs. 1199
+              - listitem [ref=f5e653]:
+                - generic [ref=f5e654]:
+                  - generic [ref=f5e655]: "3.8"
+                  - generic [ref=f5e657]:
+                    - generic [ref=f5e658]: "|"
+                    - text: 4.6k
+                - link "CAHOOT Opaque Casual Shirt Rs. 1139Rs. 1999(43% OFF)" [ref=f5e659] [cursor=pointer]:
+                  - /url: shirts/cahoot/cahoot-men-comfort-opaque-checked-casual-shirt/31472271/buy
+                  - generic [ref=f5e664]:
+                    - heading "CAHOOT" [level=3] [ref=f5e665]
+                    - heading "Opaque Casual Shirt" [level=4] [ref=f5e666]
+                    - generic [ref=f5e667]:
+                      - generic [ref=f5e668]:
+                        - generic [ref=f5e669]: Rs. 1139
+                        - generic [ref=f5e670]: Rs. 1999
+                      - text: (43% OFF)
+              - listitem [ref=f5e671]:
+                - generic [ref=f5e672]:
+                  - generic [ref=f5e673]: "4.8"
+                  - generic [ref=f5e675]:
+                    - generic [ref=f5e676]: "|"
+                    - text: "26"
+                - link "United Colors of Benetton Boys Pure Cotton Casual Shirt Rs. 554Rs. 1499(63% OFF)" [ref=f5e677] [cursor=pointer]:
+                  - /url: shirts/united+colors+of+benetton/united-colors-of-benetton-boys-pure-cotton-casual-shirt/39692101/buy
+                  - generic [ref=f5e682]:
+                    - heading "United Colors of Benetton" [level=3] [ref=f5e683]
+                    - heading "Boys Pure Cotton Casual Shirt" [level=4] [ref=f5e684]
+                    - generic [ref=f5e685]:
+                      - generic [ref=f5e686]:
+                        - generic [ref=f5e687]: Rs. 554
+                        - generic [ref=f5e688]: Rs. 1499
+                      - text: (63% OFF)
+              - listitem [ref=f5e689]:
+                - generic [ref=f5e690]:
+                  - generic [ref=f5e691]: "4.2"
+                  - generic [ref=f5e693]:
+                    - generic [ref=f5e694]: "|"
+                    - text: 15k
+                - generic [ref=f5e695]: AD
+                - link "Roadster Checked Casual Shirt Rs. 531Rs. 1399(62% OFF)" [ref=f5e696] [cursor=pointer]:
+                  - /url: shirts/roadster/the-roadster-life-co-pure-cotton-checked-casual-shirt/27411434/buy
+                  - generic [ref=f5e701]:
+                    - heading "Roadster" [level=3] [ref=f5e702]
+                    - heading "Checked Casual Shirt" [level=4] [ref=f5e703]
+                    - generic [ref=f5e704]:
+                      - generic [ref=f5e705]:
+                        - generic [ref=f5e706]: Rs. 531
+                        - generic [ref=f5e707]: Rs. 1399
+                      - text: (62% OFF)
+              - listitem [ref=f5e708]:
+                - link "Dripteen Solid Shirt Rs. 329Rs. 1299(75% OFF)" [ref=f5e709] [cursor=pointer]:
+                  - /url: shirts/dripteen/dripteen-boys-classic-casual-shirt/42348313/buy
+                  - generic [ref=f5e714]:
+                    - heading "Dripteen" [level=3] [ref=f5e715]
+                    - heading "Solid Shirt" [level=4] [ref=f5e716]
+                    - generic [ref=f5e717]:
+                      - generic [ref=f5e718]:
+                        - generic [ref=f5e719]: Rs. 329
+                        - generic [ref=f5e720]: Rs. 1299
+                      - text: (75% OFF)
+              - listitem [ref=f5e721]:
+                - link "Arrow Sport Slim Pure Cotton Shirt Rs. 1099Rs. 2199(50% OFF) Only Few Left!" [ref=f5e722] [cursor=pointer]:
+                  - /url: shirts/arrow+sport/arrow-sport-slim-fit-geometric-printed-pure-cotton-casual-shirt/34587575/buy
+                  - generic [ref=f5e727]:
+                    - heading "Arrow Sport" [level=3] [ref=f5e728]
+                    - heading "Slim Pure Cotton Shirt" [level=4] [ref=f5e729]
+                    - generic [ref=f5e730]:
+                      - generic [ref=f5e731]:
+                        - generic [ref=f5e732]: Rs. 1099
+                        - generic [ref=f5e733]: Rs. 2199
+                      - text: (50% OFF)
+                    - generic [ref=f5e734]: Only Few Left!
+              - listitem [ref=f5e735]:
+                - generic [ref=f5e736]:
+                  - generic [ref=f5e737]: "4.1"
+                  - generic [ref=f5e739]:
+                    - generic [ref=f5e740]: "|"
+                    - text: "17"
+                - generic [ref=f5e741]: AD
+                - link "RARE RABBIT Slim Fit Casual Shirt Rs. 1504Rs. 3499(57% OFF) Only Few Left!" [ref=f5e742] [cursor=pointer]:
+                  - /url: shirts/rare+rabbit/rare-rabbit-men-navy-blue-custom-slim-fit-printed-casual-shirt/16951574/buy
+                  - generic [ref=f5e747]:
+                    - heading "RARE RABBIT" [level=3] [ref=f5e748]
+                    - heading "Slim Fit Casual Shirt" [level=4] [ref=f5e749]
+                    - generic [ref=f5e750]:
+                      - generic [ref=f5e751]:
+                        - generic [ref=f5e752]: Rs. 1504
+                        - generic [ref=f5e753]: Rs. 3499
+                      - text: (57% OFF)
+                    - generic [ref=f5e754]: Only Few Left!
+              - listitem [ref=f5e755]:
+                - generic [ref=f5e756]:
+                  - generic [ref=f5e757]: "4.3"
+                  - generic [ref=f5e759]:
+                    - generic [ref=f5e760]: "|"
+                    - text: 2.5k
+                - link "Snitch Cotton Opaque Casual Shirt Rs. 719Rs. 1998(64% OFF)" [ref=f5e761] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-maroon-classic-relaxed-fit-pure-cotton-casual-overshirt/26747392/buy
+                  - generic [ref=f5e766]:
+                    - heading "Snitch" [level=3] [ref=f5e767]
+                    - heading "Cotton Opaque Casual Shirt" [level=4] [ref=f5e768]
+                    - generic [ref=f5e769]:
+                      - generic [ref=f5e770]:
+                        - generic [ref=f5e771]: Rs. 719
+                        - generic [ref=f5e772]: Rs. 1998
+                      - text: (64% OFF)
+              - listitem [ref=f5e773]:
+                - generic [ref=f5e774]:
+                  - generic [ref=f5e775]: "4.2"
+                  - generic [ref=f5e777]:
+                    - generic [ref=f5e778]: "|"
+                    - text: 5k
+                - link "HERE&NOW Slim Fit Casual Shirt Rs. 746Rs. 2399(69% OFF)" [ref=f5e779] [cursor=pointer]:
+                  - /url: shirts/here%26now/herenow-men-slim-fit-tartan-checks-checked-casual-shirt/39615133/buy
+                  - generic [ref=f5e784]:
+                    - heading "HERE&NOW" [level=3] [ref=f5e785]
+                    - heading "Slim Fit Casual Shirt" [level=4] [ref=f5e786]
+                    - generic [ref=f5e787]:
+                      - generic [ref=f5e788]:
+                        - generic [ref=f5e789]: Rs. 746
+                        - generic [ref=f5e790]: Rs. 2399
+                      - text: (69% OFF)
+              - listitem [ref=f5e791]:
+                - generic [ref=f5e792]:
+                  - generic [ref=f5e793]: "4.3"
+                  - generic [ref=f5e795]:
+                    - generic [ref=f5e796]: "|"
+                    - text: 3k
+                - generic [ref=f5e797]: AD
+                - link "Snitch Slim Fit Opaque Casual Shirt Rs. 959Rs. 2398(60% OFF)" [ref=f5e798] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-mauve-colour--white-striped-classic-slim-fit-opaque-casual-shirt/29592680/buy
+                  - generic [ref=f5e803]:
+                    - heading "Snitch" [level=3] [ref=f5e804]
+                    - heading "Slim Fit Opaque Casual Shirt" [level=4] [ref=f5e805]
+                    - generic [ref=f5e806]:
+                      - generic [ref=f5e807]:
+                        - generic [ref=f5e808]: Rs. 959
+                        - generic [ref=f5e809]: Rs. 2398
+                      - text: (60% OFF)
+              - listitem [ref=f5e810]:
+                - generic [ref=f5e811]:
+                  - generic [ref=f5e812]: "4.2"
+                  - generic [ref=f5e814]:
+                    - generic [ref=f5e815]: "|"
+                    - text: 40.7k
+                - link "Roadster Chambray Casual Shirt Rs. 914Rs. 1499(39% OFF) Only Few Left!" [ref=f5e816] [cursor=pointer]:
+                  - /url: shirts/roadster/the-roadster-lifestyle-co-men-light-blue-solid-regular-fit-chambray-casual-shirt/15557590/buy
+                  - generic [ref=f5e821]:
+                    - heading "Roadster" [level=3] [ref=f5e822]
+                    - heading "Chambray Casual Shirt" [level=4] [ref=f5e823]
+                    - generic [ref=f5e824]:
+                      - generic [ref=f5e825]:
+                        - generic [ref=f5e826]: Rs. 914
+                        - generic [ref=f5e827]: Rs. 1499
+                      - text: (39% OFF)
+                    - generic [ref=f5e828]: Only Few Left!
+              - listitem [ref=f5e829]:
+                - link "WROGN Slim Fit Casual Shirt Rs. 1319Rs. 2399(45% OFF)" [ref=f5e830] [cursor=pointer]:
+                  - /url: shirts/wrogn/wrogn-men-slim-fit-casual-shirt/44824140/buy
+                  - generic [ref=f5e835]:
+                    - heading "WROGN" [level=3] [ref=f5e836]
+                    - heading "Slim Fit Casual Shirt" [level=4] [ref=f5e837]
+                    - generic [ref=f5e838]:
+                      - generic [ref=f5e839]:
+                        - generic [ref=f5e840]: Rs. 1319
+                        - generic [ref=f5e841]: Rs. 2399
+                      - text: (45% OFF)
+              - listitem [ref=f5e842]:
+                - generic [ref=f5e843]: AD
+                - link "NEW Snitch Casual Shirt Rs. 1099" [ref=f5e844] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-men-casual-shirt/43897457/buy
+                  - generic [ref=f5e845]: NEW
+                  - generic [ref=f5e850]:
+                    - heading "Snitch" [level=3] [ref=f5e851]
+                    - heading "Casual Shirt" [level=4] [ref=f5e852]
+                    - generic [ref=f5e853]: Rs. 1099
+              - listitem [ref=f5e855]:
+                - generic [ref=f5e856]:
+                  - generic [ref=f5e857]: "4.3"
+                  - generic [ref=f5e859]:
+                    - generic [ref=f5e860]: "|"
+                    - text: "230"
+                - link "Snitch Relaxed Faded Cotton Shirt Rs. 611Rs. 3398(82% OFF)" [ref=f5e861] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-black-relaxed-faded-cotton-casual-shirt/35047343/buy
+                  - generic [ref=f5e866]:
+                    - heading "Snitch" [level=3] [ref=f5e867]
+                    - heading "Relaxed Faded Cotton Shirt" [level=4] [ref=f5e868]
+                    - generic [ref=f5e869]:
+                      - generic [ref=f5e870]:
+                        - generic [ref=f5e871]: Rs. 611
+                        - generic [ref=f5e872]: Rs. 3398
+                      - text: (82% OFF)
+              - listitem [ref=f5e873]:
+                - generic [ref=f5e874]:
+                  - generic [ref=f5e875]: "4.7"
+                  - generic [ref=f5e877]:
+                    - generic [ref=f5e878]: "|"
+                    - text: "248"
+                - link "United Colors of Benetton Boys Checked Cotton Shirt Rs. 759Rs. 1999(62% OFF)" [ref=f5e879] [cursor=pointer]:
+                  - /url: shirts/united+colors+of+benetton/united-colors-of-benetton-boys-checked-oxford-weave-pure-cotton-shirt/36388118/buy
+                  - generic [ref=f5e884]:
+                    - heading "United Colors of Benetton" [level=3] [ref=f5e885]
+                    - heading "Boys Checked Cotton Shirt" [level=4] [ref=f5e886]
+                    - generic [ref=f5e887]:
+                      - generic [ref=f5e888]:
+                        - generic [ref=f5e889]: Rs. 759
+                        - generic [ref=f5e890]: Rs. 1999
+                      - text: (62% OFF)
+              - listitem [ref=f5e891]:
+                - generic [ref=f5e892]:
+                  - generic [ref=f5e893]: "4.3"
+                  - generic [ref=f5e895]:
+                    - generic [ref=f5e896]: "|"
+                    - text: 2.4k
+                - generic [ref=f5e897]: AD
+                - link "Snitch Men Solid Casual Shirt Rs. 885Rs. 2858(69% OFF)" [ref=f5e898] [cursor=pointer]:
+                  - /url: shirts/snitch/snitch-men-classic-spread-collar-solid-cotton-casual-shirt/31759602/buy
+                  - generic [ref=f5e903]:
+                    - heading "Snitch" [level=3] [ref=f5e904]
+                    - heading "Men Solid Casual Shirt" [level=4] [ref=f5e905]
+                    - generic [ref=f5e906]:
+                      - generic [ref=f5e907]:
+                        - generic [ref=f5e908]: Rs. 885
+                        - generic [ref=f5e909]: Rs. 2858
+                      - text: (69% OFF)
+              - listitem [ref=f5e910]:
+                - link "Dripteen Solid Shirt Rs. 278Rs. 1299(79% OFF)" [ref=f5e911] [cursor=pointer]:
+                  - /url: shirts/dripteen/dripteen-boys-classic-casual-shirt/42348311/buy
+                  - generic [ref=f5e916]:
+                    - heading "Dripteen" [level=3] [ref=f5e917]
+                    - heading "Solid Shirt" [level=4] [ref=f5e918]
+                    - generic [ref=f5e919]:
+                      - generic [ref=f5e920]:
+                        - generic [ref=f5e921]: Rs. 278
+                        - generic [ref=f5e922]: Rs. 1299
+                      - text: (79% OFF)
+              - listitem [ref=f5e923]:
+                - link "Maroosh Casual Shirt Rs. 781Rs. 2861(73% OFF)" [ref=f5e924] [cursor=pointer]:
+                  - /url: shirts/maroosh/maroosh-women-modern-animal-printed-casual-shirt/44848476/buy
+                  - generic [ref=f5e929]:
+                    - heading "Maroosh" [level=3] [ref=f5e930]
+                    - heading "Casual Shirt" [level=4] [ref=f5e931]
+                    - generic [ref=f5e932]:
+                      - generic [ref=f5e933]:
+                        - generic [ref=f5e934]: Rs. 781
+                        - generic [ref=f5e935]: Rs. 2861
+                      - text: (73% OFF)
+              - listitem [ref=f5e936]:
+                - generic [ref=f5e937]:
+                  - generic [ref=f5e938]: "4.4"
+                  - generic [ref=f5e940]:
+                    - generic [ref=f5e941]: "|"
+                    - text: 1.8k
+                - generic [ref=f5e942]: AD
+                - link "HIGHLANDER Men Regular Fit Slim Fit shirt Rs. 395Rs. 1799(78% OFF)" [ref=f5e943] [cursor=pointer]:
+                  - /url: shirts/highlander/highlander-men-regular-fit-slim-fit-shirt/28764584/buy
+                  - generic [ref=f5e948]:
+                    - heading "HIGHLANDER" [level=3] [ref=f5e949]
+                    - heading "Men Regular Fit Slim Fit shirt" [level=4] [ref=f5e950]
+                    - generic [ref=f5e951]:
+                      - generic [ref=f5e952]:
+                        - generic [ref=f5e953]: Rs. 395
+                        - generic [ref=f5e954]: Rs. 1799
+                      - text: (78% OFF)
+              - listitem [ref=f5e955]:
+                - generic [ref=f5e956]:
+                  - generic [ref=f5e957]: "4.5"
+                  - generic [ref=f5e959]:
+                    - generic [ref=f5e960]: "|"
+                    - text: "57"
+                - link "Nauti Nati Boys printed Pure Cotton shirt Rs. 325Rs. 1399(77% OFF)" [ref=f5e961] [cursor=pointer]:
+                  - /url: shirts/nauti+nati/nauti-nati-boys-classic-printed-pure-cotton-casual-shirt/40323894/buy
+                  - generic [ref=f5e966]:
+                    - heading "Nauti Nati" [level=3] [ref=f5e967]
+                    - heading "Boys printed Pure Cotton shirt" [level=4] [ref=f5e968]
+                    - generic [ref=f5e969]:
+                      - generic [ref=f5e970]:
+                        - generic [ref=f5e971]: Rs. 325
+                        - generic [ref=f5e972]: Rs. 1399
+                      - text: (77% OFF)
+              - listitem [ref=f5e973]:
+                - generic [ref=f5e974]:
+                  - generic [ref=f5e975]: "4.4"
+                  - generic [ref=f5e977]:
+                    - generic [ref=f5e978]: "|"
+                    - text: 21.1k
+                - link "Roadster Oversized Casual Shirt Rs. 558Rs. 1799(69% OFF)" [ref=f5e979] [cursor=pointer]:
+                  - /url: shirts/roadster/roadster-striped-oversized-casual-shirt/30256916/buy
+                  - generic [ref=f5e984]:
+                    - heading "Roadster" [level=3] [ref=f5e985]
+                    - heading "Oversized Casual Shirt" [level=4] [ref=f5e986]
+                    - generic [ref=f5e987]:
+                      - generic [ref=f5e988]:
+                        - generic [ref=f5e989]: Rs. 558
+                        - generic [ref=f5e990]: Rs. 1799
+                      - text: (69% OFF)
+              - listitem [ref=f5e991]:
+                - generic [ref=f5e992]:
+                  - generic [ref=f5e993]: "4.2"
+                  - generic [ref=f5e995]:
+                    - generic [ref=f5e996]: "|"
+                    - text: "150"
+                - generic [ref=f5e997]: AD
+                - link "Reid & Taylor Slim Fit Opaque Casual Shirt Rs. 1310Rs. 2299(43% OFF)" [ref=f5e998] [cursor=pointer]:
+                  - /url: shirts/reid+%26+taylor/reid--taylor-men-slim-fit-opaque-casual-shirt/31672867/buy
+                  - generic [ref=f5e1003]:
+                    - heading "Reid & Taylor" [level=3] [ref=f5e1004]
+                    - heading "Slim Fit Opaque Casual Shirt" [level=4] [ref=f5e1005]
+                    - generic [ref=f5e1006]:
+                      - generic [ref=f5e1007]:
+                        - generic [ref=f5e1008]: Rs. 1310
+                        - generic [ref=f5e1009]: Rs. 2299
+                      - text: (43% OFF)
+              - listitem [ref=f5e1010]:
+                - generic [ref=f5e1011]:
+                  - generic [ref=f5e1012]: "4.2"
+                  - generic [ref=f5e1014]:
+                    - generic [ref=f5e1015]: "|"
+                    - text: 3.3k
+                - link "HERE&NOW Women Oversized Cotton Shirt Rs. 672Rs. 2299(71% OFF)" [ref=f5e1016] [cursor=pointer]:
+                  - /url: shirts/here%26now/herenow-women-oversized-fit-solid-spread-collar-cotton-casual-shirt/36189600/buy
+                  - generic [ref=f5e1021]:
+                    - heading "HERE&NOW" [level=3] [ref=f5e1022]
+                    - heading "Women Oversized Cotton Shirt" [level=4] [ref=f5e1023]
+                    - generic [ref=f5e1024]:
+                      - generic [ref=f5e1025]:
+                        - generic [ref=f5e1026]: Rs. 672
+                        - generic [ref=f5e1027]: Rs. 2299
+                      - text: (71% OFF)
+              - listitem [ref=f5e1028]:
+                - link "HERE&NOW Men Slim Fit Casual Shirt Rs. 457Rs. 1999(77% OFF)" [ref=f5e1029] [cursor=pointer]:
+                  - /url: shirts/here%26now/herenow-men-slim-fit-casual-shirt/44913637/buy
+                  - generic [ref=f5e1034]:
+                    - heading "HERE&NOW" [level=3] [ref=f5e1035]
+                    - heading "Men Slim Fit Casual Shirt" [level=4] [ref=f5e1036]
+                    - generic [ref=f5e1037]:
+                      - generic [ref=f5e1038]:
+                        - generic [ref=f5e1039]: Rs. 457
+                        - generic [ref=f5e1040]: Rs. 1999
+                      - text: (77% OFF)
+              - listitem [ref=f5e1041]:
+                - generic [ref=f5e1042]:
+                  - generic [ref=f5e1043]: "4.5"
+                  - generic [ref=f5e1045]:
+                    - generic [ref=f5e1046]: "|"
+                    - text: "558"
+                - generic [ref=f5e1047]: AD
+                - link "U.S. Polo Assn. Pure Cotton Tailored Fit Shirt Rs. 1172Rs. 2299(49% OFF)" [ref=f5e1048] [cursor=pointer]:
+                  - /url: shirts/u.s.+polo+assn./us-polo-assn-pure-cotton-tailored-fit-gingham-checked-casual-shirt/30425613/buy
+                  - generic [ref=f5e1053]:
+                    - heading "U.S. Polo Assn." [level=3] [ref=f5e1054]
+                    - heading "Pure Cotton Tailored Fit Shirt" [level=4] [ref=f5e1055]
+                    - generic [ref=f5e1056]:
+                      - generic [ref=f5e1057]:
+                        - generic [ref=f5e1058]: Rs. 1172
+                        - generic [ref=f5e1059]: Rs. 2299
+                      - text: (49% OFF)
+              - listitem [ref=f5e1060]:
+                - link "NEW ULTRAVOGUE Built-up Collar Party Shirt Rs. 618Rs. 1875(67% OFF)" [ref=f5e1061] [cursor=pointer]:
+                  - /url: shirts/ultravogue/ultravogue-women-relaxed-fit-solid-built-up-collar-party-shirt/44836269/buy
+                  - generic [ref=f5e1062]: NEW
+                  - generic [ref=f5e1067]:
+                    - heading "ULTRAVOGUE" [level=3] [ref=f5e1068]
+                    - heading "Built-up Collar Party Shirt" [level=4] [ref=f5e1069]
+                    - generic [ref=f5e1070]:
+                      - generic [ref=f5e1071]:
+                        - generic [ref=f5e1072]: Rs. 618
+                        - generic [ref=f5e1073]: Rs. 1875
+                      - text: (67% OFF)
+              - listitem [ref=f5e1074]:
+                - generic [ref=f5e1075]:
+                  - generic [ref=f5e1076]: "4.3"
+                  - generic [ref=f5e1078]:
+                    - generic [ref=f5e1079]: "|"
+                    - text: "221"
+                - link "Powerlook Washed Denim Cotton Long Sleeves Shirt Rs. 1079Rs. 2999(64% OFF) Only Few Left!" [ref=f5e1080] [cursor=pointer]:
+                  - /url: shirts/powerlook/powerlook-washed-denim-cotton-long-sleeves-shirt/37791192/buy
+                  - generic [ref=f5e1085]:
+                    - heading "Powerlook" [level=3] [ref=f5e1086]
+                    - heading "Washed Denim Cotton Long Sleeves Shirt" [level=4] [ref=f5e1087]
+                    - generic [ref=f5e1088]:
+                      - generic [ref=f5e1089]:
+                        - generic [ref=f5e1090]: Rs. 1079
+                        - generic [ref=f5e1091]: Rs. 2999
+                      - text: (64% OFF)
+                    - generic [ref=f5e1092]: Only Few Left!
+              - listitem [ref=f5e1093]:
+                - generic [ref=f5e1094]:
+                  - generic [ref=f5e1095]: "4.4"
+                  - generic [ref=f5e1097]:
+                    - generic [ref=f5e1098]: "|"
+                    - text: 12.8k
+                - generic [ref=f5e1099]: AD
+                - link "HIGHLANDER Plus Size Cotton Casual Shirt Rs. 398Rs. 2099(81% OFF)" [ref=f5e1100] [cursor=pointer]:
+                  - /url: shirts/highlander/highlander-plus-size-graphic-printed-cotton-casual-shirt/25856570/buy
+                  - generic [ref=f5e1105]:
+                    - heading "HIGHLANDER" [level=3] [ref=f5e1106]
+                    - heading "Plus Size Cotton Casual Shirt" [level=4] [ref=f5e1107]
+                    - generic [ref=f5e1108]:
+                      - generic [ref=f5e1109]:
+                        - generic [ref=f5e1110]: Rs. 398
+                        - generic [ref=f5e1111]: Rs. 2099
+                      - text: (81% OFF)
+              - listitem [ref=f5e1112]
+              - listitem [ref=f5e1113]
+              - listitem
+              - listitem
+              - listitem
+            - list [ref=f5e1115]:
+              - listitem: Page 1
+              - listitem: Previous
+              - listitem [ref=f5e1116]: Page 1 of 6907
+              - listitem [ref=f5e1117] [cursor=pointer]: Next
+            - generic [ref=f5e1121]:
+              - generic [ref=f5e1122]: Similar Products
+              - generic [ref=f5e1123] [cursor=pointer]: ✕
+    - paragraph [ref=f5e1128] [cursor=pointer]: UPTO ₹400 OFF
+  - contentinfo [ref=f5e1132]:
+    - generic [ref=f5e1133]:
+      - generic [ref=f5e1134]:
+        - generic [ref=f5e1135]:
+          - paragraph [ref=f5e1136]:
+            - link "ONLINE SHOPPING" [ref=f5e1137] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=f5e1138] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f5e1139] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f5e1140] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f5e1141] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f5e1142] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f5e1143] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=f5e1144] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=f5e1145] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=f5e1146]: USEFUL LINKS
+          - link "Blog" [ref=f5e1147] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=f5e1148] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=f5e1149] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=f5e1150] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=f5e1151] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=f5e1152] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=f5e1153] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=f5e1154]:
+          - paragraph [ref=f5e1155]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=f5e1156] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=f5e1157] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=f5e1158] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=f5e1159] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=f5e1160] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=f5e1161] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=f5e1162] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Privacy policy" [ref=f5e1163] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=f5e1164] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=f5e1165] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=f5e1166]:
+          - paragraph [ref=f5e1167]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=f5e1168]: KEEP IN TOUCH
+          - link [ref=f5e1169] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=f5e1171]:
+          - generic [ref=f5e1175]:
+            - strong [ref=f5e1176]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=f5e1180]:
+            - strong [ref=f5e1181]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=f5e1183]:
+        - separator [ref=f5e1184]
+        - generic [ref=f5e1185]: POPULAR SEARCHES
+        - generic [ref=f5e1186]:
+          - link "Adidas |" [ref=f5e1187] [cursor=pointer]:
+            - /url: /adidas
+          - link "Arrow |" [ref=f5e1188] [cursor=pointer]:
+            - /url: /arrow
+          - link "Fila |" [ref=f5e1189] [cursor=pointer]:
+            - /url: /fila
+          - link "Online Shopping |" [ref=f5e1190] [cursor=pointer]:
+            - /url: /
+          - link "Nike |" [ref=f5e1191] [cursor=pointer]:
+            - /url: /nike
+          - link "Pepe Jeans |" [ref=f5e1192] [cursor=pointer]:
+            - /url: /pepe-jeans
+          - link "Puma |" [ref=f5e1193] [cursor=pointer]:
+            - /url: /puma
+          - link "United Colors Of Benetton |" [ref=f5e1194] [cursor=pointer]:
+            - /url: /united-colors-of-benetton
+          - link "Fastrack |" [ref=f5e1195] [cursor=pointer]:
+            - /url: /fastrack
+          - link "Shorts |" [ref=f5e1196] [cursor=pointer]:
+            - /url: /men-shorts
+          - link "Being Human |" [ref=f5e1197] [cursor=pointer]:
+            - /url: /being-human
+          - link "Skirts |" [ref=f5e1198] [cursor=pointer]:
+            - /url: /women-shorts-skirts
+          - link "Woodland |" [ref=f5e1199] [cursor=pointer]:
+            - /url: /woodland
+          - link "Supra |" [ref=f5e1200] [cursor=pointer]:
+            - /url: /supra
+          - link "Dresses |" [ref=f5e1201] [cursor=pointer]:
+            - /url: /dresses
+          - link "Clothing |" [ref=f5e1202] [cursor=pointer]:
+            - /url: /clothing
+          - link "Jewellery |" [ref=f5e1203] [cursor=pointer]:
+            - /url: /jewellery
+          - link "T Shirts |" [ref=f5e1204] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Shoes |" [ref=f5e1205] [cursor=pointer]:
+            - /url: /shoes
+          - link "Bags |" [ref=f5e1206] [cursor=pointer]:
+            - /url: /bags
+          - link "Watches |" [ref=f5e1207] [cursor=pointer]:
+            - /url: /watches
+          - link "Caps |" [ref=f5e1208] [cursor=pointer]:
+            - /url: /caps
+          - link "Shirts |" [ref=f5e1209] [cursor=pointer]:
+            - /url: /shirts
+          - link "Backpacks |" [ref=f5e1210] [cursor=pointer]:
+            - /url: /backpacks
+          - link "Flip Flops |" [ref=f5e1211] [cursor=pointer]:
+            - /url: /flip-flops
+          - link "Sunglasses |" [ref=f5e1212] [cursor=pointer]:
+            - /url: /sunglasses
+          - link "Kurtas |" [ref=f5e1213] [cursor=pointer]:
+            - /url: /kurtas
+          - link "Lingerie |" [ref=f5e1214] [cursor=pointer]:
+            - /url: /lingerie
+          - link "Jackets |" [ref=f5e1215] [cursor=pointer]:
+            - /url: /jackets
+          - link "Skechers |" [ref=f5e1216] [cursor=pointer]:
+            - /url: /skechers
+          - link "Saree |" [ref=f5e1217] [cursor=pointer]:
+            - /url: /saree
+          - link "Sandals |" [ref=f5e1218] [cursor=pointer]:
+            - /url: /sandals
+          - link "Puma Tshirts |" [ref=f5e1219] [cursor=pointer]:
+            - /url: /puma-tshirts
+          - link "Woodland Shoes |" [ref=f5e1220] [cursor=pointer]:
+            - /url: /woodland-shoes
+          - link "Titan Watches |" [ref=f5e1221] [cursor=pointer]:
+            - /url: /titan-watches
+          - link "Fastrack Watches |" [ref=f5e1222] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Wrangler Shirts |" [ref=f5e1223] [cursor=pointer]:
+            - /url: /wrangler-shirts
+          - link "Adidas Tshirts |" [ref=f5e1224] [cursor=pointer]:
+            - /url: /adidas-tshirts
+          - link "Nike Shoes |" [ref=f5e1225] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Roadster Shirts |" [ref=f5e1226] [cursor=pointer]:
+            - /url: /roadster-shirts
+          - link "Casual Shoes |" [ref=f5e1227] [cursor=pointer]:
+            - /url: /casual-shoes
+          - link "Running Shoes |" [ref=f5e1228] [cursor=pointer]:
+            - /url: /running-shoes
+          - link "Nike Sports Shoes |" [ref=f5e1229] [cursor=pointer]:
+            - /url: /nike-sports-shoes
+          - link "Jeans |" [ref=f5e1230] [cursor=pointer]:
+            - /url: /jeans
+          - link "Being Human Tshirts |" [ref=f5e1231] [cursor=pointer]:
+            - /url: /being-human-tshirts
+          - link "Converse Shoes |" [ref=f5e1232] [cursor=pointer]:
+            - /url: /converse-shoes
+          - link "Cricket Shoes" [ref=f5e1233] [cursor=pointer]:
+            - /url: /cricket-shoes
+      - generic [ref=f5e1234]:
+        - generic [ref=f5e1235]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=f5e1236] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=f5e1237]: © 2026 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=f5e1239] [cursor=pointer]:
+          - /url: https://www.flipkart.com/

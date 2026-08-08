@@ -1,0 +1,831 @@
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - img "logo" [ref=e9] [cursor=pointer]
+    - list [ref=e11]:
+      - listitem [ref=e12] [cursor=pointer]: Home
+      - listitem [ref=e13] [cursor=pointer]: About Us
+      - listitem [ref=e14] [cursor=pointer]: Contact Us
+      - listitem [ref=e15] [cursor=pointer]: All Products
+    - generic [ref=e17]:
+      - generic [ref=e18] [cursor=pointer]
+      - generic [ref=e21] [cursor=pointer]
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - img "shopping-cart" [ref=e27]
+          - heading "Your Cart" [level=2] [ref=e30]
+        - button "Close cart" [ref=e31] [cursor=pointer]:
+          - img "close" [ref=e32]
+      - img [ref=e61] [cursor=pointer]
+  - generic [ref=e63]:
+    - generic [ref=e64]:
+      - img "Background" [ref=e65]
+      - generic [ref=e67]:
+        - heading "Demo E-commerce Testing Store" [level=1] [ref=e68]
+        - paragraph [ref=e69]: Embark on an electronic journey. Dive into our shop now!
+        - link [ref=e70] [cursor=pointer]:
+          - /url: /products
+          - button "Shop Now" [ref=e71]
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - link [ref=e74] [cursor=pointer]:
+          - /url: /products
+          - img "camera" [ref=e77]
+          - generic [ref=e78]:
+            - heading "Audio & Camera" [level=1] [ref=e79]
+            - paragraph [ref=e80]: Professional cameras, microphones, and audio equipment for creators and enthusiasts
+            - generic [ref=e82]:
+              - text: Explore More
+              - img "arrow-right" [ref=e84]
+        - link "Appliances Smart home appliances and kitchen gadgets to simplify your daily life Explore More arrow-right" [ref=e87] [cursor=pointer]:
+          - /url: /products
+          - generic [ref=e90]:
+            - heading "Appliances" [level=1] [ref=e91]
+            - paragraph [ref=e92]: Smart home appliances and kitchen gadgets to simplify your daily life
+            - generic [ref=e94]:
+              - text: Explore More
+              - img "arrow-right" [ref=e96]
+      - generic [ref=e99]:
+        - link [ref=e100] [cursor=pointer]:
+          - /url: /products
+          - img "Gadgets" [ref=e103]
+          - generic [ref=e104]:
+            - heading "Gadgets" [level=1] [ref=e105]
+            - paragraph [ref=e106]: Latest tech gadgets, wearables, and innovative devices for modern living
+            - generic [ref=e108]:
+              - text: Explore More
+              - img "arrow-right" [ref=e110]
+        - link "PC & Laptops High-performance laptops and PCs for gaming, work, and creative projects Explore More arrow-right" [ref=e113] [cursor=pointer]:
+          - /url: /products
+          - generic [ref=e116]:
+            - heading "PC & Laptops" [level=1] [ref=e117]
+            - paragraph [ref=e118]: High-performance laptops and PCs for gaming, work, and creative projects
+            - generic [ref=e120]:
+              - text: Explore More
+              - img "arrow-right" [ref=e122]
+    - generic [ref=e126]:
+      - heading "Feature Product" [level=1] [ref=e129]
+      - generic [ref=e130]:
+        - img "left" [ref=e133] [cursor=pointer]
+        - generic [ref=e137]:
+          - generic [ref=e2689]:
+            - button [ref=e2691] [cursor=pointer]
+            - button [ref=e2696] [cursor=pointer]
+            - link [ref=e2700] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e2703]:
+                - heading [level=1] [ref=e2704]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e2721]: (890)
+                - paragraph [ref=e2722]: $1,560
+          - generic [ref=e2725]:
+            - button [ref=e2727] [cursor=pointer]
+            - button [ref=e2732] [cursor=pointer]
+            - link [ref=e2736] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e2739]:
+                - heading [level=1] [ref=e2740]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e2757]: (150)
+                - paragraph [ref=e2758]: $36
+          - generic [ref=e212]:
+            - button [ref=e214] [cursor=pointer]
+            - button [ref=e219] [cursor=pointer]
+            - link [ref=e223] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e226]:
+                - heading [level=1] [ref=e227]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e244]: (350)
+                - paragraph [ref=e245]: $306
+          - generic [ref=e248]:
+            - button [ref=e250] [cursor=pointer]
+            - button [ref=e255] [cursor=pointer]
+            - link [ref=e259] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e262]:
+                - heading [level=1] [ref=e263]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e280]: (110)
+                - paragraph [ref=e281]: $900
+          - generic [ref=e284]:
+            - button [ref=e286] [cursor=pointer]:
+              - img "heart" [ref=e287]
+            - button [ref=e291] [cursor=pointer]:
+              - img "shopping" [ref=e292]
+            - link [ref=e295] [cursor=pointer]:
+              - /url: /product/rode-nt1-a-condenser-mic
+              - generic [ref=e296]:
+                - img "dp" [ref=e297]
+                - generic [ref=e298]:
+                  - heading "Rode NT1-A Condenser Mic" [level=1] [ref=e299]
+                  - generic [ref=e300]:
+                    - img "star" [ref=e301]
+                    - img "star" [ref=e304]
+                    - img "star" [ref=e307]
+                    - img "star" [ref=e310]
+                    - img "star" [ref=e313]
+                    - paragraph [ref=e316]: (350)
+                  - paragraph [ref=e317]: $240
+          - generic [ref=e320]:
+            - button [ref=e322] [cursor=pointer]:
+              - img "heart" [ref=e323]
+            - button [ref=e327] [cursor=pointer]:
+              - img "shopping" [ref=e328]
+            - link [ref=e331] [cursor=pointer]:
+              - /url: /product/jbl-charge-4-bluetooth-speaker
+              - generic [ref=e332]:
+                - img "dp" [ref=e333]
+                - generic [ref=e334]:
+                  - heading "JBL Charge 4 Bluetooth Speaker" [level=1] [ref=e335]
+                  - generic [ref=e336]:
+                    - img "star" [ref=e337]
+                    - img "star" [ref=e340]
+                    - img "star" [ref=e343]
+                    - img "star" [ref=e346]
+                    - img "star" [ref=e349]
+                    - paragraph [ref=e352]: (500)
+                  - paragraph [ref=e353]: $145
+          - generic [ref=e356]:
+            - button [ref=e358] [cursor=pointer]:
+              - img "heart" [ref=e359]
+            - button [ref=e363] [cursor=pointer]:
+              - img "shopping" [ref=e364]
+            - link [ref=e367] [cursor=pointer]:
+              - /url: /product/seagate-4tb-external-hard-drive
+              - generic [ref=e368]:
+                - img "dp" [ref=e369]
+                - generic [ref=e370]:
+                  - heading "Seagate 4TB External Hard Drive" [level=1] [ref=e371]
+                  - generic [ref=e372]:
+                    - img "star" [ref=e373]
+                    - img "star" [ref=e376]
+                    - img "star" [ref=e379]
+                    - img "star" [ref=e382]
+                    - img "star" [ref=e385]
+                    - paragraph [ref=e388]: (800)
+                  - paragraph [ref=e389]: $85
+          - generic [ref=e392]:
+            - button [ref=e394] [cursor=pointer]:
+              - img "heart" [ref=e395]
+            - button [ref=e399] [cursor=pointer]:
+              - img "shopping" [ref=e400]
+            - link [ref=e403] [cursor=pointer]:
+              - /url: /product/sandisk-ultra-dual-drive-32gb-usb
+              - generic [ref=e404]:
+                - img "dp" [ref=e405]
+                - generic [ref=e406]:
+                  - heading "SanDisk Ultra Dual Drive 32GB USB 3.0" [level=1] [ref=e407]
+                  - generic [ref=e408]:
+                    - img "star" [ref=e409]
+                    - img "star" [ref=e412]
+                    - img "star" [ref=e415]
+                    - img "star" [ref=e418]
+                    - img "star" [ref=e421]
+                    - paragraph [ref=e424]: (450)
+                  - paragraph [ref=e425]: $15
+          - generic [ref=e428]:
+            - button [ref=e430] [cursor=pointer]
+            - button [ref=e435] [cursor=pointer]
+            - link [ref=e439] [cursor=pointer]:
+              - /url: /product/gopro-hero10-black
+              - generic [ref=e442]:
+                - heading [level=1] [ref=e443]: GoPro HERO10 Black
+                - paragraph [ref=e460]: (1200)
+                - paragraph [ref=e461]: $600
+          - generic [ref=e464]:
+            - button [ref=e466] [cursor=pointer]
+            - button [ref=e471] [cursor=pointer]
+            - link [ref=e475] [cursor=pointer]:
+              - /url: /product/logitech-mx-master-3-wireless-mouse
+              - generic [ref=e478]:
+                - heading [level=1] [ref=e479]: Logitech MX Master 3 Wireless Mouse
+                - paragraph [ref=e496]: (980)
+                - paragraph [ref=e497]: $90
+          - generic [ref=e500]:
+            - button [ref=e502] [cursor=pointer]
+            - button [ref=e507] [cursor=pointer]
+            - link [ref=e511] [cursor=pointer]:
+              - /url: /product/tp-link-archer-ax73-wifi-6-router
+              - generic [ref=e514]:
+                - heading [level=1] [ref=e515]: TP-Link Archer AX73 Wi-Fi 6 Router
+                - paragraph [ref=e532]: (600)
+                - paragraph [ref=e533]: $132
+          - generic [ref=e536]:
+            - button [ref=e538] [cursor=pointer]
+            - button [ref=e543] [cursor=pointer]
+            - link [ref=e547] [cursor=pointer]:
+              - /url: /product/apple-ipad-air-2022-5th-gen
+              - generic [ref=e550]:
+                - heading [level=1] [ref=e551]: Apple iPad Air (2022, 5th Gen)
+                - paragraph [ref=e568]: (800)
+                - paragraph [ref=e569]: $660
+          - generic [ref=e572]:
+            - button [ref=e574] [cursor=pointer]
+            - button [ref=e579] [cursor=pointer]
+            - link [ref=e583] [cursor=pointer]:
+              - /url: /product/samsung-32-inch-uhd-4k-smart-tv
+              - generic [ref=e586]:
+                - heading [level=1] [ref=e587]: Samsung 32-inch UHD 4K Smart TV
+                - paragraph [ref=e604]: (1500)
+                - paragraph [ref=e605]: $432
+          - generic [ref=e608]:
+            - button [ref=e610] [cursor=pointer]
+            - button [ref=e615] [cursor=pointer]
+            - link [ref=e619] [cursor=pointer]:
+              - /url: /product/apple-watch-series-7
+              - generic [ref=e622]:
+                - heading [level=1] [ref=e623]: Apple Watch Series 7
+                - paragraph [ref=e640]: (2000)
+                - paragraph [ref=e641]: $503
+          - generic [ref=e644]:
+            - button [ref=e646] [cursor=pointer]
+            - button [ref=e651] [cursor=pointer]
+            - link [ref=e655] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e658]:
+                - heading [level=1] [ref=e659]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e676]: (890)
+                - paragraph [ref=e677]: $1,560
+          - generic [ref=e680]:
+            - button [ref=e682] [cursor=pointer]
+            - button [ref=e687] [cursor=pointer]
+            - link [ref=e691] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e694]:
+                - heading [level=1] [ref=e695]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e712]: (150)
+                - paragraph [ref=e713]: $36
+          - generic [ref=e716]:
+            - button [ref=e718] [cursor=pointer]
+            - button [ref=e723] [cursor=pointer]
+            - link [ref=e727] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e730]:
+                - heading [level=1] [ref=e731]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e748]: (350)
+                - paragraph [ref=e749]: $306
+          - generic [ref=e752]:
+            - button [ref=e754] [cursor=pointer]
+            - button [ref=e759] [cursor=pointer]
+            - link [ref=e763] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e766]:
+                - heading [level=1] [ref=e767]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e784]: (110)
+                - paragraph [ref=e785]: $900
+          - generic [ref=e788]:
+            - button [ref=e790] [cursor=pointer]
+            - button [ref=e795] [cursor=pointer]
+            - link [ref=e799] [cursor=pointer]:
+              - /url: /product/rode-nt1-a-condenser-mic
+              - generic [ref=e802]:
+                - heading [level=1] [ref=e803]: Rode NT1-A Condenser Mic
+                - paragraph [ref=e820]: (350)
+                - paragraph [ref=e821]: $240
+          - generic [ref=e824]:
+            - button [ref=e826] [cursor=pointer]
+            - button [ref=e831] [cursor=pointer]
+            - link [ref=e835] [cursor=pointer]:
+              - /url: /product/jbl-charge-4-bluetooth-speaker
+              - generic [ref=e838]:
+                - heading [level=1] [ref=e839]: JBL Charge 4 Bluetooth Speaker
+                - paragraph [ref=e856]: (500)
+                - paragraph [ref=e857]: $145
+          - generic [ref=e860]:
+            - button [ref=e862] [cursor=pointer]
+            - button [ref=e867] [cursor=pointer]
+            - link [ref=e871] [cursor=pointer]:
+              - /url: /product/seagate-4tb-external-hard-drive
+              - generic [ref=e874]:
+                - heading [level=1] [ref=e875]: Seagate 4TB External Hard Drive
+                - paragraph [ref=e892]: (800)
+                - paragraph [ref=e893]: $85
+          - generic [ref=e896]:
+            - button [ref=e898] [cursor=pointer]
+            - button [ref=e903] [cursor=pointer]
+            - link [ref=e907] [cursor=pointer]:
+              - /url: /product/sandisk-ultra-dual-drive-32gb-usb
+              - generic [ref=e910]:
+                - heading [level=1] [ref=e911]: SanDisk Ultra Dual Drive 32GB USB 3.0
+                - paragraph [ref=e928]: (450)
+                - paragraph [ref=e929]: $15
+          - generic [ref=e932]:
+            - button [ref=e934] [cursor=pointer]
+            - button [ref=e939] [cursor=pointer]
+            - link [ref=e943] [cursor=pointer]:
+              - /url: /product/gopro-hero10-black
+              - generic [ref=e946]:
+                - heading [level=1] [ref=e947]: GoPro HERO10 Black
+                - paragraph [ref=e964]: (1200)
+                - paragraph [ref=e965]: $600
+          - generic [ref=e968]:
+            - button [ref=e970] [cursor=pointer]
+            - button [ref=e975] [cursor=pointer]
+            - link [ref=e979] [cursor=pointer]:
+              - /url: /product/logitech-mx-master-3-wireless-mouse
+              - generic [ref=e982]:
+                - heading [level=1] [ref=e983]: Logitech MX Master 3 Wireless Mouse
+                - paragraph [ref=e1000]: (980)
+                - paragraph [ref=e1001]: $90
+          - generic [ref=e1004]:
+            - button [ref=e1006] [cursor=pointer]
+            - button [ref=e1011] [cursor=pointer]
+            - link [ref=e1015] [cursor=pointer]:
+              - /url: /product/tp-link-archer-ax73-wifi-6-router
+              - generic [ref=e1018]:
+                - heading [level=1] [ref=e1019]: TP-Link Archer AX73 Wi-Fi 6 Router
+                - paragraph [ref=e1036]: (600)
+                - paragraph [ref=e1037]: $132
+          - generic [ref=e1040]:
+            - button [ref=e1042] [cursor=pointer]
+            - button [ref=e1047] [cursor=pointer]
+            - link [ref=e1051] [cursor=pointer]:
+              - /url: /product/apple-ipad-air-2022-5th-gen
+              - generic [ref=e1054]:
+                - heading [level=1] [ref=e1055]: Apple iPad Air (2022, 5th Gen)
+                - paragraph [ref=e1072]: (800)
+                - paragraph [ref=e1073]: $660
+          - generic [ref=e1076]:
+            - button [ref=e1078] [cursor=pointer]
+            - button [ref=e1083] [cursor=pointer]
+            - link [ref=e1087] [cursor=pointer]:
+              - /url: /product/samsung-32-inch-uhd-4k-smart-tv
+              - generic [ref=e1090]:
+                - heading [level=1] [ref=e1091]: Samsung 32-inch UHD 4K Smart TV
+                - paragraph [ref=e1108]: (1500)
+                - paragraph [ref=e1109]: $432
+          - generic [ref=e1112]:
+            - button [ref=e1114] [cursor=pointer]
+            - button [ref=e1119] [cursor=pointer]
+            - link [ref=e1123] [cursor=pointer]:
+              - /url: /product/apple-watch-series-7
+              - generic [ref=e1126]:
+                - heading [level=1] [ref=e1127]: Apple Watch Series 7
+                - paragraph [ref=e1144]: (2000)
+                - paragraph [ref=e1145]: $503
+          - generic [ref=e1148]:
+            - button [ref=e1150] [cursor=pointer]
+            - button [ref=e1155] [cursor=pointer]
+            - link [ref=e1159] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e1162]:
+                - heading [level=1] [ref=e1163]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e1180]: (890)
+                - paragraph [ref=e1181]: $1,560
+          - generic [ref=e1184]:
+            - button [ref=e1186] [cursor=pointer]
+            - button [ref=e1191] [cursor=pointer]
+            - link [ref=e1195] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e1198]:
+                - heading [level=1] [ref=e1199]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e1216]: (150)
+                - paragraph [ref=e1217]: $36
+          - generic [ref=e1220]:
+            - button [ref=e1222] [cursor=pointer]
+            - button [ref=e1227] [cursor=pointer]
+            - link [ref=e1231] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e1234]:
+                - heading [level=1] [ref=e1235]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e1252]: (350)
+                - paragraph [ref=e1253]: $306
+          - generic [ref=e1256]:
+            - button [ref=e1258] [cursor=pointer]
+            - button [ref=e1263] [cursor=pointer]
+            - link [ref=e1267] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e1270]:
+                - heading [level=1] [ref=e1271]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e1288]: (110)
+                - paragraph [ref=e1289]: $900
+        - img "right" [ref=e1292] [cursor=pointer]
+    - generic [ref=e1297]:
+      - generic [ref=e1300]:
+        - heading "Enjoy an Exclusive 20% Off on Laptops" [level=1] [ref=e1301]
+        - link [ref=e1302] [cursor=pointer]:
+          - /url: /products
+          - button "Shop Now" [ref=e1303]
+      - generic [ref=e1306]:
+        - heading "Watch the Price Drop by a Whopping 20%!" [level=1] [ref=e1307]
+        - link [ref=e1308] [cursor=pointer]:
+          - /url: /products
+          - button "Shop Now" [ref=e1309]
+    - generic [ref=e1311]:
+      - heading "New Arrivals" [level=1] [ref=e1314]
+      - generic [ref=e1315]:
+        - img "left" [ref=e1318] [cursor=pointer]
+        - generic [ref=e1322]:
+          - generic [ref=e2761]:
+            - button [ref=e2763] [cursor=pointer]
+            - button [ref=e2768] [cursor=pointer]
+            - link [ref=e2772] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e2775]:
+                - heading [level=1] [ref=e2776]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e2793]: (890)
+                - paragraph [ref=e2794]: $1,560
+          - generic [ref=e2797]:
+            - button [ref=e2799] [cursor=pointer]
+            - button [ref=e2804] [cursor=pointer]
+            - link [ref=e2808] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e2811]:
+                - heading [level=1] [ref=e2812]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e2829]: (150)
+                - paragraph [ref=e2830]: $36
+          - generic [ref=e1397]:
+            - button [ref=e1399] [cursor=pointer]
+            - button [ref=e1404] [cursor=pointer]
+            - link [ref=e1408] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e1411]:
+                - heading [level=1] [ref=e1412]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e1429]: (350)
+                - paragraph [ref=e1430]: $306
+          - generic [ref=e1433]:
+            - button [ref=e1435] [cursor=pointer]
+            - button [ref=e1440] [cursor=pointer]
+            - link [ref=e1444] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e1447]:
+                - heading [level=1] [ref=e1448]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e1465]: (110)
+                - paragraph [ref=e1466]: $900
+          - generic [ref=e1469]:
+            - button [ref=e1471] [cursor=pointer]:
+              - img "heart" [ref=e1472]
+            - button [ref=e1476] [cursor=pointer]:
+              - img "shopping" [ref=e1477]
+            - link [ref=e1480] [cursor=pointer]:
+              - /url: /product/rode-nt1-a-condenser-mic
+              - generic [ref=e1481]:
+                - img "dp" [ref=e1482]
+                - generic [ref=e1483]:
+                  - heading "Rode NT1-A Condenser Mic" [level=1] [ref=e1484]
+                  - generic [ref=e1485]:
+                    - img "star" [ref=e1486]
+                    - img "star" [ref=e1489]
+                    - img "star" [ref=e1492]
+                    - img "star" [ref=e1495]
+                    - img "star" [ref=e1498]
+                    - paragraph [ref=e1501]: (350)
+                  - paragraph [ref=e1502]: $240
+          - generic [ref=e1505]:
+            - button [ref=e1507] [cursor=pointer]:
+              - img "heart" [ref=e1508]
+            - button [ref=e1512] [cursor=pointer]:
+              - img "shopping" [ref=e1513]
+            - link [ref=e1516] [cursor=pointer]:
+              - /url: /product/jbl-charge-4-bluetooth-speaker
+              - generic [ref=e1517]:
+                - img "dp" [ref=e1518]
+                - generic [ref=e1519]:
+                  - heading "JBL Charge 4 Bluetooth Speaker" [level=1] [ref=e1520]
+                  - generic [ref=e1521]:
+                    - img "star" [ref=e1522]
+                    - img "star" [ref=e1525]
+                    - img "star" [ref=e1528]
+                    - img "star" [ref=e1531]
+                    - img "star" [ref=e1534]
+                    - paragraph [ref=e1537]: (500)
+                  - paragraph [ref=e1538]: $145
+          - generic [ref=e1541]:
+            - button [ref=e1543] [cursor=pointer]:
+              - img "heart" [ref=e1544]
+            - button [ref=e1548] [cursor=pointer]:
+              - img "shopping" [ref=e1549]
+            - link [ref=e1552] [cursor=pointer]:
+              - /url: /product/seagate-4tb-external-hard-drive
+              - generic [ref=e1553]:
+                - img "dp" [ref=e1554]
+                - generic [ref=e1555]:
+                  - heading "Seagate 4TB External Hard Drive" [level=1] [ref=e1556]
+                  - generic [ref=e1557]:
+                    - img "star" [ref=e1558]
+                    - img "star" [ref=e1561]
+                    - img "star" [ref=e1564]
+                    - img "star" [ref=e1567]
+                    - img "star" [ref=e1570]
+                    - paragraph [ref=e1573]: (800)
+                  - paragraph [ref=e1574]: $85
+          - generic [ref=e1577]:
+            - button [ref=e1579] [cursor=pointer]:
+              - img "heart" [ref=e1580]
+            - button [ref=e1584] [cursor=pointer]:
+              - img "shopping" [ref=e1585]
+            - link [ref=e1588] [cursor=pointer]:
+              - /url: /product/sandisk-ultra-dual-drive-32gb-usb
+              - generic [ref=e1589]:
+                - img "dp" [ref=e1590]
+                - generic [ref=e1591]:
+                  - heading "SanDisk Ultra Dual Drive 32GB USB 3.0" [level=1] [ref=e1592]
+                  - generic [ref=e1593]:
+                    - img "star" [ref=e1594]
+                    - img "star" [ref=e1597]
+                    - img "star" [ref=e1600]
+                    - img "star" [ref=e1603]
+                    - img "star" [ref=e1606]
+                    - paragraph [ref=e1609]: (450)
+                  - paragraph [ref=e1610]: $15
+          - generic [ref=e1613]:
+            - button [ref=e1615] [cursor=pointer]
+            - button [ref=e1620] [cursor=pointer]
+            - link [ref=e1624] [cursor=pointer]:
+              - /url: /product/gopro-hero10-black
+              - generic [ref=e1627]:
+                - heading [level=1] [ref=e1628]: GoPro HERO10 Black
+                - paragraph [ref=e1645]: (1200)
+                - paragraph [ref=e1646]: $600
+          - generic [ref=e1649]:
+            - button [ref=e1651] [cursor=pointer]
+            - button [ref=e1656] [cursor=pointer]
+            - link [ref=e1660] [cursor=pointer]:
+              - /url: /product/logitech-mx-master-3-wireless-mouse
+              - generic [ref=e1663]:
+                - heading [level=1] [ref=e1664]: Logitech MX Master 3 Wireless Mouse
+                - paragraph [ref=e1681]: (980)
+                - paragraph [ref=e1682]: $90
+          - generic [ref=e1685]:
+            - button [ref=e1687] [cursor=pointer]
+            - button [ref=e1692] [cursor=pointer]
+            - link [ref=e1696] [cursor=pointer]:
+              - /url: /product/tp-link-archer-ax73-wifi-6-router
+              - generic [ref=e1699]:
+                - heading [level=1] [ref=e1700]: TP-Link Archer AX73 Wi-Fi 6 Router
+                - paragraph [ref=e1717]: (600)
+                - paragraph [ref=e1718]: $132
+          - generic [ref=e1721]:
+            - button [ref=e1723] [cursor=pointer]
+            - button [ref=e1728] [cursor=pointer]
+            - link [ref=e1732] [cursor=pointer]:
+              - /url: /product/apple-ipad-air-2022-5th-gen
+              - generic [ref=e1735]:
+                - heading [level=1] [ref=e1736]: Apple iPad Air (2022, 5th Gen)
+                - paragraph [ref=e1753]: (800)
+                - paragraph [ref=e1754]: $660
+          - generic [ref=e1757]:
+            - button [ref=e1759] [cursor=pointer]
+            - button [ref=e1764] [cursor=pointer]
+            - link [ref=e1768] [cursor=pointer]:
+              - /url: /product/samsung-32-inch-uhd-4k-smart-tv
+              - generic [ref=e1771]:
+                - heading [level=1] [ref=e1772]: Samsung 32-inch UHD 4K Smart TV
+                - paragraph [ref=e1789]: (1500)
+                - paragraph [ref=e1790]: $432
+          - generic [ref=e1793]:
+            - button [ref=e1795] [cursor=pointer]
+            - button [ref=e1800] [cursor=pointer]
+            - link [ref=e1804] [cursor=pointer]:
+              - /url: /product/apple-watch-series-7
+              - generic [ref=e1807]:
+                - heading [level=1] [ref=e1808]: Apple Watch Series 7
+                - paragraph [ref=e1825]: (2000)
+                - paragraph [ref=e1826]: $503
+          - generic [ref=e1829]:
+            - button [ref=e1831] [cursor=pointer]
+            - button [ref=e1836] [cursor=pointer]
+            - link [ref=e1840] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e1843]:
+                - heading [level=1] [ref=e1844]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e1861]: (890)
+                - paragraph [ref=e1862]: $1,560
+          - generic [ref=e1865]:
+            - button [ref=e1867] [cursor=pointer]
+            - button [ref=e1872] [cursor=pointer]
+            - link [ref=e1876] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e1879]:
+                - heading [level=1] [ref=e1880]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e1897]: (150)
+                - paragraph [ref=e1898]: $36
+          - generic [ref=e1901]:
+            - button [ref=e1903] [cursor=pointer]
+            - button [ref=e1908] [cursor=pointer]
+            - link [ref=e1912] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e1915]:
+                - heading [level=1] [ref=e1916]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e1933]: (350)
+                - paragraph [ref=e1934]: $306
+          - generic [ref=e1937]:
+            - button [ref=e1939] [cursor=pointer]
+            - button [ref=e1944] [cursor=pointer]
+            - link [ref=e1948] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e1951]:
+                - heading [level=1] [ref=e1952]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e1969]: (110)
+                - paragraph [ref=e1970]: $900
+          - generic [ref=e1973]:
+            - button [ref=e1975] [cursor=pointer]
+            - button [ref=e1980] [cursor=pointer]
+            - link [ref=e1984] [cursor=pointer]:
+              - /url: /product/rode-nt1-a-condenser-mic
+              - generic [ref=e1987]:
+                - heading [level=1] [ref=e1988]: Rode NT1-A Condenser Mic
+                - paragraph [ref=e2005]: (350)
+                - paragraph [ref=e2006]: $240
+          - generic [ref=e2009]:
+            - button [ref=e2011] [cursor=pointer]
+            - button [ref=e2016] [cursor=pointer]
+            - link [ref=e2020] [cursor=pointer]:
+              - /url: /product/jbl-charge-4-bluetooth-speaker
+              - generic [ref=e2023]:
+                - heading [level=1] [ref=e2024]: JBL Charge 4 Bluetooth Speaker
+                - paragraph [ref=e2041]: (500)
+                - paragraph [ref=e2042]: $145
+          - generic [ref=e2045]:
+            - button [ref=e2047] [cursor=pointer]
+            - button [ref=e2052] [cursor=pointer]
+            - link [ref=e2056] [cursor=pointer]:
+              - /url: /product/seagate-4tb-external-hard-drive
+              - generic [ref=e2059]:
+                - heading [level=1] [ref=e2060]: Seagate 4TB External Hard Drive
+                - paragraph [ref=e2077]: (800)
+                - paragraph [ref=e2078]: $85
+          - generic [ref=e2081]:
+            - button [ref=e2083] [cursor=pointer]
+            - button [ref=e2088] [cursor=pointer]
+            - link [ref=e2092] [cursor=pointer]:
+              - /url: /product/sandisk-ultra-dual-drive-32gb-usb
+              - generic [ref=e2095]:
+                - heading [level=1] [ref=e2096]: SanDisk Ultra Dual Drive 32GB USB 3.0
+                - paragraph [ref=e2113]: (450)
+                - paragraph [ref=e2114]: $15
+          - generic [ref=e2117]:
+            - button [ref=e2119] [cursor=pointer]
+            - button [ref=e2124] [cursor=pointer]
+            - link [ref=e2128] [cursor=pointer]:
+              - /url: /product/gopro-hero10-black
+              - generic [ref=e2131]:
+                - heading [level=1] [ref=e2132]: GoPro HERO10 Black
+                - paragraph [ref=e2149]: (1200)
+                - paragraph [ref=e2150]: $600
+          - generic [ref=e2153]:
+            - button [ref=e2155] [cursor=pointer]
+            - button [ref=e2160] [cursor=pointer]
+            - link [ref=e2164] [cursor=pointer]:
+              - /url: /product/logitech-mx-master-3-wireless-mouse
+              - generic [ref=e2167]:
+                - heading [level=1] [ref=e2168]: Logitech MX Master 3 Wireless Mouse
+                - paragraph [ref=e2185]: (980)
+                - paragraph [ref=e2186]: $90
+          - generic [ref=e2189]:
+            - button [ref=e2191] [cursor=pointer]
+            - button [ref=e2196] [cursor=pointer]
+            - link [ref=e2200] [cursor=pointer]:
+              - /url: /product/tp-link-archer-ax73-wifi-6-router
+              - generic [ref=e2203]:
+                - heading [level=1] [ref=e2204]: TP-Link Archer AX73 Wi-Fi 6 Router
+                - paragraph [ref=e2221]: (600)
+                - paragraph [ref=e2222]: $132
+          - generic [ref=e2225]:
+            - button [ref=e2227] [cursor=pointer]
+            - button [ref=e2232] [cursor=pointer]
+            - link [ref=e2236] [cursor=pointer]:
+              - /url: /product/apple-ipad-air-2022-5th-gen
+              - generic [ref=e2239]:
+                - heading [level=1] [ref=e2240]: Apple iPad Air (2022, 5th Gen)
+                - paragraph [ref=e2257]: (800)
+                - paragraph [ref=e2258]: $660
+          - generic [ref=e2261]:
+            - button [ref=e2263] [cursor=pointer]
+            - button [ref=e2268] [cursor=pointer]
+            - link [ref=e2272] [cursor=pointer]:
+              - /url: /product/samsung-32-inch-uhd-4k-smart-tv
+              - generic [ref=e2275]:
+                - heading [level=1] [ref=e2276]: Samsung 32-inch UHD 4K Smart TV
+                - paragraph [ref=e2293]: (1500)
+                - paragraph [ref=e2294]: $432
+          - generic [ref=e2297]:
+            - button [ref=e2299] [cursor=pointer]
+            - button [ref=e2304] [cursor=pointer]
+            - link [ref=e2308] [cursor=pointer]:
+              - /url: /product/apple-watch-series-7
+              - generic [ref=e2311]:
+                - heading [level=1] [ref=e2312]: Apple Watch Series 7
+                - paragraph [ref=e2329]: (2000)
+                - paragraph [ref=e2330]: $503
+          - generic [ref=e2333]:
+            - button [ref=e2335] [cursor=pointer]
+            - button [ref=e2340] [cursor=pointer]
+            - link [ref=e2344] [cursor=pointer]:
+              - /url: /product/dell-xps-13-2021-laptop
+              - generic [ref=e2347]:
+                - heading [level=1] [ref=e2348]: Dell XPS 13 (2021) Laptop
+                - paragraph [ref=e2365]: (890)
+                - paragraph [ref=e2366]: $1,560
+          - generic [ref=e2369]:
+            - button [ref=e2371] [cursor=pointer]
+            - button [ref=e2376] [cursor=pointer]
+            - link [ref=e2380] [cursor=pointer]:
+              - /url: /product/sandisk-extreme-pro-usb-c-card-reader
+              - generic [ref=e2383]:
+                - heading [level=1] [ref=e2384]: SanDisk Extreme Pro 3.0 USB-C Memory Card Reader
+                - paragraph [ref=e2401]: (150)
+                - paragraph [ref=e2402]: $36
+          - generic [ref=e2405]:
+            - button [ref=e2407] [cursor=pointer]
+            - button [ref=e2412] [cursor=pointer]
+            - link [ref=e2416] [cursor=pointer]:
+              - /url: /product/hp-laserjet-pro-mfp-m428fdw-printer
+              - generic [ref=e2419]:
+                - heading [level=1] [ref=e2420]: HP LaserJet Pro MFP M428fdw Wireless Printer
+                - paragraph [ref=e2437]: (350)
+                - paragraph [ref=e2438]: $306
+          - generic [ref=e2441]:
+            - button [ref=e2443] [cursor=pointer]
+            - button [ref=e2448] [cursor=pointer]
+            - link [ref=e2452] [cursor=pointer]:
+              - /url: /product/epson-ef-100-smart-portable-projector
+              - generic [ref=e2455]:
+                - heading [level=1] [ref=e2456]: Epson EF-100 Smart Portable Projector
+                - paragraph [ref=e2473]: (110)
+                - paragraph [ref=e2474]: $900
+        - img "right" [ref=e2477] [cursor=pointer]
+    - generic [ref=e2481]:
+      - heading "Category Product" [level=1] [ref=e2484]
+      - generic [ref=e2485]:
+        - img "left" [ref=e2488] [cursor=pointer]
+        - generic [ref=e2492]:
+          - generic [ref=e2831]: Gaming Laptops
+          - generic [ref=e2837]: Kitchen Appliances
+          - generic [ref=e2505]: Bluetooth Speakers
+          - generic [ref=e2511]: Mobile Accessories
+          - generic [ref=e2519]:
+            - img "dp" [ref=e2521]
+            - generic [ref=e2522]: Smartphones
+          - generic [ref=e2525]:
+            - img "dp" [ref=e2527]
+            - generic [ref=e2528]: Laptops
+          - generic [ref=e2531]:
+            - img "dp" [ref=e2533]
+            - generic [ref=e2534]: Speakers
+          - generic [ref=e2537]:
+            - img "dp" [ref=e2539]
+            - generic [ref=e2540]: Home Appliances
+          - generic [ref=e2541]: Gaming Laptops
+          - generic [ref=e2547]: Kitchen Appliances
+          - generic [ref=e2553]: Bluetooth Speakers
+          - generic [ref=e2559]: Mobile Accessories
+          - generic [ref=e2565]: Smartphones
+          - generic [ref=e2571]: Laptops
+          - generic [ref=e2577]: Speakers
+          - generic [ref=e2583]: Home Appliances
+          - generic [ref=e2589]: Gaming Laptops
+          - generic [ref=e2595]: Kitchen Appliances
+          - generic [ref=e2601]: Bluetooth Speakers
+          - generic [ref=e2607]: Mobile Accessories
+        - img "right" [ref=e2615] [cursor=pointer]
+    - generic [ref=e2624]:
+      - heading "Subscribe to receive the latest updates on our products!" [level=1] [ref=e2625]
+      - generic [ref=e2626]:
+        - textbox "Your Email" [ref=e2627]
+        - button "Subscribe" [ref=e2628] [cursor=pointer]
+    - generic [ref=e2630]:
+      - heading "Frequently Asked Questions" [level=2] [ref=e2631]
+      - generic [ref=e2632]:
+        - group [ref=e2633] [cursor=pointer]:
+          - generic "What is TestDino Demo Store?" [ref=e2634]
+        - group [ref=e2635] [cursor=pointer]:
+          - generic "Can I actually purchase products from this demo store?" [ref=e2636]
+        - group [ref=e2637] [cursor=pointer]:
+          - generic "What features does this demo e-commerce site include?" [ref=e2638]
+        - group [ref=e2639] [cursor=pointer]:
+          - generic "Is this demo store mobile-friendly?" [ref=e2640]
+        - group [ref=e2641] [cursor=pointer]:
+          - generic "What technologies power this demo e-commerce website?" [ref=e2642]
+        - group [ref=e2643] [cursor=pointer]:
+          - generic "How can I use this demo for testing?" [ref=e2644]
+        - group [ref=e2645] [cursor=pointer]:
+          - generic "Does the demo store have real product data?" [ref=e2646]
+        - group [ref=e2647] [cursor=pointer]:
+          - generic "Is my data secure on this demo website?" [ref=e2648]
+  - generic [ref=e2650]:
+    - generic [ref=e2651]:
+      - link [ref=e2653] [cursor=pointer]:
+        - /url: /
+        - img "Footer Logo" [ref=e2654]
+      - generic [ref=e2655]:
+        - heading "USEFUL LINKS" [level=3] [ref=e2656]
+        - list [ref=e2657]:
+          - listitem [ref=e2658] [cursor=pointer]: Home
+          - listitem [ref=e2659] [cursor=pointer]: About Us
+          - listitem [ref=e2660] [cursor=pointer]: Contact Us
+          - listitem [ref=e2661] [cursor=pointer]: All Products
+      - generic [ref=e2662]:
+        - heading "COSTUMER POLICY" [level=3] [ref=e2663]
+        - list [ref=e2664]:
+          - listitem [ref=e2665] [cursor=pointer]: Shipping Policy
+          - listitem [ref=e2666] [cursor=pointer]: Return Policy
+          - listitem [ref=e2667] [cursor=pointer]: Cancellation
+          - listitem [ref=e2668] [cursor=pointer]: FAQ
+      - generic [ref=e2669]:
+        - heading "FOLLOW US" [level=3] [ref=e2670]
+        - generic [ref=e2671]:
+          - generic [ref=e2672] [cursor=pointer]
+          - generic [ref=e2675] [cursor=pointer]
+          - generic [ref=e2678] [cursor=pointer]
+    - generic [ref=e2682]:
+      - generic [ref=e2683]: © 2026 TestDino
+      - generic [ref=e2684]:
+        - generic [ref=e2685] [cursor=pointer]: Privacy Policy
+        - generic [ref=e2686] [cursor=pointer]: Terms of Service

@@ -1,0 +1,491 @@
+- generic [active] [ref=f11e1]:
+  - banner [ref=f11e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=f11e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f11e6]:
+        - generic [ref=f11e7]:
+          - link "Men" [ref=f11e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f11e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f11e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f11e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f11e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f11e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=f11e27]:
+            - link "Studio" [ref=f11e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=f11e30]: new
+      - generic [ref=f11e31]:
+        - generic [ref=f11e32]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=f11e36] [cursor=pointer]
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=f11e38] [cursor=pointer]
+      - textbox "Search for products, brands and more" [ref=f11e41]
+  - generic [ref=f11e45]:
+    - main [ref=f11e46]:
+      - generic [ref=f11e47]:
+        - generic [ref=f11e61]:
+          - generic:
+            - generic:
+              - link:
+                - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Mega%20Price%20Drop
+                - img [ref=f11e62] [cursor=pointer]
+        - generic [ref=f11e71]:
+          - generic:
+            - generic:
+              - link:
+                - /url: https://www.myntra.com/myntra?f=Gender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3APrice%20Crash
+                - img [ref=f11e72] [cursor=pointer]
+        - generic [ref=f11e77]:
+          - generic [ref=f11e81]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/women-jewellery?f=Brand%3APALMONAS&bannerDept=mont
+                  - img [ref=f11e82] [cursor=pointer]
+          - generic [ref=f11e86]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/handbags-and-bags?f=Brand%3AIRTH%20by%20House%20of%20Titan&bannerDept=mont
+                  - img [ref=f11e87] [cursor=pointer]
+          - generic [ref=f11e91]:
+            - generic:
+              - generic:
+                - link:
+                  - /url: https://www.myntra.com/mischief-monkey-men?extra_search_param=isautosuggestentry%3Atrue%3A%3Aid%3A2297-mischief-monkey-men&rawQuery=Mischief%20Monkey%20Men&bannerDept=mont
+                  - img [ref=f11e92] [cursor=pointer]
+        - link [ref=f11e104] [cursor=pointer]:
+          - /url: https://www.myntra.com/shop/righttofasion
+        - link [ref=f11e117] [cursor=pointer]:
+          - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+        - generic [ref=f11e122]:
+          - generic [ref=f11e124]:
+            - generic [ref=f11e129]:
+              - link [ref=f11e136] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-ethnic-wear?f=Categories%3AKurtas&rf=Price%3A100.0_700.0_100.0%20TO%20700.0
+              - link [ref=f11e144] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-ethnic-wear?f=Categories%3AKurta%20Sets&rf=Price%3A300.0_1000.0_300.0%20TO%201000.0
+              - link [ref=f11e152] [cursor=pointer]:
+                - /url: https://www.myntra.com/blazers?rf=Price%3A2499.0_814000.0_2499.0%20TO%20814000.0&rawQuery=blazers
+              - link [ref=f11e160] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bottomwear?f=Categories%3AShorts&rf=Price%3A100.0_500.0_100.0%20TO%20500.0
+              - link [ref=f11e168] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-briefs-and-trunks?rf=Price%3A100.0_400.0_100.0%20TO%20400.0
+            - generic [ref=f11e174]:
+              - link [ref=f11e181] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3ATshirts&rf=Price%3A100.0_500.0_100.0%20TO%20500.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e189] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3AShorts&rf=Price%3A200.0_800.0_200.0%20TO%20800.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e197] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3AJackets%2CSweatshirts&rf=Price%3A200.0_1000.0_200.0%20TO%201000.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e205] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3ATrack%20Pants&rf=Price%3A200.0_900.0_200.0%20TO%20900.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e213] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-formal-shoes?rf=Price%3A300.0_1500.0_300.0%20TO%201500.0
+            - generic [ref=f11e219]:
+              - link [ref=f11e226] [cursor=pointer]:
+                - /url: https://www.myntra.com/footwear?f=Categories%3AFlats%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A200.0_1000.0_200.0%20TO%201000.0&rawQuery=footwear
+              - link [ref=f11e234] [cursor=pointer]:
+                - /url: https://www.myntra.com/curatedtoo?f=Gender%3Amen%2Cmen%20women%2Cwomen&rf=Price%3A100.0_1300.0_100.0%20TO%201300.0
+              - link [ref=f11e242] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Categories%3AWatch%20Gift%20Set&rf=Price%3A999.0_2300900.0_999.0%20TO%202300900.0&rawQuery=Accessories
+              - link [ref=f11e250] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Categories%3ATrolley%20Bag&rf=Price%3A1990.0_81100.0_1199.0%20TO%2081100.0
+              - link [ref=f11e258] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Categories%3ABelts%2CWallets%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A299.0_25000.0_299.0%20TO%2025000.0
+            - generic [ref=f11e264]:
+              - link [ref=f11e271] [cursor=pointer]:
+                - /url: https://www.myntra.com/accessories?f=Categories%3AHeadphones&rf=Price%3A500.0_10100.0_500.0%20TO%2010100.0
+              - link [ref=f11e279] [cursor=pointer]:
+                - /url: https://www.myntra.com/shirts-for-men?rf=Price%3A100.0_700.0_100.0%20TO%20700.0&rawQuery=Shirts%20For%20Men
+              - link [ref=f11e287] [cursor=pointer]:
+                - /url: https://www.myntra.com/tshirts-for-men?f=Categories%3ATshirts&rf=Price%3A100.0_500.0_100.0%20TO%20500.0&rawQuery=Tshirts%20For%20Men
+              - link [ref=f11e295] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-jeans?rf=Price%3A200.0_1000.0_200.0%20TO%201000.0
+              - link [ref=f11e303] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bottomwear?f=Categories%3ATrousers&rf=Price%3A200.0_900.0_200.0%20TO%20900.0
+            - generic [ref=f11e309]:
+              - link [ref=f11e316] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-ethnic-wear?f=Categories%3AKurtas&rf=Price%3A100.0_700.0_100.0%20TO%20700.0
+              - link [ref=f11e324] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-ethnic-wear?f=Categories%3AKurta%20Sets&rf=Price%3A300.0_1000.0_300.0%20TO%201000.0
+              - link [ref=f11e332] [cursor=pointer]:
+                - /url: https://www.myntra.com/blazers?rf=Price%3A2499.0_814000.0_2499.0%20TO%20814000.0&rawQuery=blazers
+              - link [ref=f11e340] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bottomwear?f=Categories%3AShorts&rf=Price%3A100.0_500.0_100.0%20TO%20500.0
+              - link [ref=f11e348] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-briefs-and-trunks?rf=Price%3A100.0_400.0_100.0%20TO%20400.0
+            - generic [ref=f11e354]:
+              - link [ref=f11e361] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3ATshirts&rf=Price%3A100.0_500.0_100.0%20TO%20500.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e369] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3AShorts&rf=Price%3A200.0_800.0_200.0%20TO%20800.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e377] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3AJackets%2CSweatshirts&rf=Price%3A200.0_1000.0_200.0%20TO%201000.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e385] [cursor=pointer]:
+                - /url: https://www.myntra.com/msa-all-styles?f=Categories%3ATrack%20Pants&rf=Price%3A200.0_900.0_200.0%20TO%20900.0&rawQuery=MSA%20ALL%20STYLES
+              - link [ref=f11e393] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-formal-shoes?rf=Price%3A300.0_1500.0_300.0%20TO%201500.0
+          - list [ref=f11e395]:
+            - listitem [ref=f11e396] [cursor=pointer]:
+              - button "• 1" [ref=f11e397]
+            - listitem [ref=f11e398] [cursor=pointer]:
+              - button "• 2" [ref=f11e399]
+            - listitem [ref=f11e400] [cursor=pointer]:
+              - button "• 3" [ref=f11e401]
+            - listitem [ref=f11e402] [cursor=pointer]:
+              - button "• 4" [ref=f11e403]
+        - link [ref=f11e415] [cursor=pointer]:
+          - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+        - generic [ref=f11e420]:
+          - generic [ref=f11e422]:
+            - generic [ref=f11e427]:
+              - link [ref=f11e434] [cursor=pointer]:
+                - /url: https://www.myntra.com/mfb-brands?f=Categories%3ABackpacks%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A20.0_100.0_20.0%20TO%20100.0%3A%3APrice%3A490.0_5000.0_490.0%20TO%205000.0&rawQuery=mfb%20brands&bannerDept=merch
+              - link [ref=f11e442] [cursor=pointer]:
+                - /url: https://www.myntra.com/get-fit26-all-sf-sa-styles?f=Brand%3ANew%20Balance%2CNike&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e450] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3AEl%20Paso%2CRed%20Tape&rf=Discount%20Range%3A80.0_100.0_80.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e458] [cursor=pointer]:
+                - /url: https://www.myntra.com/get-fit26-all-sf-sa-styles?f=Brand%3ACrocs%2CSkechers&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e466] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3AMetro%2CMochi&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e474] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3ANEEMANS%2CRARE%20RABBIT&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+            - generic [ref=f11e480]:
+              - link [ref=f11e487] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AEthnix%20by%20Raymond%2CPark%20Avenue%2CRaymond%2CSleepZ%20by%20Raymond%3A%3ACategories%3ABlazers%2CJackets%2CShirts%2CSuits%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e495] [cursor=pointer]:
+                - /url: https://www.myntra.com/fwdgenzcollection?f=Categories%3AShirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd&bannerDept=merch
+              - link [ref=f11e503] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAllen%20Solly%2CAllen%20Solly%20Sport%2CAllen%20Solly%20Tribe%2CCalvin%20Klein%2CCalvin%20Klein%20Jeans%2CCelio%2CFlying%20Machine%2CGANT%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLevis%2CLouis%20Philippe%2CLouis%20Philippe%20ATHPLAY%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxe%20by%20TIGC%2CLuxure%20by%20Louis%20Philippe%2CPETER%20ENGLAND%20UNIVERSITY%2CParx%2CPepe%2CPepe%20Jeans%2CPeter%20England%20Better%20Jeans%20Company%2CPeter%20England%20Casuals%2CSPYKAR%2CSolly%20Jeans%20Co.%2CTHE%20BEAR%20HOUSE%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Denim%20Co.%2CUnited%20Colors%20of%20Benetton%2CVAN%20HEUSEN%20DENIM%20LABS%2CVan%20Heusen%2CVan%20Heusen%20ACADEMY%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Sport%2CVandnam%20Fabrics%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e511] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3A4%20TRIPLE%20O%20FIVE%20O%20BY%20MUFTI%2CArrow%20Blue%20Jean%20Co.%2CArrow%20Sport%2CBEAT%20LONDON%20by%20PEPE%20JEANS%2CBeing%20Human%2CColorPlus%2CEthnix%20by%20Raymond%2CFlying%20Machine%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLee%2CLee%20Cooper%2CMufti%2CPark%20Avenue%2CPepe%2CPepe%20Jeans%2CRaymond%2CSPYKAR%2CTurtle%2CUnderJeans%20by%20Spykar%2CUnited%20Colors%20of%20Benetton%2CWrangler%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e519] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-innerwear?f=Brand%3ALevis%2CU.S.%20Polo%20Assn.&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e527] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bags-backpacks?f=Brand%3AAMERICAN%20TOURISTER%2CArctic%20Fox%2CAssembly%2CCAT%2CDailyObjects%2CEUME%2CF%20Gear%2CFUR%20JADEN%2CGear%2CGenie%2CHarissons%2CHerschel%2CHidesign%2CImpulse%2CJack%20%26%20Jones%2CJeep%2CLevis%2CMOKOBARA%2CNasher%20Miles%2CREDHORNS%2CRed%20Lemon%2CRed%20Tape%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTHE%20CLOWNFISH%2CTommy%20Hilfiger%2CUnited%20Colors%20of%20Benetton%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ABackpacks&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+            - generic [ref=f11e533]:
+              - link [ref=f11e540] [cursor=pointer]:
+                - /url: https://www.myntra.com/mfb-brands?f=Categories%3ABackpacks%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A20.0_100.0_20.0%20TO%20100.0%3A%3APrice%3A490.0_5000.0_490.0%20TO%205000.0&rawQuery=mfb%20brands&bannerDept=merch
+              - link [ref=f11e548] [cursor=pointer]:
+                - /url: https://www.myntra.com/get-fit26-all-sf-sa-styles?f=Brand%3ANew%20Balance%2CNike&rf=Discount%20Range%3A10.0_100.0_10.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e556] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3AEl%20Paso%2CRed%20Tape&rf=Discount%20Range%3A80.0_100.0_80.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e564] [cursor=pointer]:
+                - /url: https://www.myntra.com/get-fit26-all-sf-sa-styles?f=Brand%3ACrocs%2CSkechers&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e572] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3AMetro%2CMochi&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e580] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-footwear?f=Brand%3ANEEMANS%2CRARE%20RABBIT&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+            - generic [ref=f11e586]:
+              - link [ref=f11e593] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AEthnix%20by%20Raymond%2CPark%20Avenue%2CRaymond%2CSleepZ%20by%20Raymond%3A%3ACategories%3ABlazers%2CJackets%2CShirts%2CSuits%2CSweaters%2CSweatshirts%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A55.0_100.0_55.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e601] [cursor=pointer]:
+                - /url: https://www.myntra.com/fwdgenzcollection?f=Categories%3AShirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd&bannerDept=merch
+              - link [ref=f11e609] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3AAllen%20Solly%2CAllen%20Solly%20Sport%2CAllen%20Solly%20Tribe%2CCalvin%20Klein%2CCalvin%20Klein%20Jeans%2CCelio%2CFlying%20Machine%2CGANT%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLevis%2CLouis%20Philippe%2CLouis%20Philippe%20ATHPLAY%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLuxe%20by%20TIGC%2CLuxure%20by%20Louis%20Philippe%2CPETER%20ENGLAND%20UNIVERSITY%2CParx%2CPepe%2CPepe%20Jeans%2CPeter%20England%20Better%20Jeans%20Company%2CPeter%20England%20Casuals%2CSPYKAR%2CSolly%20Jeans%20Co.%2CTHE%20BEAR%20HOUSE%2CTommy%20Hilfiger%2CU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Denim%20Co.%2CUnited%20Colors%20of%20Benetton%2CVAN%20HEUSEN%20DENIM%20LABS%2CVan%20Heusen%2CVan%20Heusen%20ACADEMY%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Sport%2CVandnam%20Fabrics%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e617] [cursor=pointer]:
+                - /url: https://www.myntra.com/mens-apparel?f=Brand%3A4%20TRIPLE%20O%20FIVE%20O%20BY%20MUFTI%2CArrow%20Blue%20Jean%20Co.%2CArrow%20Sport%2CBEAT%20LONDON%20by%20PEPE%20JEANS%2CBeing%20Human%2CColorPlus%2CEthnix%20by%20Raymond%2CFlying%20Machine%2CIndian%20Terrain%2CJack%20%26%20Jones%2CLee%2CLee%20Cooper%2CMufti%2CPark%20Avenue%2CPepe%2CPepe%20Jeans%2CRaymond%2CSPYKAR%2CTurtle%2CUnderJeans%20by%20Spykar%2CUnited%20Colors%20of%20Benetton%2CWrangler%3A%3ACategories%3ACo-Ords%2CCoats%2CJackets%2CJeans%2CShackets%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts&rawQuery=mens%20apparel&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e625] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-innerwear?f=Brand%3ALevis%2CU.S.%20Polo%20Assn.&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0&bannerDept=merch
+              - link [ref=f11e633] [cursor=pointer]:
+                - /url: https://www.myntra.com/men-bags-backpacks?f=Brand%3AAMERICAN%20TOURISTER%2CArctic%20Fox%2CAssembly%2CCAT%2CDailyObjects%2CEUME%2CF%20Gear%2CFUR%20JADEN%2CGear%2CGenie%2CHarissons%2CHerschel%2CHidesign%2CImpulse%2CJack%20%26%20Jones%2CJeep%2CLevis%2CMOKOBARA%2CNasher%20Miles%2CREDHORNS%2CRed%20Lemon%2CRed%20Tape%2CSWISS%20MILITARY%2CSafari%2CSkybags%2CTHE%20CLOWNFISH%2CTommy%20Hilfiger%2CUnited%20Colors%20of%20Benetton%2CWROGN%2CWildcraft%2Cuppercase%3A%3ACategories%3ABackpacks&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0&bannerDept=merch
+          - list [ref=f11e635]:
+            - listitem [ref=f11e636] [cursor=pointer]:
+              - button "• 1" [ref=f11e637]
+            - listitem [ref=f11e638] [cursor=pointer]:
+              - button "• 2" [ref=f11e639]
+        - link [ref=f11e651] [cursor=pointer]:
+          - /url: https://www.myntra.com/myntra?f=Quick%20Filters:Deal%20of%20the%20Day
+        - generic [ref=f11e657]:
+          - link [ref=f11e664] [cursor=pointer]:
+            - /url: https://www.myntra.com/tshirts-for-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-tshirts-for-men
+          - link [ref=f11e672] [cursor=pointer]:
+            - /url: https://www.myntra.com/sport-shoes-for-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-sport-shoes-for-men
+          - link [ref=f11e680] [cursor=pointer]:
+            - /url: https://www.myntra.com/shirts-for-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-shirts-for-men
+          - link [ref=f11e688] [cursor=pointer]:
+            - /url: https://www.myntra.com/jeans-men?rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=f11e696] [cursor=pointer]:
+            - /url: https://www.myntra.com/trousers-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-trousers-men
+          - link [ref=f11e704] [cursor=pointer]:
+            - /url: https://www.myntra.com/trousers-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-trousers-men
+        - generic [ref=f11e710]:
+          - link [ref=f11e717] [cursor=pointer]:
+            - /url: https://www.myntra.com/track-pants?f=Gender%3Amen%2Cmen%20women&rawQuery=Track%20Pants&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+          - link [ref=f11e725] [cursor=pointer]:
+            - /url: https://www.myntra.com/loungewear-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-loungewear-men
+          - link [ref=f11e733] [cursor=pointer]:
+            - /url: https://www.myntra.com/inner-men?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-inner-men
+          - link [ref=f11e741] [cursor=pointer]:
+            - /url: https://www.myntra.com/belts-and-wallets?f=Gender%3Amen%2Cmen%20women
+          - link [ref=f11e749] [cursor=pointer]:
+            - /url: https://www.myntra.com/eyewear?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=f11e757] [cursor=pointer]:
+            - /url: https://www.myntra.com/kids?f=Gender%3Aboys%2Cboys%20girls&rf=Discount%20Range%3A50.0_100.0_50.0%20TO%20100.0
+        - generic [ref=f11e763]:
+          - link [ref=f11e770] [cursor=pointer]:
+            - /url: https://www.myntra.com/homedecor?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-homedecor
+          - link [ref=f11e778] [cursor=pointer]:
+            - /url: https://www.myntra.com/homedecor?extra_search_param=isautosuggestentry%3atrue%3a%3aid%3a2297-homedecor
+          - link [ref=f11e786] [cursor=pointer]:
+            - /url: https://www.myntra.com/footwear?f=Gender%3Amen%2Cmen%20women&plaEnabled=false&rf=Discount%20Range%3A40.0_100.0_40.0%20TO%20100.0
+          - link [ref=f11e794] [cursor=pointer]:
+            - /url: https://www.myntra.com/flipflops?rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=f11e802] [cursor=pointer]:
+            - /url: https://www.myntra.com/sports-wear?f=Gender%3Amen%2Cmen%20women&rawQuery=sports%20wear&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+          - link [ref=f11e810] [cursor=pointer]:
+            - /url: https://www.myntra.com/sports-wear?f=Gender%3Amen%2Cmen%20women&rawQuery=sports%20wear&rf=Discount%20Range%3A30.0_100.0_30.0%20TO%20100.0
+        - link [ref=f11e823] [cursor=pointer]:
+          - /url: https://myntra.onelink.me/eWcy/n1lou79q
+    - paragraph [ref=f11e827] [cursor=pointer]: UPTO ₹400 OFF
+  - contentinfo [ref=f11e831]:
+    - generic [ref=f11e832]:
+      - generic [ref=f11e833]:
+        - generic [ref=f11e834]:
+          - paragraph [ref=f11e835]:
+            - link "ONLINE SHOPPING" [ref=f11e836] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=f11e837] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f11e838] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f11e839] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f11e840] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f11e841] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f11e842] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=f11e843] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=f11e844] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=f11e845]: USEFUL LINKS
+          - link "Blog" [ref=f11e846] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=f11e847] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=f11e848] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=f11e849] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=f11e850] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=f11e851] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=f11e852] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=f11e853]:
+          - paragraph [ref=f11e854]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=f11e855] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=f11e856] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=f11e857] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=f11e858] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=f11e859] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=f11e860] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=f11e861] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Privacy policy" [ref=f11e862] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=f11e863] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=f11e864] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=f11e865]:
+          - paragraph [ref=f11e866]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=f11e867]: KEEP IN TOUCH
+          - link [ref=f11e868] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=f11e870]:
+          - generic [ref=f11e874]:
+            - strong [ref=f11e875]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=f11e879]:
+            - strong [ref=f11e880]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=f11e882]:
+        - separator [ref=f11e883]
+        - generic [ref=f11e884]: POPULAR SEARCHES
+        - generic [ref=f11e885]:
+          - link "Sherwani |" [ref=f11e886] [cursor=pointer]:
+            - /url: /sherwani
+          - link "Track Pants |" [ref=f11e887] [cursor=pointer]:
+            - /url: /track-pants
+          - link "Blazers |" [ref=f11e888] [cursor=pointer]:
+            - /url: /blazers
+          - link "Sweaters For Men |" [ref=f11e889] [cursor=pointer]:
+            - /url: /men-sweaters
+          - link "Men Wedding Dresses |" [ref=f11e890] [cursor=pointer]:
+            - /url: /men-wedding-dresses
+          - link "Kurta Pajama |" [ref=f11e891] [cursor=pointer]:
+            - /url: /kurta-pyjama
+          - link "Raincoats |" [ref=f11e892] [cursor=pointer]:
+            - /url: /raincoats
+          - link "Shorts |" [ref=f11e893] [cursor=pointer]:
+            - /url: /shorts
+          - link "Trousers |" [ref=f11e894] [cursor=pointer]:
+            - /url: /trousers
+          - link "Waistcoat |" [ref=f11e895] [cursor=pointer]:
+            - /url: /waistcoat
+          - link "Inner Wear |" [ref=f11e896] [cursor=pointer]:
+            - /url: /innerwear
+          - link "Nightwear |" [ref=f11e897] [cursor=pointer]:
+            - /url: /nightwear
+          - link "Jeans |" [ref=f11e898] [cursor=pointer]:
+            - /url: /jeans
+          - link "Shirts |" [ref=f11e899] [cursor=pointer]:
+            - /url: /shirts
+          - link "Jogger Jeans |" [ref=f11e900] [cursor=pointer]:
+            - /url: /jogger-jeans
+          - link "Men Suits |" [ref=f11e901] [cursor=pointer]:
+            - /url: /men-suits
+          - link "T Shirts |" [ref=f11e902] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Sweatshirts |" [ref=f11e903] [cursor=pointer]:
+            - /url: /sweatshirts
+          - link "Jackets For Men |" [ref=f11e904] [cursor=pointer]:
+            - /url: /men-jackets
+          - link "Tracksuits |" [ref=f11e905] [cursor=pointer]:
+            - /url: /tracksuits
+          - link "Ripped Jeans |" [ref=f11e906] [cursor=pointer]:
+            - /url: /ripped-jeans
+          - link "Ethnic Wear |" [ref=f11e907] [cursor=pointer]:
+            - /url: /ethic-wear
+          - link "Hoodies |" [ref=f11e908] [cursor=pointer]:
+            - /url: /hoodies
+          - link "Raksha Bandhan Gifts |" [ref=f11e909] [cursor=pointer]:
+            - /url: /shop/rakhi-20
+          - link "Watches |" [ref=f11e910] [cursor=pointer]:
+            - /url: /watches
+          - link "Shoes |" [ref=f11e911] [cursor=pointer]:
+            - /url: /shoes
+          - link "Belts |" [ref=f11e912] [cursor=pointer]:
+            - /url: /belts
+          - link "Swimwear |" [ref=f11e913] [cursor=pointer]:
+            - /url: /swimwear
+          - link "Dhotis |" [ref=f11e914] [cursor=pointer]:
+            - /url: /dhotis
+          - link "Boxers |" [ref=f11e915] [cursor=pointer]:
+            - /url: /boxers
+          - link "Vests |" [ref=f11e916] [cursor=pointer]:
+            - /url: /vests
+          - link "Thermals |" [ref=f11e917] [cursor=pointer]:
+            - /url: /thermals
+          - link "Socks |" [ref=f11e918] [cursor=pointer]:
+            - /url: /socks
+          - link "Shrugs |" [ref=f11e919] [cursor=pointer]:
+            - /url: /shrugs
+          - link "Bracelets |" [ref=f11e920] [cursor=pointer]:
+            - /url: /bracelet
+          - link "Rings |" [ref=f11e921] [cursor=pointer]:
+            - /url: /rings
+          - link "Sunglasses |" [ref=f11e922] [cursor=pointer]:
+            - /url: /sunglasses
+          - link "Headphones |" [ref=f11e923] [cursor=pointer]:
+            - /url: /headphones
+          - link "Wallets |" [ref=f11e924] [cursor=pointer]:
+            - /url: /wallets
+          - link "Helmets |" [ref=f11e925] [cursor=pointer]:
+            - /url: /helmets
+          - link "Caps |" [ref=f11e926] [cursor=pointer]:
+            - /url: /caps
+          - link "Mufflers |" [ref=f11e927] [cursor=pointer]:
+            - /url: /mufflers
+          - link "Gloves |" [ref=f11e928] [cursor=pointer]:
+            - /url: /gloves
+          - link "Ties |" [ref=f11e929] [cursor=pointer]:
+            - /url: /ties
+          - link "Cufflinks |" [ref=f11e930] [cursor=pointer]:
+            - /url: /cufflinks
+          - link "Men Sandals |" [ref=f11e931] [cursor=pointer]:
+            - /url: /men-sandals
+          - link "Floaters |" [ref=f11e932] [cursor=pointer]:
+            - /url: /floaters
+          - link "Flip Flops |" [ref=f11e933] [cursor=pointer]:
+            - /url: /flip-flops
+          - link "Trunks |" [ref=f11e934] [cursor=pointer]:
+            - /url: /trunks
+          - link "Bags" [ref=f11e935] [cursor=pointer]:
+            - /url: /bags
+      - generic [ref=f11e936]:
+        - generic [ref=f11e937]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=f11e938] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=f11e939]: © 2026 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=f11e941] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
+      - generic [ref=f11e942]:
+        - heading [level=1] [ref=f11e943]:
+          - strong [ref=f11e944]: "MEN’S SHOPPING AT MYNTRA: A SUPERIOR EXPERIENCE"
+        - paragraph [ref=f11e945]:
+          - text: Myntra is one of the best sites when it comes to online shopping for men. The finest of material, superior design and unbeatable style go into the making of our men’s shopping collection. Our range of online shopping men’s wear, accessories, footwear and personal care products are second to none. Compared with other men’s shopping sites, Myntra brings you the best price products which won’t hurt your pocket. With seasonal discounts on trendy casual wear,
+          - link "suits" [ref=f11e946] [cursor=pointer]:
+            - /url: /suits
+          - text: ", blazers, sneakers and more, online shopping for men at Myntra just gets even more irresistible!"
+        - heading [level=3] [ref=f11e947]:
+          - strong [ref=f11e948]: "ONLINE SHOPPING FOR MEN: OPTIONS UNLIMITED"
+        - paragraph [ref=f11e949]: "At Myntra, our online shopping fashion for men collection features plenty of options to create multiple outfits. At our men’s online shop we have brought together an exhaustive range of products from the best men’s brands. Here is a list of must-haves from the wide variety of awesome products at Myntra:"
+        - list [ref=f11e950]:
+          - listitem [ref=f11e951]:
+            - text: Opt for a charming yet laid-back look with cool
+            - strong [ref=f11e952]: T-shirts
+            - text: and casual shirts worn with stylish jeans, casual trousers or shorts. Stay sharp and sophisticated with our smart options in formal shirts and trousers. Look dapper when meeting your clients in our smooth suits. Put on trendy blazers for formal occasions. On your online men’s clothes’ shopping journey, make sure you include kurtas, jackets and sherwanis from our festive wear collection. Stay warm and comfortable in sweaters and sweatshirts. Get fit and ready for adventure, with our sports and active wear collection.
+          - listitem [ref=f11e953]:
+            - text: Once you are done with your online men’s clothes’ shopping, make sure you pick up the right accessories to complement your look. Whether you are travelling to work or outside the city our wide variety of bags, backpacks and luggage collection will ensure you are well-packed. Our beautiful
+            - link "watches" [ref=f11e954] [cursor=pointer]:
+              - /url: /watches
+            - text: and
+            - link "smart watches" [ref=f11e955] [cursor=pointer]:
+              - /url: /smart-watches
+            - text: work well to enhance your overall style quotient. Reach out for our sunglasses during the summers – let your eyes stay protected while you opt for maximum swag.
+          - listitem [ref=f11e956]: Bring impeccable style to your shoe closet with our incredible collection of footwear for men. Look classy during formal and semi-formal occasions with derbies, loafers and oxfords. Stay hip and happening in parties with boat shoes, monks and brogues from our casual men’s footwear range. Lead an active lifestyle with sneakers and running shoes from our sports footwear selection. Pick up sandals, floaters and flip-flops for a trip to the beach. We also host socks in our men’s online shopping collection. That’s basically everything under one roof!
+        - paragraph [ref=f11e957]:
+          - text: Make sure you check out fun printed men’s T-shirts featuring your favourite characters from DC Comics and Marvel studios. Relive the magic of your favourite superhero from
+          - link "Justice League" [ref=f11e958] [cursor=pointer]:
+            - /url: /justice-league
+          - text: . Fly high with
+          - link "Superman" [ref=f11e959] [cursor=pointer]:
+            - /url: /superman
+          - text: ", battle the bad guys with"
+          - link "Batman" [ref=f11e960] [cursor=pointer]:
+            - /url: /batman
+          - text: ", or get trendy in lightning-speed with a Flash T-shirt. Grab our cool"
+          - link "Marvel Avengers T-shirts" [ref=f11e961] [cursor=pointer]:
+            - /url: /marvel-tshirts
+          - text: . Stay powered up with the Iron Man, or walk with the warriors in a Thor T-shirt.
+        - paragraph [ref=f11e962]: Our online shopping fashion for mens collection includes even more amazing merchandise such as innerwear, sleepwear, track pants, personal care, wallets, belts and other fashion accessories.
+        - heading [level=3] [ref=f11e963]:
+          - strong [ref=f11e964]: MEN’S SHOPPING MADE EASY AT MYNTRA
+        - paragraph [ref=f11e965]: Myntra is the most convenient men’s online store, what with our simplified shopping and payment procedures. With just a few clicks of the mouse or taps on your smartphone, you can buy your favorites from the best men’s brands right away.

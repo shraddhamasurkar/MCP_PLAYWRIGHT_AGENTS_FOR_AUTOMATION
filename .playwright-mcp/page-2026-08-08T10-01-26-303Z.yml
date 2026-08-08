@@ -1,0 +1,1292 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e3]:
+    - text: "| | |"
+    - generic:
+      - link [ref=f5e5] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f5e6]:
+        - generic [ref=f5e7]:
+          - link "Men" [ref=f5e10] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f5e13] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f5e16] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f5e19] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f5e22] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f5e25] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - generic [ref=f5e27]:
+            - link "Studio" [ref=f5e28] [cursor=pointer]:
+              - /url: /studio/home
+            - superscript [ref=f5e30]: new
+      - generic [ref=f5e31]:
+        - generic [ref=f5e32]: Profile
+        - link "Wishlist":
+          - /url: /wishlist
+          - generic [ref=f5e36] [cursor=pointer]
+        - link "Bag":
+          - /url: /checkout/cart
+          - generic [ref=f5e38] [cursor=pointer]
+      - textbox "Search for products, brands and more" [ref=f5e41]
+  - generic [ref=f5e45]:
+    - main [ref=f5e46]:
+      - list [ref=f5e49]:
+        - listitem [ref=f5e50]:
+          - link "Home" [ref=f5e51] [cursor=pointer]:
+            - /url: /?src=bc
+          - text: /
+        - listitem [ref=f5e52]:
+          - link "Clothing" [ref=f5e53] [cursor=pointer]:
+            - /url: /clothing?src=bc
+          - text: /
+        - listitem [ref=f5e54]: T-shirts For Men & Women
+      - generic [ref=f5e56]:
+        - heading "T-shirts For Men & Women" [level=1] [ref=f5e57]
+        - generic [ref=f5e58]: "- 623441 items"
+      - generic [ref=f5e59]:
+        - generic [ref=f5e62]:
+          - generic [ref=f5e63]: FILTERS
+          - list [ref=f5e65]:
+            - listitem [ref=f5e66]:
+              - generic [ref=f5e67] [cursor=pointer]: Men
+            - listitem [ref=f5e68]:
+              - generic [ref=f5e69] [cursor=pointer]: Women
+            - listitem [ref=f5e70]:
+              - generic [ref=f5e71] [cursor=pointer]: Boys
+            - listitem [ref=f5e72]:
+              - generic [ref=f5e73] [cursor=pointer]: Girls
+          - generic [ref=f5e74]:
+            - generic [ref=f5e75]: Categories
+            - list [ref=f5e76]:
+              - listitem [ref=f5e77]:
+                - generic [ref=f5e78] [cursor=pointer]:
+                  - text: Tshirts
+                  - generic [ref=f5e79]: (617758)
+              - listitem [ref=f5e81]:
+                - generic [ref=f5e82] [cursor=pointer]:
+                  - text: Lounge Tshirts
+                  - generic [ref=f5e83]: (5682)
+              - listitem [ref=f5e85]:
+                - generic [ref=f5e86] [cursor=pointer]:
+                  - text: Tshirts Smart
+                  - generic [ref=f5e87]: (1)
+          - generic [ref=f5e89]:
+            - generic [ref=f5e90]: Brand
+            - generic [ref=f5e92] [cursor=pointer]
+            - list [ref=f5e93]:
+              - listitem [ref=f5e94]:
+                - generic [ref=f5e95] [cursor=pointer]:
+                  - text: Seekbuylove
+                  - generic [ref=f5e96]: (40535)
+              - listitem [ref=f5e98]:
+                - generic [ref=f5e99] [cursor=pointer]:
+                  - text: WOOSTRO
+                  - generic [ref=f5e100]: (11194)
+              - listitem [ref=f5e102]:
+                - generic [ref=f5e103] [cursor=pointer]:
+                  - text: Moda Rapido
+                  - generic [ref=f5e104]: (10533)
+              - listitem [ref=f5e106]:
+                - generic [ref=f5e107] [cursor=pointer]:
+                  - text: UDNAG
+                  - generic [ref=f5e108]: (10048)
+              - listitem [ref=f5e110]:
+                - generic [ref=f5e111] [cursor=pointer]:
+                  - text: Roadster
+                  - generic [ref=f5e112]: (9943)
+              - listitem [ref=f5e114]:
+                - generic [ref=f5e115] [cursor=pointer]:
+                  - text: Aseria
+                  - generic [ref=f5e116]: (9557)
+              - listitem [ref=f5e118]:
+                - generic [ref=f5e119] [cursor=pointer]:
+                  - text: Caseria
+                  - generic [ref=f5e120]: (7472)
+              - listitem [ref=f5e122]:
+                - generic [ref=f5e123] [cursor=pointer]:
+                  - text: BAESD
+                  - generic [ref=f5e124]: (6917)
+            - generic [ref=f5e126] [cursor=pointer]: + 3590 more
+          - generic [ref=f5e127]:
+            - generic [ref=f5e128]: Price
+            - generic [ref=f5e130]:
+              - generic [ref=f5e131]:
+                - button [ref=f5e134]
+                - button [ref=f5e136]
+              - generic [ref=f5e138]: ₹0 - ₹10,000+
+          - generic [ref=f5e139]:
+            - generic [ref=f5e140]: Color
+            - generic [ref=f5e142] [cursor=pointer]
+            - list [ref=f5e143]:
+              - listitem [ref=f5e144]:
+                - generic [ref=f5e145] [cursor=pointer]:
+                  - text: Black
+                  - generic [ref=f5e147]: (109584)
+              - listitem [ref=f5e149]:
+                - generic [ref=f5e150] [cursor=pointer]:
+                  - text: White
+                  - generic [ref=f5e152]: (105533)
+              - listitem [ref=f5e154]:
+                - generic [ref=f5e155] [cursor=pointer]:
+                  - text: Blue
+                  - generic [ref=f5e157]: (55553)
+              - listitem [ref=f5e159]:
+                - generic [ref=f5e160] [cursor=pointer]:
+                  - text: Green
+                  - generic [ref=f5e162]: (37220)
+              - listitem [ref=f5e164]:
+                - generic [ref=f5e165] [cursor=pointer]:
+                  - text: Navy Blue
+                  - generic [ref=f5e167]: (31911)
+              - listitem [ref=f5e169]:
+                - generic [ref=f5e170] [cursor=pointer]:
+                  - text: Grey
+                  - generic [ref=f5e172]: (30584)
+              - listitem [ref=f5e174]:
+                - generic [ref=f5e175] [cursor=pointer]:
+                  - text: Red
+                  - generic [ref=f5e177]: (28354)
+            - generic [ref=f5e179] [cursor=pointer]: + 45 more
+          - generic [ref=f5e181]:
+            - generic [ref=f5e182]: Discount Range
+            - list [ref=f5e183]:
+              - listitem [ref=f5e184]:
+                - generic [ref=f5e185] [cursor=pointer]: 10% and above
+              - listitem [ref=f5e186]:
+                - generic [ref=f5e187] [cursor=pointer]: 20% and above
+              - listitem [ref=f5e188]:
+                - generic [ref=f5e189] [cursor=pointer]: 30% and above
+              - listitem [ref=f5e190]:
+                - generic [ref=f5e191] [cursor=pointer]: 40% and above
+              - listitem [ref=f5e192]:
+                - generic [ref=f5e193] [cursor=pointer]: 50% and above
+              - listitem [ref=f5e194]:
+                - generic [ref=f5e195] [cursor=pointer]: 60% and above
+              - listitem [ref=f5e196]:
+                - generic [ref=f5e197] [cursor=pointer]: 70% and above
+              - listitem [ref=f5e198]:
+                - generic [ref=f5e199] [cursor=pointer]: 80% and above
+              - listitem [ref=f5e200]:
+                - generic [ref=f5e201] [cursor=pointer]: 90% and above
+        - generic [ref=f5e203]:
+          - generic [ref=f5e206]:
+            - generic [ref=f5e207]: "Sort by : Recommended"
+            - list [ref=f5e213]:
+              - listitem [ref=f5e214] [cursor=pointer]:
+                - heading "Bundles" [level=4] [ref=f5e216]
+              - listitem [ref=f5e218] [cursor=pointer]:
+                - heading "Country of Origin" [level=4] [ref=f5e220]
+              - listitem [ref=f5e222] [cursor=pointer]:
+                - heading "Size" [level=4] [ref=f5e224]
+              - listitem
+          - generic [ref=f5e227]:
+            - list [ref=f5e228]:
+              - listitem [ref=f5e229]:
+                - generic [ref=f5e230]:
+                  - generic [ref=f5e231]: "4.3"
+                  - generic [ref=f5e233]:
+                    - generic [ref=f5e234]: "|"
+                    - text: 3.5k
+                - generic [ref=f5e235]: AD
+                - link "DAMENSCH Men Solid Raw Edge Premium Cotton Regular Fit T-Shirt DAMENSCH Raw Edge Crew T-shirt Rs. 799Rs. 890(10% OFF)" [ref=f5e236] [cursor=pointer]:
+                  - /url: tshirts/damensch/damensch-men-solid-raw-edge-premium-cotton-regular-fit-t-shirt/19190492/buy
+                  - img "DAMENSCH Men Solid Raw Edge Premium Cotton Regular Fit T-Shirt" [ref=f5e242]
+                  - generic [ref=f5e243]:
+                    - heading "DAMENSCH" [level=3] [ref=f5e244]
+                    - heading "Raw Edge Crew T-shirt" [level=4] [ref=f5e245]
+                    - generic [ref=f5e246]:
+                      - generic [ref=f5e247]:
+                        - generic [ref=f5e248]: Rs. 799
+                        - generic [ref=f5e249]: Rs. 890
+                      - text: (10% OFF)
+              - listitem [ref=f5e250]:
+                - generic [ref=f5e251]:
+                  - generic [ref=f5e252]: "4.8"
+                  - generic [ref=f5e254]:
+                    - generic [ref=f5e255]: "|"
+                    - text: "25"
+                - generic [ref=f5e256]: AD
+                - link "RARE ONES Boys Graphic Printed Cotton T-shirt RARE ONES Boys Printed Cotton T-shirt Rs. 549Rs. 999(45% OFF) Only Few Left!" [ref=f5e257] [cursor=pointer]:
+                  - /url: tshirts/rare+ones/rare-ones-boys-graphic-printed-cotton-t-shirt/37259910/buy
+                  - img "RARE ONES Boys Graphic Printed Cotton T-shirt" [ref=f5e263]
+                  - generic [ref=f5e264]:
+                    - heading "RARE ONES" [level=3] [ref=f5e265]
+                    - heading "Boys Printed Cotton T-shirt" [level=4] [ref=f5e266]
+                    - generic [ref=f5e267]:
+                      - generic [ref=f5e268]:
+                        - generic [ref=f5e269]: Rs. 549
+                        - generic [ref=f5e270]: Rs. 999
+                      - text: (45% OFF)
+                    - generic [ref=f5e271]: Only Few Left!
+              - listitem [ref=f5e272]:
+                - generic [ref=f5e273]:
+                  - generic [ref=f5e274]: "4.4"
+                  - generic [ref=f5e276]:
+                    - generic [ref=f5e277]: "|"
+                    - text: 28.4k
+                - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt Levis Solid Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e278] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027436/buy
+                  - img "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e284]
+                  - generic [ref=f5e285]:
+                    - heading "Levis" [level=3] [ref=f5e286]
+                    - heading "Solid Lounge T-shirt" [level=4] [ref=f5e287]
+                    - generic [ref=f5e288]:
+                      - generic [ref=f5e289]:
+                        - generic [ref=f5e290]: Rs. 395
+                        - generic [ref=f5e291]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e292]:
+                - generic [ref=f5e293]:
+                  - generic [ref=f5e294]: "4.4"
+                  - generic [ref=f5e296]:
+                    - generic [ref=f5e297]: "|"
+                    - text: 28.4k
+                - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt Levis Solid Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e298] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027432/buy
+                  - img "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e304]
+                  - generic [ref=f5e305]:
+                    - heading "Levis" [level=3] [ref=f5e306]
+                    - heading "Solid Lounge T-shirt" [level=4] [ref=f5e307]
+                    - generic [ref=f5e308]:
+                      - generic [ref=f5e309]:
+                        - generic [ref=f5e310]: Rs. 395
+                        - generic [ref=f5e311]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e312]:
+                - generic [ref=f5e313]:
+                  - generic [ref=f5e314]: "4.5"
+                  - generic [ref=f5e316]:
+                    - generic [ref=f5e317]: "|"
+                    - text: 1.8k
+                - generic [ref=f5e318]: AD
+                - link "The Souled Store Men Regular Fit Looney Tunes Printed Cream T-Shirts The Souled Store Men Printed Cotton T-shirt Rs. 799Rs. 999(20% OFF)" [ref=f5e319] [cursor=pointer]:
+                  - /url: tshirts/the+souled+store/the-souled-store-men-regular-fit-looney-tunes-printed-cream-t-shirts/35143373/buy
+                  - img "The Souled Store Men Regular Fit Looney Tunes Printed Cream T-Shirts" [ref=f5e325]
+                  - generic [ref=f5e326]:
+                    - heading "The Souled Store" [level=3] [ref=f5e327]
+                    - heading "Men Printed Cotton T-shirt" [level=4] [ref=f5e328]
+                    - generic [ref=f5e329]:
+                      - generic [ref=f5e330]:
+                        - generic [ref=f5e331]: Rs. 799
+                        - generic [ref=f5e332]: Rs. 999
+                      - text: (20% OFF)
+              - listitem [ref=f5e333]:
+                - generic [ref=f5e334]:
+                  - generic [ref=f5e335]: "4.4"
+                  - generic [ref=f5e337]:
+                    - generic [ref=f5e338]: "|"
+                    - text: 28.4k
+                - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt Levis Solid Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e339] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027418/buy
+                  - img "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e345]
+                  - generic [ref=f5e346]:
+                    - heading "Levis" [level=3] [ref=f5e347]
+                    - heading "Solid Lounge T-shirt" [level=4] [ref=f5e348]
+                    - generic [ref=f5e349]:
+                      - generic [ref=f5e350]:
+                        - generic [ref=f5e351]: Rs. 395
+                        - generic [ref=f5e352]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e353]:
+                - link "Leotude Men Typography Printed T-shirt Leotude Men Typography Printed T-shirt Rs. 539Rs. 1099(51% OFF)" [ref=f5e354] [cursor=pointer]:
+                  - /url: tshirts/leotude/leotude-men-typography-printed-t-shirt/43427240/buy
+                  - img "Leotude Men Typography Printed T-shirt" [ref=f5e360]
+                  - generic [ref=f5e361]:
+                    - heading "Leotude" [level=3] [ref=f5e362]
+                    - heading "Men Typography Printed T-shirt" [level=4] [ref=f5e363]
+                    - generic [ref=f5e364]:
+                      - generic [ref=f5e365]:
+                        - generic [ref=f5e366]: Rs. 539
+                        - generic [ref=f5e367]: Rs. 1099
+                      - text: (51% OFF)
+              - listitem [ref=f5e368]:
+                - generic [ref=f5e369]:
+                  - generic [ref=f5e370]: "4.5"
+                  - generic [ref=f5e372]:
+                    - generic [ref=f5e373]: "|"
+                    - text: 2k
+                - generic [ref=f5e374]: AD
+                - link "H&M Cotton T-shirt H&M Cotton T-shirt Rs. 319Rs. 499(36% OFF)" [ref=f5e375] [cursor=pointer]:
+                  - /url: tshirts/h%26m/hm-cotton-t-shirt/40838480/buy
+                  - img "H&M Cotton T-shirt" [ref=f5e381]
+                  - generic [ref=f5e382]:
+                    - heading "H&M" [level=3] [ref=f5e383]
+                    - heading "Cotton T-shirt" [level=4] [ref=f5e384]
+                    - generic [ref=f5e385]:
+                      - generic [ref=f5e386]:
+                        - generic [ref=f5e387]: Rs. 319
+                        - generic [ref=f5e388]: Rs. 499
+                      - text: (36% OFF)
+              - listitem [ref=f5e389]:
+                - generic [ref=f5e390]:
+                  - generic [ref=f5e391]: "4.4"
+                  - generic [ref=f5e393]:
+                    - generic [ref=f5e394]: "|"
+                    - text: 5.8k
+                - link "Pepe Jeans Men Crew Neck Relaxed Fit Lounge Tshirt Pepe Jeans Crew Neck Lounge Tshirt Rs. 399Rs. 799(50% OFF)" [ref=f5e395] [cursor=pointer]:
+                  - /url: lounge-tshirts/pepe+jeans/pepe-jeans-men-crew-neck-relaxed-fit-lounge-tshirt/32762106/buy
+                  - img "Pepe Jeans Men Crew Neck Relaxed Fit Lounge Tshirt" [ref=f5e401]
+                  - generic [ref=f5e402]:
+                    - heading "Pepe Jeans" [level=3] [ref=f5e403]
+                    - heading "Crew Neck Lounge Tshirt" [level=4] [ref=f5e404]
+                    - generic [ref=f5e405]:
+                      - generic [ref=f5e406]:
+                        - generic [ref=f5e407]: Rs. 399
+                        - generic [ref=f5e408]: Rs. 799
+                      - text: (50% OFF)
+              - listitem [ref=f5e409]:
+                - generic [ref=f5e410]:
+                  - generic [ref=f5e411]: "4.4"
+                  - generic [ref=f5e413]:
+                    - generic [ref=f5e414]: "|"
+                    - text: 28.4k
+                - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt Levis Solid Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e415] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027422/buy
+                  - img "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e421]
+                  - generic [ref=f5e422]:
+                    - heading "Levis" [level=3] [ref=f5e423]
+                    - heading "Solid Lounge T-shirt" [level=4] [ref=f5e424]
+                    - generic [ref=f5e425]:
+                      - generic [ref=f5e426]:
+                        - generic [ref=f5e427]: Rs. 395
+                        - generic [ref=f5e428]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e429]:
+                - generic [ref=f5e430]:
+                  - generic [ref=f5e431]: "3.4"
+                  - generic [ref=f5e433]:
+                    - generic [ref=f5e434]: "|"
+                    - text: "5"
+                - generic [ref=f5e435]: AD
+                - link "Ed-a-Mamma Boys Typography T-shirt Ed-a-Mamma Boys Typography T-shirt Rs. 168Rs. 399(58% OFF)" [ref=f5e436] [cursor=pointer]:
+                  - /url: tshirts/ed-a-mamma/ed-a-mamma-boys-typography-t-shirt/42800036/buy
+                  - img "Ed-a-Mamma Boys Typography T-shirt" [ref=f5e442]
+                  - generic [ref=f5e443]:
+                    - heading "Ed-a-Mamma" [level=3] [ref=f5e444]
+                    - heading "Boys Typography T-shirt" [level=4] [ref=f5e445]
+                    - generic [ref=f5e446]:
+                      - generic [ref=f5e447]:
+                        - generic [ref=f5e448]: Rs. 168
+                        - generic [ref=f5e449]: Rs. 399
+                      - text: (58% OFF)
+              - listitem [ref=f5e450]:
+                - generic [ref=f5e451]:
+                  - generic [ref=f5e452]: "4.4"
+                  - generic [ref=f5e454]:
+                    - generic [ref=f5e455]: "|"
+                    - text: 4.9k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e456] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-regular-fit-short-sleeves-soft-breathable-lounge-tshirt/29638038/buy
+                  - generic [ref=f5e461]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e462]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e463]
+                    - generic [ref=f5e464]:
+                      - generic [ref=f5e465]:
+                        - generic [ref=f5e466]: Rs. 401
+                        - generic [ref=f5e467]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e468]:
+                - link "JUST ROAR Men Colourblocked T-shirt Rs. 399Rs. 1099(64% OFF)" [ref=f5e469] [cursor=pointer]:
+                  - /url: tshirts/just+roar/just-roar-men-colourblocked-drop-shoulder-sleeves-t-shirt/43703534/buy
+                  - generic [ref=f5e474]:
+                    - heading "JUST ROAR" [level=3] [ref=f5e475]
+                    - heading "Men Colourblocked T-shirt" [level=4] [ref=f5e476]
+                    - generic [ref=f5e477]:
+                      - generic [ref=f5e478]:
+                        - generic [ref=f5e479]: Rs. 399
+                        - generic [ref=f5e480]: Rs. 1099
+                      - text: (64% OFF)
+              - listitem [ref=f5e481]:
+                - generic [ref=f5e482]: AD
+                - link "French Connection Polo Pure Cotton T-shirt Rs. 699Rs. 1999(65% OFF)" [ref=f5e483] [cursor=pointer]:
+                  - /url: tshirts/french+connection/french-connection-polo-collar-pure-cotton-t-shirt/40243824/buy
+                  - generic [ref=f5e488]:
+                    - heading "French Connection" [level=3] [ref=f5e489]
+                    - heading "Polo Pure Cotton T-shirt" [level=4] [ref=f5e490]
+                    - generic [ref=f5e491]:
+                      - generic [ref=f5e492]:
+                        - generic [ref=f5e493]: Rs. 699
+                        - generic [ref=f5e494]: Rs. 1999
+                      - text: (65% OFF)
+              - listitem [ref=f5e495]:
+                - generic [ref=f5e496]:
+                  - generic [ref=f5e497]: "4.4"
+                  - generic [ref=f5e499]:
+                    - generic [ref=f5e500]: "|"
+                    - text: 5.8k
+                - link "Pepe Jeans Crew Neck Lounge Tshirt Rs. 399Rs. 799(50% OFF)" [ref=f5e501] [cursor=pointer]:
+                  - /url: lounge-tshirts/pepe+jeans/pepe-jeans-men-crew-neck-relaxed-fit-lounge-tshirt/33353185/buy
+                  - generic [ref=f5e506]:
+                    - heading "Pepe Jeans" [level=3] [ref=f5e507]
+                    - heading "Crew Neck Lounge Tshirt" [level=4] [ref=f5e508]
+                    - generic [ref=f5e509]:
+                      - generic [ref=f5e510]:
+                        - generic [ref=f5e511]: Rs. 399
+                        - generic [ref=f5e512]: Rs. 799
+                      - text: (50% OFF)
+              - listitem [ref=f5e513]:
+                - generic [ref=f5e514]:
+                  - generic [ref=f5e515]: "4.4"
+                  - generic [ref=f5e517]:
+                    - generic [ref=f5e518]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 497Rs. 599(17% OFF) Only Few Left!" [ref=f5e519] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-short-sleeves-soft-breathable-lounge-tshirt/30104750/buy
+                  - generic [ref=f5e524]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e525]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e526]
+                    - generic [ref=f5e527]:
+                      - generic [ref=f5e528]:
+                        - generic [ref=f5e529]: Rs. 497
+                        - generic [ref=f5e530]: Rs. 599
+                      - text: (17% OFF)
+                    - generic [ref=f5e531]: Only Few Left!
+              - listitem [ref=f5e532]:
+                - generic [ref=f5e533]:
+                  - generic [ref=f5e534]: "4.3"
+                  - generic [ref=f5e536]:
+                    - generic [ref=f5e537]: "|"
+                    - text: 1.7k
+                - generic [ref=f5e538]: AD
+                - link "U.S. Polo Assn. Men Colourblocked T-shirt Rs. 619Rs. 999(38% OFF)" [ref=f5e539] [cursor=pointer]:
+                  - /url: tshirts/u.s.+polo+assn./us-polo-assn-men-colourblocked-cotton-t-shirt/20611734/buy
+                  - generic [ref=f5e544]:
+                    - heading "U.S. Polo Assn." [level=3] [ref=f5e545]
+                    - heading "Men Colourblocked T-shirt" [level=4] [ref=f5e546]
+                    - generic [ref=f5e547]:
+                      - generic [ref=f5e548]:
+                        - generic [ref=f5e549]: Rs. 619
+                        - generic [ref=f5e550]: Rs. 999
+                      - text: (38% OFF)
+              - listitem [ref=f5e551]:
+                - link "NEW Ginger by Lifestyle Printed Cotton Lounge Tshirt Rs. 339Rs. 399(15% OFF)" [ref=f5e552] [cursor=pointer]:
+                  - /url: lounge-tshirts/ginger+by+lifestyle/ginger-by-lifestyle-printed-pure-cotton-round-neck--lounge-tshirt/43084777/buy
+                  - generic [ref=f5e553]: NEW
+                  - generic [ref=f5e558]:
+                    - heading "Ginger by Lifestyle" [level=3] [ref=f5e559]
+                    - heading "Printed Cotton Lounge Tshirt" [level=4] [ref=f5e560]
+                    - generic [ref=f5e561]:
+                      - generic [ref=f5e562]:
+                        - generic [ref=f5e563]: Rs. 339
+                        - generic [ref=f5e564]: Rs. 399
+                      - text: (15% OFF)
+              - listitem [ref=f5e565]:
+                - link "CHROVEL Men Polo Collar T-shirt Rs. 569Rs. 1499(62% OFF)" [ref=f5e566] [cursor=pointer]:
+                  - /url: tshirts/chrovel/chrovel-men-embroidered-short-sleeves-polo-collar-t-shirt/44467153/buy
+                  - generic [ref=f5e571]:
+                    - heading "CHROVEL" [level=3] [ref=f5e572]
+                    - heading "Men Polo Collar T-shirt" [level=4] [ref=f5e573]
+                    - generic [ref=f5e574]:
+                      - generic [ref=f5e575]:
+                        - generic [ref=f5e576]: Rs. 569
+                        - generic [ref=f5e577]: Rs. 1499
+                      - text: (62% OFF)
+              - listitem [ref=f5e578]:
+                - generic [ref=f5e579]:
+                  - generic [ref=f5e580]: "4.5"
+                  - generic [ref=f5e582]:
+                    - generic [ref=f5e583]: "|"
+                    - text: 4.2k
+                - generic [ref=f5e584]: AD
+                - link "H&M Printed Cotton T-shirt Rs. 279Rs. 399(30% OFF)" [ref=f5e585] [cursor=pointer]:
+                  - /url: tshirts/h%26m/hm-printed-cotton-t-shirt/41419111/buy
+                  - generic [ref=f5e590]:
+                    - heading "H&M" [level=3] [ref=f5e591]
+                    - heading "Printed Cotton T-shirt" [level=4] [ref=f5e592]
+                    - generic [ref=f5e593]:
+                      - generic [ref=f5e594]:
+                        - generic [ref=f5e595]: Rs. 279
+                        - generic [ref=f5e596]: Rs. 399
+                      - text: (30% OFF)
+              - listitem [ref=f5e597]:
+                - generic [ref=f5e598]:
+                  - generic [ref=f5e599]: "4.4"
+                  - generic [ref=f5e601]:
+                    - generic [ref=f5e602]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 497Rs. 599(17% OFF) Only Few Left!" [ref=f5e603] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-short-sleeves-lounge-tshirt/30104741/buy
+                  - generic [ref=f5e608]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e609]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e610]
+                    - generic [ref=f5e611]:
+                      - generic [ref=f5e612]:
+                        - generic [ref=f5e613]: Rs. 497
+                        - generic [ref=f5e614]: Rs. 599
+                      - text: (17% OFF)
+                    - generic [ref=f5e615]: Only Few Left!
+              - listitem [ref=f5e616]:
+                - generic [ref=f5e617]:
+                  - generic [ref=f5e618]: "4.4"
+                  - generic [ref=f5e620]:
+                    - generic [ref=f5e621]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e622] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-soft-breathable-lounge-tshirt/29638018/buy
+                  - generic [ref=f5e627]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e628]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e629]
+                    - generic [ref=f5e630]:
+                      - generic [ref=f5e631]:
+                        - generic [ref=f5e632]: Rs. 401
+                        - generic [ref=f5e633]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e634]:
+                - generic [ref=f5e635]:
+                  - generic [ref=f5e636]: "4.6"
+                  - generic [ref=f5e638]:
+                    - generic [ref=f5e639]: "|"
+                    - text: "77"
+                - generic [ref=f5e640]: AD
+                - link "Bewakoof Printed Pure Cotton T-Shirt Rs. 599Rs. 1599(63% OFF)" [ref=f5e641] [cursor=pointer]:
+                  - /url: tshirts/bewakoof/bewakoof-oversized-coffee-on-the-rocks-graphic-printed-pure-cotton-t-shirt/34025871/buy
+                  - generic [ref=f5e646]:
+                    - heading "Bewakoof" [level=3] [ref=f5e647]
+                    - heading "Printed Pure Cotton T-Shirt" [level=4] [ref=f5e648]
+                    - generic [ref=f5e649]:
+                      - generic [ref=f5e650]:
+                        - generic [ref=f5e651]: Rs. 599
+                        - generic [ref=f5e652]: Rs. 1599
+                      - text: (63% OFF)
+              - listitem [ref=f5e653]:
+                - generic [ref=f5e654]:
+                  - generic [ref=f5e655]: "4.4"
+                  - generic [ref=f5e657]:
+                    - generic [ref=f5e658]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e659] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-short-sleeves-lounge-tshirt/30104739/buy
+                  - generic [ref=f5e664]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e665]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e666]
+                    - generic [ref=f5e667]:
+                      - generic [ref=f5e668]:
+                        - generic [ref=f5e669]: Rs. 401
+                        - generic [ref=f5e670]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e671]:
+                - link "Wineberry Sleeveless T-Shirt Rs. 389Rs. 1399(72% OFF)" [ref=f5e672] [cursor=pointer]:
+                  - /url: tshirts/wineberry/wineberry-women-typography-printed-t-shirt/44702142/buy
+                  - generic [ref=f5e677]:
+                    - heading "Wineberry" [level=3] [ref=f5e678]
+                    - heading "Sleeveless T-Shirt" [level=4] [ref=f5e679]
+                    - generic [ref=f5e680]:
+                      - generic [ref=f5e681]:
+                        - generic [ref=f5e682]: Rs. 389
+                        - generic [ref=f5e683]: Rs. 1399
+                      - text: (72% OFF)
+              - listitem [ref=f5e684]:
+                - generic [ref=f5e685]:
+                  - generic [ref=f5e686]: "4.4"
+                  - generic [ref=f5e688]:
+                    - generic [ref=f5e689]: "|"
+                    - text: "759"
+                - generic [ref=f5e690]: AD
+                - link "French Connection Pure Cotton Polo T-shirt Rs. 593Rs. 1799(67% OFF)" [ref=f5e691] [cursor=pointer]:
+                  - /url: tshirts/french+connection/french-connection-polo-collar-pure-cotton-t-shirt/24095892/buy
+                  - generic [ref=f5e696]:
+                    - heading "French Connection" [level=3] [ref=f5e697]
+                    - heading "Pure Cotton Polo T-shirt" [level=4] [ref=f5e698]
+                    - generic [ref=f5e699]:
+                      - generic [ref=f5e700]:
+                        - generic [ref=f5e701]: Rs. 593
+                        - generic [ref=f5e702]: Rs. 1799
+                      - text: (67% OFF)
+              - listitem [ref=f5e703]:
+                - generic [ref=f5e704]:
+                  - generic [ref=f5e705]: "4.4"
+                  - generic [ref=f5e707]:
+                    - generic [ref=f5e708]: "|"
+                    - text: 28.4k
+                - link "Levis Solid Round Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e709] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027428/buy
+                  - generic [ref=f5e714]:
+                    - heading "Levis" [level=3] [ref=f5e715]
+                    - heading "Solid Round Lounge T-shirt" [level=4] [ref=f5e716]
+                    - generic [ref=f5e717]:
+                      - generic [ref=f5e718]:
+                        - generic [ref=f5e719]: Rs. 395
+                        - generic [ref=f5e720]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e721]:
+                - generic [ref=f5e722]:
+                  - generic [ref=f5e723]: "4.4"
+                  - generic [ref=f5e725]:
+                    - generic [ref=f5e726]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e727] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-short-sleeves-lounge-tshirt/29638020/buy
+                  - generic [ref=f5e732]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e733]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e734]
+                    - generic [ref=f5e735]:
+                      - generic [ref=f5e736]:
+                        - generic [ref=f5e737]: Rs. 401
+                        - generic [ref=f5e738]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e739]:
+                - generic [ref=f5e740]:
+                  - generic [ref=f5e741]: "4.6"
+                  - generic [ref=f5e743]:
+                    - generic [ref=f5e744]: "|"
+                    - text: "210"
+                - generic [ref=f5e745]: AD
+                - link "HRX by Hrithik Roshan Rapid Dry Training T-shirt Rs. 239Rs. 599(60% OFF)" [ref=f5e746] [cursor=pointer]:
+                  - /url: tshirts/hrx+by+hrithik+roshan/hrx-by-hrithik-roshan-rapid-dry-training-t-shirt/38662699/buy
+                  - generic [ref=f5e751]:
+                    - heading "HRX by Hrithik Roshan" [level=3] [ref=f5e752]
+                    - heading "Rapid Dry Training T-shirt" [level=4] [ref=f5e753]
+                    - generic [ref=f5e754]:
+                      - generic [ref=f5e755]:
+                        - generic [ref=f5e756]: Rs. 239
+                        - generic [ref=f5e757]: Rs. 599
+                      - text: (60% OFF)
+              - listitem [ref=f5e758]:
+                - generic [ref=f5e759]:
+                  - generic [ref=f5e760]: "4.4"
+                  - generic [ref=f5e762]:
+                    - generic [ref=f5e763]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e764] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-soft-breathable-lounge-tshirt/30104743/buy
+                  - generic [ref=f5e769]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e770]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e771]
+                    - generic [ref=f5e772]:
+                      - generic [ref=f5e773]:
+                        - generic [ref=f5e774]: Rs. 401
+                        - generic [ref=f5e775]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e776]:
+                - link "STARWORD Women Typography Printed T-shirt Rs. 335Rs. 1999(83% OFF)" [ref=f5e777] [cursor=pointer]:
+                  - /url: tshirts/starword/starword-women-typography-printed-t-shirt/42744838/buy
+                  - generic [ref=f5e782]:
+                    - heading "STARWORD" [level=3] [ref=f5e783]
+                    - heading "Women Typography Printed T-shirt" [level=4] [ref=f5e784]
+                    - generic [ref=f5e785]:
+                      - generic [ref=f5e786]:
+                        - generic [ref=f5e787]: Rs. 335
+                        - generic [ref=f5e788]: Rs. 1999
+                      - text: (83% OFF)
+              - listitem [ref=f5e789]:
+                - generic [ref=f5e790]:
+                  - generic [ref=f5e791]: "4.4"
+                  - generic [ref=f5e793]:
+                    - generic [ref=f5e794]: "|"
+                    - text: "19"
+                - generic [ref=f5e795]: AD
+                - link "H&M Boys Typography Printed T-shirt Rs. 349Rs. 499(30% OFF) Only Few Left!" [ref=f5e796] [cursor=pointer]:
+                  - /url: tshirts/h%26m/hm-boys-typography-printed-t-shirt/43745469/buy
+                  - generic [ref=f5e801]:
+                    - heading "H&M" [level=3] [ref=f5e802]
+                    - heading "Boys Typography Printed T-shirt" [level=4] [ref=f5e803]
+                    - generic [ref=f5e804]:
+                      - generic [ref=f5e805]:
+                        - generic [ref=f5e806]: Rs. 349
+                        - generic [ref=f5e807]: Rs. 499
+                      - text: (30% OFF)
+                    - generic [ref=f5e808]: Only Few Left!
+              - listitem [ref=f5e809]:
+                - generic [ref=f5e810]:
+                  - generic [ref=f5e811]: "4.4"
+                  - generic [ref=f5e813]:
+                    - generic [ref=f5e814]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 497Rs. 599(17% OFF)" [ref=f5e815] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-innerwear-men-cotton-crew-neck-solid-lounge-tshirt-regular-fit-short-sleeves-/29638004/buy
+                  - generic [ref=f5e820]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e821]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e822]
+                    - generic [ref=f5e823]:
+                      - generic [ref=f5e824]:
+                        - generic [ref=f5e825]: Rs. 497
+                        - generic [ref=f5e826]: Rs. 599
+                      - text: (17% OFF)
+              - listitem [ref=f5e827]:
+                - generic [ref=f5e828]:
+                  - generic [ref=f5e829]: "4.4"
+                  - generic [ref=f5e831]:
+                    - generic [ref=f5e832]: "|"
+                    - text: 1.4k
+                - link "U.S. Polo Assn. Pure Cotton Lounge Tshirt Rs. 679Rs. 849(20% OFF)" [ref=f5e833] [cursor=pointer]:
+                  - /url: lounge-tshirts/u.s.+polo+assn./us-polo-assn-men-pure-cotton-round-neck-moisture-wicking-lounge-tshirt/36468841/buy
+                  - generic [ref=f5e838]:
+                    - heading "U.S. Polo Assn." [level=3] [ref=f5e839]
+                    - heading "Pure Cotton Lounge Tshirt" [level=4] [ref=f5e840]
+                    - generic [ref=f5e841]:
+                      - generic [ref=f5e842]:
+                        - generic [ref=f5e843]: Rs. 679
+                        - generic [ref=f5e844]: Rs. 849
+                      - text: (20% OFF)
+              - listitem [ref=f5e845]:
+                - generic [ref=f5e846]:
+                  - generic [ref=f5e847]: "4.5"
+                  - generic [ref=f5e849]:
+                    - generic [ref=f5e850]: "|"
+                    - text: "259"
+                - generic [ref=f5e851]: AD
+                - link "Peter England Striped Polo Collar T-shirt Rs. 727Rs. 1399(48% OFF)" [ref=f5e852] [cursor=pointer]:
+                  - /url: tshirts/peter+england/peter-england-striped-polo-collar-t-shirt/41505884/buy
+                  - generic [ref=f5e857]:
+                    - heading "Peter England" [level=3] [ref=f5e858]
+                    - heading "Striped Polo Collar T-shirt" [level=4] [ref=f5e859]
+                    - generic [ref=f5e860]:
+                      - generic [ref=f5e861]:
+                        - generic [ref=f5e862]: Rs. 727
+                        - generic [ref=f5e863]: Rs. 1399
+                      - text: (48% OFF)
+              - listitem [ref=f5e864]:
+                - generic [ref=f5e865]:
+                  - generic [ref=f5e866]: "4.4"
+                  - generic [ref=f5e868]:
+                    - generic [ref=f5e869]: "|"
+                    - text: 5.8k
+                - link "Pepe Jeans Crew Neck Lounge Tshirt Rs. 503Rs. 799(37% OFF)" [ref=f5e870] [cursor=pointer]:
+                  - /url: lounge-tshirts/pepe+jeans/pepe-jeans-men-crew-neck-relaxed-fit-lounge-tshirt/32762104/buy
+                  - generic [ref=f5e875]:
+                    - heading "Pepe Jeans" [level=3] [ref=f5e876]
+                    - heading "Crew Neck Lounge Tshirt" [level=4] [ref=f5e877]
+                    - generic [ref=f5e878]:
+                      - generic [ref=f5e879]:
+                        - generic [ref=f5e880]: Rs. 503
+                        - generic [ref=f5e881]: Rs. 799
+                      - text: (37% OFF)
+              - listitem [ref=f5e882]:
+                - link "YK Marvel Boys Printed T-shirt Rs. 368Rs. 899(59% OFF)" [ref=f5e883] [cursor=pointer]:
+                  - /url: tshirts/yk+marvel/yk-marvel-boys-printed-t-shirt/43854805/buy
+                  - generic [ref=f5e888]:
+                    - heading "YK Marvel" [level=3] [ref=f5e889]
+                    - heading "Boys Printed T-shirt" [level=4] [ref=f5e890]
+                    - generic [ref=f5e891]:
+                      - generic [ref=f5e892]:
+                        - generic [ref=f5e893]: Rs. 368
+                        - generic [ref=f5e894]: Rs. 899
+                      - text: (59% OFF)
+              - listitem [ref=f5e895]:
+                - generic [ref=f5e896]: AD
+                - link "Bene Kleed Graphic Sleevesless Printed T-shirt Rs. 599Rs. 799(25% OFF) Only Few Left!" [ref=f5e897] [cursor=pointer]:
+                  - /url: tshirts/bene+kleed/bene-kleed-men-green-graphic-sleevesless-printed-relaxed-fit-t-shirt/43464616/buy
+                  - generic [ref=f5e902]:
+                    - heading "Bene Kleed" [level=3] [ref=f5e903]
+                    - heading "Graphic Sleevesless Printed T-shirt" [level=4] [ref=f5e904]
+                    - generic [ref=f5e905]:
+                      - generic [ref=f5e906]:
+                        - generic [ref=f5e907]: Rs. 599
+                        - generic [ref=f5e908]: Rs. 799
+                      - text: (25% OFF)
+                    - generic [ref=f5e909]: Only Few Left!
+              - listitem [ref=f5e910]:
+                - generic [ref=f5e911]:
+                  - generic [ref=f5e912]: "4.4"
+                  - generic [ref=f5e914]:
+                    - generic [ref=f5e915]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e916] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-short-sleeves-lounge-tshirt/30104749/buy
+                  - generic [ref=f5e921]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e922]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e923]
+                    - generic [ref=f5e924]:
+                      - generic [ref=f5e925]:
+                        - generic [ref=f5e926]: Rs. 401
+                        - generic [ref=f5e927]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e928]:
+                - generic [ref=f5e929]:
+                  - generic [ref=f5e930]: "4.4"
+                  - generic [ref=f5e932]:
+                    - generic [ref=f5e933]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e934] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-regular-fit-short-sleeves-soft-breathable-lounge-tshirt/29638060/buy
+                  - generic [ref=f5e939]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e940]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e941]
+                    - generic [ref=f5e942]:
+                      - generic [ref=f5e943]:
+                        - generic [ref=f5e944]: Rs. 401
+                        - generic [ref=f5e945]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e946]:
+                - generic [ref=f5e947]: AD
+                - link "Bene Kleed Soild Dust Oversize Fit Short T-shirt Rs. 649Rs. 799(19% OFF)" [ref=f5e948] [cursor=pointer]:
+                  - /url: tshirts/bene+kleed/bene-kleed-men-soild-dust-brown-oversize-fit-short-sleeves-t-shirt/43464612/buy
+                  - generic [ref=f5e953]:
+                    - heading "Bene Kleed" [level=3] [ref=f5e954]
+                    - heading "Soild Dust Oversize Fit Short T-shirt" [level=4] [ref=f5e955]
+                    - generic [ref=f5e956]:
+                      - generic [ref=f5e957]:
+                        - generic [ref=f5e958]: Rs. 649
+                        - generic [ref=f5e959]: Rs. 799
+                      - text: (19% OFF)
+              - listitem [ref=f5e960]:
+                - generic [ref=f5e961]:
+                  - generic [ref=f5e962]: "4.4"
+                  - generic [ref=f5e964]:
+                    - generic [ref=f5e965]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e966] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-short-sleeves-soft-breathable-lounge-tshirt/29638050/buy
+                  - generic [ref=f5e971]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e972]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e973]
+                    - generic [ref=f5e974]:
+                      - generic [ref=f5e975]:
+                        - generic [ref=f5e976]: Rs. 401
+                        - generic [ref=f5e977]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e978]:
+                - link "NEW Blnk Men T-shirt Rs. 651Rs. 999(35% OFF) Only Few Left!" [ref=f5e979] [cursor=pointer]:
+                  - /url: tshirts/blnk/blnk-men-t-shirt/44307685/buy
+                  - generic [ref=f5e980]: NEW
+                  - generic [ref=f5e985]:
+                    - heading "Blnk" [level=3] [ref=f5e986]
+                    - heading "Men T-shirt" [level=4] [ref=f5e987]
+                    - generic [ref=f5e988]:
+                      - generic [ref=f5e989]:
+                        - generic [ref=f5e990]: Rs. 651
+                        - generic [ref=f5e991]: Rs. 999
+                      - text: (35% OFF)
+                    - generic [ref=f5e992]: Only Few Left!
+              - listitem [ref=f5e993]:
+                - generic [ref=f5e994]:
+                  - generic [ref=f5e995]: "4.1"
+                  - generic [ref=f5e997]:
+                    - generic [ref=f5e998]: "|"
+                    - text: "362"
+                - generic [ref=f5e999]: AD
+                - link "CULT Warm Up Training T-Shirt Rs. 709Rs. 1399(49% OFF)" [ref=f5e1000] [cursor=pointer]:
+                  - /url: tshirts/cult/cult-raglan-sleeves-bio-finish-warm-up-training-t-shirt/29204458/buy
+                  - generic [ref=f5e1005]:
+                    - heading "CULT" [level=3] [ref=f5e1006]
+                    - heading "Warm Up Training T-Shirt" [level=4] [ref=f5e1007]
+                    - generic [ref=f5e1008]:
+                      - generic [ref=f5e1009]:
+                        - generic [ref=f5e1010]: Rs. 709
+                        - generic [ref=f5e1011]: Rs. 1399
+                      - text: (49% OFF)
+              - listitem [ref=f5e1012]:
+                - generic [ref=f5e1013]:
+                  - generic [ref=f5e1014]: "4.4"
+                  - generic [ref=f5e1016]:
+                    - generic [ref=f5e1017]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 401Rs. 599(33% OFF)" [ref=f5e1018] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-regular-fit-short-sleeves-lounge-tshirt/29638036/buy
+                  - generic [ref=f5e1023]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e1024]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e1025]
+                    - generic [ref=f5e1026]:
+                      - generic [ref=f5e1027]:
+                        - generic [ref=f5e1028]: Rs. 401
+                        - generic [ref=f5e1029]: Rs. 599
+                      - text: (33% OFF)
+              - listitem [ref=f5e1030]:
+                - generic [ref=f5e1031]:
+                  - generic [ref=f5e1032]: "4.4"
+                  - generic [ref=f5e1034]:
+                    - generic [ref=f5e1035]: "|"
+                    - text: 4.8k
+                - link "Van Heusen Innerwear Men Solid Lounge Tshirt Rs. 497Rs. 599(17% OFF) Only Few Left!" [ref=f5e1036] [cursor=pointer]:
+                  - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-short-sleeves-soft-breathable-lounge-tshirt/30104744/buy
+                  - generic [ref=f5e1041]:
+                    - heading "Van Heusen Innerwear" [level=3] [ref=f5e1042]
+                    - heading "Men Solid Lounge Tshirt" [level=4] [ref=f5e1043]
+                    - generic [ref=f5e1044]:
+                      - generic [ref=f5e1045]:
+                        - generic [ref=f5e1046]: Rs. 497
+                        - generic [ref=f5e1047]: Rs. 599
+                      - text: (17% OFF)
+                    - generic [ref=f5e1048]: Only Few Left!
+              - listitem [ref=f5e1049]:
+                - generic [ref=f5e1050]:
+                  - generic [ref=f5e1051]: "4.4"
+                  - generic [ref=f5e1053]:
+                    - generic [ref=f5e1054]: "|"
+                    - text: 3.5k
+                - generic [ref=f5e1055]: AD
+                - link "H&M Cotton T-shirt Rs. 399" [ref=f5e1056] [cursor=pointer]:
+                  - /url: tshirts/h%26m/hm-cotton-t-shirt/41712718/buy
+                  - generic [ref=f5e1061]:
+                    - heading "H&M" [level=3] [ref=f5e1062]
+                    - heading "Cotton T-shirt" [level=4] [ref=f5e1063]
+                    - generic [ref=f5e1064]: Rs. 399
+              - listitem [ref=f5e1066]:
+                - generic [ref=f5e1067]:
+                  - generic [ref=f5e1068]: "4.4"
+                  - generic [ref=f5e1070]:
+                    - generic [ref=f5e1071]: "|"
+                    - text: 28.4k
+                - link "Levis Round Neck Lounge T-shirt Rs. 395Rs. 649(39% OFF)" [ref=f5e1072] [cursor=pointer]:
+                  - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027424/buy
+                  - generic [ref=f5e1077]:
+                    - heading "Levis" [level=3] [ref=f5e1078]
+                    - heading "Round Neck Lounge T-shirt" [level=4] [ref=f5e1079]
+                    - generic [ref=f5e1080]:
+                      - generic [ref=f5e1081]:
+                        - generic [ref=f5e1082]: Rs. 395
+                        - generic [ref=f5e1083]: Rs. 649
+                      - text: (39% OFF)
+              - listitem [ref=f5e1084]:
+                - link "Moda Rapido Men Printed T-shirt Rs. 525Rs. 999(47% OFF)" [ref=f5e1085] [cursor=pointer]:
+                  - /url: tshirts/moda+rapido/moda-rapido-men-printed-t-shirt/43306384/buy
+                  - generic [ref=f5e1090]:
+                    - heading "Moda Rapido" [level=3] [ref=f5e1091]
+                    - heading "Men Printed T-shirt" [level=4] [ref=f5e1092]
+                    - generic [ref=f5e1093]:
+                      - generic [ref=f5e1094]:
+                        - generic [ref=f5e1095]: Rs. 525
+                        - generic [ref=f5e1096]: Rs. 999
+                      - text: (47% OFF)
+              - listitem [ref=f5e1097]:
+                - generic [ref=f5e1098]:
+                  - generic [ref=f5e1099]: "4.2"
+                  - generic [ref=f5e1101]:
+                    - generic [ref=f5e1102]: "|"
+                    - text: 1.1k
+                - generic [ref=f5e1103]: AD
+                - link "Crocodile Men Solid Slim Fit T-shirt Rs. 579Rs. 699(17% OFF)" [ref=f5e1104] [cursor=pointer]:
+                  - /url: tshirts/crocodile/crocodile-men-solid-polo-collar-cotton-slim-fit-t-shirt/30684779/buy
+                  - generic [ref=f5e1109]:
+                    - heading "Crocodile" [level=3] [ref=f5e1110]
+                    - heading "Men Solid Slim Fit T-shirt" [level=4] [ref=f5e1111]
+                    - generic [ref=f5e1112]:
+                      - generic [ref=f5e1113]:
+                        - generic [ref=f5e1114]: Rs. 579
+                        - generic [ref=f5e1115]: Rs. 699
+                      - text: (17% OFF)
+              - listitem
+              - listitem
+              - listitem
+              - listitem
+              - listitem
+            - list [ref=f5e1117]:
+              - listitem: Page 1
+              - listitem: Previous
+              - listitem [ref=f5e1118]: Page 1 of 12469
+              - listitem [ref=f5e1119] [cursor=pointer]: Next
+            - generic [ref=f5e1123]:
+              - generic [ref=f5e1124]: Similar Products
+              - generic [ref=f5e1125] [cursor=pointer]: ✕
+    - paragraph [ref=f5e1130] [cursor=pointer]: UPTO ₹400 OFF
+  - contentinfo [ref=f5e1134]:
+    - generic [ref=f5e1135]:
+      - generic [ref=f5e1136]:
+        - generic [ref=f5e1137]:
+          - heading "T-shirts For Men & Women price list" [level=2] [ref=f5e1138]
+          - table [ref=f5e1139]:
+            - rowgroup [ref=f5e1140]:
+              - row [ref=f5e1141]:
+                - columnheader "T-shirts For Men & Women" [ref=f5e1142]
+                - columnheader "PRICE (RS)" [ref=f5e1143]
+            - rowgroup [ref=f5e1144]:
+              - row [ref=f5e1145]:
+                - cell [ref=f5e1146]:
+                  - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e1147] [cursor=pointer]:
+                    - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027436/buy
+                - cell "Rs. 395" [ref=f5e1148]
+              - row [ref=f5e1149]:
+                - cell [ref=f5e1150]:
+                  - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e1151] [cursor=pointer]:
+                    - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027432/buy
+                - cell "Rs. 395" [ref=f5e1152]
+              - row [ref=f5e1153]:
+                - cell [ref=f5e1154]:
+                  - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e1155] [cursor=pointer]:
+                    - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027418/buy
+                - cell "Rs. 395" [ref=f5e1156]
+              - row [ref=f5e1157]:
+                - cell [ref=f5e1158]:
+                  - link "Leotude Men Typography Printed T-shirt" [ref=f5e1159] [cursor=pointer]:
+                    - /url: tshirts/leotude/leotude-men-typography-printed-t-shirt/43427240/buy
+                - cell "Rs. 539" [ref=f5e1160]
+              - row [ref=f5e1161]:
+                - cell [ref=f5e1162]:
+                  - link "Pepe Jeans Men Crew Neck Relaxed Fit Lounge Tshirt" [ref=f5e1163] [cursor=pointer]:
+                    - /url: lounge-tshirts/pepe+jeans/pepe-jeans-men-crew-neck-relaxed-fit-lounge-tshirt/32762106/buy
+                - cell "Rs. 399" [ref=f5e1164]
+              - row [ref=f5e1165]:
+                - cell [ref=f5e1166]:
+                  - link "Levis Men Soft Pure Cotton Round Neck Half Sleeve Tshirt" [ref=f5e1167] [cursor=pointer]:
+                    - /url: lounge-tshirts/levis/levis-men-soft-pure-cotton-round-neck-half-sleeve-tshirt/12027422/buy
+                - cell "Rs. 395" [ref=f5e1168]
+              - row [ref=f5e1169]:
+                - cell [ref=f5e1170]:
+                  - link "Van Heusen Men Cotton Crew Neck Regular Fit Short Sleeves Soft Breathable Lounge Tshirt" [ref=f5e1171] [cursor=pointer]:
+                    - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-regular-fit-short-sleeves-soft-breathable-lounge-tshirt/29638038/buy
+                - cell "Rs. 401" [ref=f5e1172]
+              - row [ref=f5e1173]:
+                - cell [ref=f5e1174]:
+                  - link "JUST ROAR Men Colourblocked Drop-Shoulder Sleeves T-shirt" [ref=f5e1175] [cursor=pointer]:
+                    - /url: tshirts/just+roar/just-roar-men-colourblocked-drop-shoulder-sleeves-t-shirt/43703534/buy
+                - cell "Rs. 399" [ref=f5e1176]
+              - row [ref=f5e1177]:
+                - cell [ref=f5e1178]:
+                  - link "Pepe Jeans Men Crew Neck Relaxed Fit Lounge Tshirt" [ref=f5e1179] [cursor=pointer]:
+                    - /url: lounge-tshirts/pepe+jeans/pepe-jeans-men-crew-neck-relaxed-fit-lounge-tshirt/33353185/buy
+                - cell "Rs. 399" [ref=f5e1180]
+              - row [ref=f5e1181]:
+                - cell [ref=f5e1182]:
+                  - link "Van Heusen Men Cotton Crew Neck Solid Short Sleeves Soft Breathable Lounge Tshirt" [ref=f5e1183] [cursor=pointer]:
+                    - /url: lounge-tshirts/van+heusen+innerwear/van-heusen-men-cotton-crew-neck-solid-short-sleeves-soft-breathable-lounge-tshirt/30104750/buy
+                - cell "Rs. 497" [ref=f5e1184]
+          - generic [ref=f5e1185]: Data last updated on 08/08/2026
+        - heading "buy T-shirts For Men & Women" [level=2] [ref=f5e1186]
+        - generic [ref=f5e1187]:
+          - heading "COOL T-SHIRTS FOR EFFORTLESS FASHION" [level=3] [ref=f5e1188]
+          - paragraph [ref=f5e1189]: T-shirts are universal apparel favourites, cutting across genders, age groups and races. They are versatile enough to be worn for multiple occasions and under different weather conditions. If you would like to check out a wide variety of T-shirts online in India for all your needs, you can find them right here. Myntra brings you some of the best t shirt brands in the country. Choose your favourites from a plethora of smart casual T shirt brands for everyday wear and for outings with friends. Take your pick from our collection of funky Tshirts meant for hip parties and to make an impression wherever you go. No matter your choice, you will find the most affordable T-shirt price range at Myntra. There is no need to wait any longer, get your hands on our cool online T-shirts today!
+          - paragraph [ref=f5e1190]:
+            - strong [ref=f5e1191]:
+              - text: A STUNNING SELECTION OF T-
+              - link "SHIRTS" [ref=f5e1192] [cursor=pointer]:
+                - /url: /shirts
+          - paragraph [ref=f5e1193]: "At Myntra you will find a mindboggling collection of Tshirts for men, women and children. You will find a wide array of colours, fabric, designs and styles to suit every possible occasion, in a very reasonable T-shirt price range. Here is a look at a variety of T shirts online in India and how they can be worn with different combinations:"
+          - paragraph [ref=f5e1194]: There is nothing to beat the cool casual nature of funky T-shirts in prints. A bold sentence, an image referencing a much-loved superhero or television series, numbers, T-shirt brand taglines and logos, sports references there is a multitude of options in printed T-shirt brands which can take you to new heights of coolness. Wear them with your favourite pairs of jeans, joggers or shorts along with sporty shoes or sandals. You are now ready for a trip to the mall. Add jazzy jewellery and you can head to your favourite music concert.
+          - paragraph [ref=f5e1195]:
+            - text: There is an undeniable charm about striped T-shirts, which are versatile options. You can head to an outing directly after work without bothering to change! Pair them up with dark grey, black or light blue
+            - link "jeans" [ref=f5e1196] [cursor=pointer]:
+              - /url: /jeans
+            - text: . Wearing a smart pair of training shoes or loafers would be ideal for men. Women would look gorgeous in black and white striped T-shirts with bright coloured skirts in shades of red or orange. Pair them up with boots and sunglasses for ultra chicness. You can go formal with jackets and trousers worn with pumps.
+          - paragraph [ref=f5e1197]:
+            - text: The sky is the limit when it comes to solids in our online T-shirt collection. When you choose white tees, you are opening the door to a plethora of choices. You can simply throw in a denim jacket with dark coloured jeans. Men can team up a grey T-shirt with
+            - link "blazers" [ref=f5e1198] [cursor=pointer]:
+              - /url: /blazers
+            - text: and trousers along with trainers for a semi-formal look. Women can opt for a sporty look with long-sleeved solid T-shirts. Pair them with jeggings or tights along with sneakers, and you are ready for anything from a workout session to a quick outing with friends. Add a scarf around your neck for extra oomph.
+          - paragraph [ref=f5e1199]: Polo T-shirts will never go out of style, given their classy appearance. Try a casual look with long-sleeved Polo T-shirts and pair them up with joggers and slip-on sneakers, along with sunglasses. Switch gears to smart casuals with our online T-shirt collection, by choosing Polos and wearing them with chinos or formal trousers. A pair of suede loafers would complete the look. Try a sporty, casual look with a pair of shorts and a cap.
+          - heading "TRENDY T-SHIRT STYLES FOR SUMMERS" [level=3] [ref=f5e1200]
+          - paragraph [ref=f5e1201]: There are innumerable options when it comes to the kind of online T-shirt variety you can pick up for summers. The smart casual look for men can be achieved with a thin-striped polo-neck Tshirt paired with slim shorts, along with loafers. A smart backpack and cap would keep you in the lead. Women can try on white T-shirts with colourful printed short skirts teamed up with bright high heels. Wear your sunglasses and you are ready to make heads turn. Try on a thin formal jacket and printed trousers for a formal look. For an extremely laid-back look, you could always opt for simple round-neck or V-neck T-shirts paired with cotton shorts, along with flip-flops for a trip to the beach.
+          - paragraph [ref=f5e1202]:
+            - strong [ref=f5e1203]: THE WINNING LOOK THIS WINTER
+          - paragraph [ref=f5e1204]:
+            - text: With our collection of hip jackets, pullovers, sweaters and sweatshirts, getting dressed to impress this winter is just going to be quite easy. Choose your preferred colours from round-neck T-shirts and pair them up with jeans or corduroy pants. Wear sneakers and hooded jackets for a touch of mystery. This is also the right time to take out your biker and bomber
+            - link "jackets" [ref=f5e1205] [cursor=pointer]:
+              - /url: /jackets
+            - text: . Choose fashionable footwear online from Myntra. Heeled or platform boots would always do the trick. They look uber cool when paired with slim-fit jeans for women.
+          - heading "FUNKY T-SHIRTS FOR KIDS" [level=3] [ref=f5e1206]
+          - paragraph [ref=f5e1207]: Myntra is also host to a variety of funky T-shirts for boys and girls, with interesting prints and patterns, available in an affordable Tshirt price range. Tailored from good quality material and in well-fitted options, these T-shirts are comfortable for long hours of play. Your kids are absolutely going to love our cool prints of their favourite toons. The little girls would adore our embellished T-shirts in sequins, appliqué work, embroidery as well as polka dots, floral prints and more. Kids’ T-shirts are ideal for summers when teamed up with shorts and skirts. T-shirts make a perfect part of winter dressing combinations, layered with sweaters, jackets, pullovers, scarves and the like.
+          - paragraph [ref=f5e1208]:
+            - strong [ref=f5e1209]: BUY T-SHIRTS ONLINE IN INDIA WITH EASE
+          - paragraph [ref=f5e1210]:
+            - text: Myntra’s simplified purchase and payment processes have made
+            - link "online shopping" [ref=f5e1211] [cursor=pointer]:
+              - /url: /
+            - text: a pleasurable experience. No wonder then that this is the best place to buy Tshirts online in India, with complete ease. Furthermore, you get to see the complete T-shirt price range of your favourite varieties in one single place. You can even access your preferred Tshirt brands which feature a wide assortment of fashionable apparel. While you buy T-shirts online, make sure you check out our complete selection of men’s clothing, women’s clothing, accessories and footwear.
+          - generic [ref=f5e1212]:
+            - 'heading "VIDEO: 5 T Shirts every Man must Own ➠ Myntra T Shirt Collections" [level=3] [ref=f5e1213]'
+            - iframe [ref=f5e1215]:
+              - generic [ref=f8e1]:
+                - generic "YouTube Video Player" [ref=f8e3]
+                - generic [ref=f8e5]:
+                  - generic:
+                    - generic:
+                      - generic [ref=f8e6] [cursor=pointer]
+                      - button "Play video" [ref=f8e10] [cursor=pointer]
+                      - button "Hide player controls" [ref=f8e12] [cursor=pointer]
+                      - generic [ref=f8e14]:
+                        - generic [ref=f8e19]:
+                          - generic [ref=f8e20]:
+                            - link "5 Best T-Shirt Styles Every Man Should Know - Myntra Studio" [ref=f8e21] [cursor=pointer]:
+                              - /url: https://www.youtube.com/watch?v=trVtpjlBSsE
+                            - link "Myntra" [ref=f8e22] [cursor=pointer]:
+                              - /url: /channel/UCMlJjMRSKaUQhXQ_9XjCGpg
+                          - generic [ref=f8e24]:
+                            - button [ref=f8e25] [cursor=pointer]
+                            - generic [ref=f8e27]:
+                              - generic: Myntra
+                              - generic: 3.45M subscribers
+                        - generic [ref=f8e28]:
+                          - button "Share" [ref=f8e31] [cursor=pointer]
+                          - link "Watch on YouTube" [ref=f8e42] [cursor=pointer]:
+                            - /url: https://www.youtube.com/watch?v=trVtpjlBSsE
+                            - generic [ref=f8e43]: Watch on
+            - paragraph [ref=f5e1217]: Dressing up for men has always been easy where they just throw in a t-shirt on a pant, but to look stylish for every occasion, you need to play smart. Here are five types of t-shirts men must have in their wardrobe.
+      - generic [ref=f5e1218]:
+        - generic [ref=f5e1219]:
+          - paragraph [ref=f5e1220]:
+            - link "ONLINE SHOPPING" [ref=f5e1221] [cursor=pointer]:
+              - /url: /?src=onlineShopping
+          - link "Men" [ref=f5e1222] [cursor=pointer]:
+            - /url: /shop/men
+          - link "Women" [ref=f5e1223] [cursor=pointer]:
+            - /url: /shop/women
+          - link "Kids" [ref=f5e1224] [cursor=pointer]:
+            - /url: /shop/kids
+          - link "Home" [ref=f5e1225] [cursor=pointer]:
+            - /url: /shop/home-living
+          - link "Beauty" [ref=f5e1226] [cursor=pointer]:
+            - /url: /personal-care
+          - link "Genz" [ref=f5e1227] [cursor=pointer]:
+            - /url: /shop/fwd-women
+          - link "Gift Cards" [ref=f5e1228] [cursor=pointer]:
+            - /url: /giftcard
+          - link "Myntra Insider" [ref=f5e1229] [cursor=pointer]:
+            - /url: /myntrainsider?cache=false
+          - paragraph [ref=f5e1230]: USEFUL LINKS
+          - link "Blog" [ref=f5e1231] [cursor=pointer]:
+            - /url: http://blog.myntra.com/
+          - link "Careers" [ref=f5e1232] [cursor=pointer]:
+            - /url: https://careers.myntra.com
+          - link "Site Map" [ref=f5e1233] [cursor=pointer]:
+            - /url: /sitemap
+          - link "Corporate Information" [ref=f5e1234] [cursor=pointer]:
+            - /url: /corp-info
+          - link "Whitehat" [ref=f5e1235] [cursor=pointer]:
+            - /url: /security/whitehat
+          - link "Cleartrip" [ref=f5e1236] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Myntra Global" [ref=f5e1237] [cursor=pointer]:
+            - /url: https://www.myntraglobal.com/
+        - generic [ref=f5e1238]:
+          - paragraph [ref=f5e1239]: CUSTOMER POLICIES
+          - link "Contact Us" [ref=f5e1240] [cursor=pointer]:
+            - /url: /contactus
+          - link "FAQ" [ref=f5e1241] [cursor=pointer]:
+            - /url: /faqs
+          - link "T&C" [ref=f5e1242] [cursor=pointer]:
+            - /url: /tac
+          - link "Terms Of Use" [ref=f5e1243] [cursor=pointer]:
+            - /url: /termsofuse
+          - link "Track Orders" [ref=f5e1244] [cursor=pointer]:
+            - /url: /my/orders
+          - link "Shipping" [ref=f5e1245] [cursor=pointer]:
+            - /url: /faqs#shipping
+          - link "Cancellation" [ref=f5e1246] [cursor=pointer]:
+            - /url: /faqs#cancel
+          - link "Privacy policy" [ref=f5e1247] [cursor=pointer]:
+            - /url: /privacypolicy
+          - link "Grievance Redressal" [ref=f5e1248] [cursor=pointer]:
+            - /url: /grievanceredressal
+          - link "FSSAI Food Safety Connect app" [ref=f5e1249] [cursor=pointer]:
+            - /url: https://fssai.gov.in/cms/food-safety-connect.php
+        - generic [ref=f5e1250]:
+          - paragraph [ref=f5e1251]: EXPERIENCE MYNTRA APP ON MOBILE
+          - generic:
+            - link:
+              - /url: https://play.google.com/store/apps/details?id=com.myntra.android
+            - link:
+              - /url: https://itunes.apple.com/in/app/myntra-indias-fashion-store/id907394059
+          - generic [ref=f5e1252]: KEEP IN TOUCH
+          - link [ref=f5e1253] [cursor=pointer]:
+            - /url: https://www.facebook.com/myntra
+          - link:
+            - /url: https://twitter.com/myntra
+          - link:
+            - /url: https://www.youtube.com/user/myntradotcom
+          - link:
+            - /url: https://www.instagram.com/myntra
+        - generic [ref=f5e1255]:
+          - generic [ref=f5e1259]:
+            - strong [ref=f5e1260]: 100% ORIGINAL
+            - text: guarantee for all products at myntra.com
+          - generic [ref=f5e1264]:
+            - strong [ref=f5e1265]: Return within 14days
+            - text: of receiving your order
+      - generic [ref=f5e1267]:
+        - separator [ref=f5e1268]
+        - generic [ref=f5e1269]: POPULAR SEARCHES
+        - generic [ref=f5e1270]:
+          - link "Adidas |" [ref=f5e1271] [cursor=pointer]:
+            - /url: /adidas
+          - link "Arrow |" [ref=f5e1272] [cursor=pointer]:
+            - /url: /arrow
+          - link "Fila |" [ref=f5e1273] [cursor=pointer]:
+            - /url: /fila
+          - link "Online Shopping |" [ref=f5e1274] [cursor=pointer]:
+            - /url: /
+          - link "Nike |" [ref=f5e1275] [cursor=pointer]:
+            - /url: /nike
+          - link "Pepe Jeans |" [ref=f5e1276] [cursor=pointer]:
+            - /url: /pepe-jeans
+          - link "Puma |" [ref=f5e1277] [cursor=pointer]:
+            - /url: /puma
+          - link "United Colors Of Benetton |" [ref=f5e1278] [cursor=pointer]:
+            - /url: /united-colors-of-benetton
+          - link "Fastrack |" [ref=f5e1279] [cursor=pointer]:
+            - /url: /fastrack
+          - link "Shorts |" [ref=f5e1280] [cursor=pointer]:
+            - /url: /men-shorts
+          - link "Being Human |" [ref=f5e1281] [cursor=pointer]:
+            - /url: /being-human
+          - link "Skirts |" [ref=f5e1282] [cursor=pointer]:
+            - /url: /women-shorts-skirts
+          - link "Woodland |" [ref=f5e1283] [cursor=pointer]:
+            - /url: /woodland
+          - link "Supra |" [ref=f5e1284] [cursor=pointer]:
+            - /url: /supra
+          - link "Dresses |" [ref=f5e1285] [cursor=pointer]:
+            - /url: /dresses
+          - link "Clothing |" [ref=f5e1286] [cursor=pointer]:
+            - /url: /clothing
+          - link "Jewellery |" [ref=f5e1287] [cursor=pointer]:
+            - /url: /jewellery
+          - link "T Shirts |" [ref=f5e1288] [cursor=pointer]:
+            - /url: /tshirts
+          - link "Shoes |" [ref=f5e1289] [cursor=pointer]:
+            - /url: /shoes
+          - link "Bags |" [ref=f5e1290] [cursor=pointer]:
+            - /url: /bags
+          - link "Watches |" [ref=f5e1291] [cursor=pointer]:
+            - /url: /watches
+          - link "Caps |" [ref=f5e1292] [cursor=pointer]:
+            - /url: /caps
+          - link "Shirts |" [ref=f5e1293] [cursor=pointer]:
+            - /url: /shirts
+          - link "Backpacks |" [ref=f5e1294] [cursor=pointer]:
+            - /url: /backpacks
+          - link "Flip Flops |" [ref=f5e1295] [cursor=pointer]:
+            - /url: /flip-flops
+          - link "Sunglasses |" [ref=f5e1296] [cursor=pointer]:
+            - /url: /sunglasses
+          - link "Kurtas |" [ref=f5e1297] [cursor=pointer]:
+            - /url: /kurtas
+          - link "Lingerie |" [ref=f5e1298] [cursor=pointer]:
+            - /url: /lingerie
+          - link "Jackets |" [ref=f5e1299] [cursor=pointer]:
+            - /url: /jackets
+          - link "Skechers |" [ref=f5e1300] [cursor=pointer]:
+            - /url: /skechers
+          - link "Saree |" [ref=f5e1301] [cursor=pointer]:
+            - /url: /saree
+          - link "Sandals |" [ref=f5e1302] [cursor=pointer]:
+            - /url: /sandals
+          - link "Puma Tshirts |" [ref=f5e1303] [cursor=pointer]:
+            - /url: /puma-tshirts
+          - link "Woodland Shoes |" [ref=f5e1304] [cursor=pointer]:
+            - /url: /woodland-shoes
+          - link "Titan Watches |" [ref=f5e1305] [cursor=pointer]:
+            - /url: /titan-watches
+          - link "Fastrack Watches |" [ref=f5e1306] [cursor=pointer]:
+            - /url: /fastrack-watches
+          - link "Wrangler Shirts |" [ref=f5e1307] [cursor=pointer]:
+            - /url: /wrangler-shirts
+          - link "Adidas Tshirts |" [ref=f5e1308] [cursor=pointer]:
+            - /url: /adidas-tshirts
+          - link "Nike Shoes |" [ref=f5e1309] [cursor=pointer]:
+            - /url: /nike-shoes
+          - link "Roadster Shirts |" [ref=f5e1310] [cursor=pointer]:
+            - /url: /roadster-shirts
+          - link "Casual Shoes |" [ref=f5e1311] [cursor=pointer]:
+            - /url: /casual-shoes
+          - link "Running Shoes |" [ref=f5e1312] [cursor=pointer]:
+            - /url: /running-shoes
+          - link "Nike Sports Shoes |" [ref=f5e1313] [cursor=pointer]:
+            - /url: /nike-sports-shoes
+          - link "Jeans |" [ref=f5e1314] [cursor=pointer]:
+            - /url: /jeans
+          - link "Being Human Tshirts |" [ref=f5e1315] [cursor=pointer]:
+            - /url: /being-human-tshirts
+          - link "Converse Shoes |" [ref=f5e1316] [cursor=pointer]:
+            - /url: /converse-shoes
+          - link "Cricket Shoes" [ref=f5e1317] [cursor=pointer]:
+            - /url: /cricket-shoes
+      - generic [ref=f5e1318]:
+        - generic [ref=f5e1319]:
+          - text: In case of any concern,
+          - link "Contact Us" [ref=f5e1320] [cursor=pointer]:
+            - /url: /contactus
+        - generic [ref=f5e1321]: © 2026 www.myntra.com. All rights reserved.
+        - link "A Flipkart company" [ref=f5e1323] [cursor=pointer]:
+          - /url: https://www.flipkart.com/
