@@ -8,11 +8,11 @@ from autogen_ext.models.openai import OpenAIChatCompletionClient
 from autogen_ext.tools.mcp import StdioServerParams, McpWorkbench
 from autogen_agentchat.ui import Console
 
-os.environ["OPENAI_API_KEY"] = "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"
-os.environ["JIRA URL"] = "https://masurkarshraddha.atlassian.net/"
-os.environ["JIRA USERNAME"] = "masurkarshraddha705@gmail.com"
-os.environ["JIRA PASSWORD"] = "ATATT3xFfGF0lf4lDQPY0_XzKPBDgUvIaFde4HKaRD5fQF7UwgVC7VOlczwzxt0fuaNFg_rMX3cSb4-6Yj52VKempF5D3nSyjjBxikslfrxssgafkpdvQ8cqtuRkaDJa6EpvODHP4Kujxkbx12vD929UXIBNuXCNHXSRYwhtXWFNVfANqMIIoM4=5DF755F2"
-os.environ["JIRA PROJECT_FILTER"] = "IKEA"
+os.environ["OPENAI_API_KEY"] = "Add your OpenAI API key here"
+os.environ["JIRA URL"] = "Add your JIRA url here"
+os.environ["JIRA USERNAME"] = "Add your JIRA username here"
+os.environ["JIRA PASSWORD"] = "Add your Jira Password here"
+os.environ["JIRA PROJECT_FILTER"] = "Add your JIRA project filter here"
 os.environ["TOOLSETS"] = "all"  # Explicitly enable all Jira toolsets
 
 # Also set normalized env var names (no spaces) for downstream use. This copies
