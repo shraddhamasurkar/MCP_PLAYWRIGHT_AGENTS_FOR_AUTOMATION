@@ -1,31 +1,140 @@
-Jira → Playwright Smoke Test Agent
-Two related agent pipelines built with AutoGen AgentChat and MCP:
+# MCP Playwright Agents for Automation
 
-1. Jira-driven smoke tests
-BugAnalyst fetches specific issues from Jira (via the mcp-atlassian MCP server) and turns them into a step-by-step smoke test flow.
-AutomationAgent executes that flow in a real browser using the Playwright MCP server, taking screenshots and reporting PASS/FAIL/BLOCKED per test.
-python run_smoke_test.py --scenario ikea_myntra
-Scenarios are defined in scenarios.py.
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![Playwright](https://img.shields.io/badge/Playwright-Automation-2ea44f)
+![MCP](https://img.shields.io/badge/MCP-Agent%20Integration-ff6b6b)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-2. Standalone e-commerce smoke tests
-The Automation Analyst creating test case based on the site URL, search term, and expected outcome. The runner script executes the test in a real browser using the Playwright MCP server.
-Takes the Screenshot wherever needed.
+This repository showcases an agent-driven automation workflow that combines AutoGen, Model Context Protocol (MCP), Jira, and Playwright. It is designed to turn Jira findings into executable browser-based smoke tests and validate them on real web applications.
 
-Run scenario2.py to execute the standalone e-commerce smoke test.
+## Why this project exists
 
-Setup
+The goal is simple: reduce manual testing effort by letting AI agents interpret issues, describe realistic user flows, and execute them in a browser. The result is a lightweight automation framework for smoke testing e-commerce and other web experiences.
+
+## Key features
+
+- Jira-informed test planning through a dedicated agent
+- Browser execution through Playwright MCP
+- Screenshot capture at meaningful checkpoints
+- Step-by-step validation of expected outcomes
+- A flexible setup for experimenting with agent-based QA workflows
+
+## Architecture at a glance
+
+The project uses a small multi-agent architecture:
+
+1. Jira MCP server connects to your Jira instance and exposes issue data.
+2. The BugAnalyst agent reviews issues and creates a human-readable smoke test flow.
+3. The AutomationAgent receives that flow and runs it inside a real browser using Playwright MCP.
+4. The browser automation performs UI interactions, waits for expected conditions, and captures evidence.
+
+This creates a practical loop of issue analysis → test execution → validation.
+
+## Project structure
+
+- [scenario2.py](scenario2.py) — main workflow for the Jira-driven smoke test agents
+- [main.py](main.py) — starter/example script
+- [homepage-snapshot.md](homepage-snapshot.md) — reference snapshot of the demo storefront UI
+
+## Prerequisites
+
+Before running the project, make sure you have:
+
+- Python 3.10+ installed
+- Node.js and npm installed for Playwright MCP
+- uv installed for the Jira MCP server
+- An OpenAI API key
+- Access to a Jira instance and project
+
+## Setup
+
+Create and activate a virtual environment:
+
+```bash
 python -m venv .venv
-source .venv/bin/activate  # or .venv\Scripts\activate on Windows
-pip install -r requirements.txt
+.venv\Scripts\activate
+```
 
-cp .env.example .env
-# then edit .env with your real OpenAI key and Jira credentials
-You'll also need Node.js installed (for npx @playwright/mcp) and uvx (for uvx mcp-atlassian).
+Install the required dependencies:
 
+```bash
+pip install autogen-agentchat autogen-ext openai python-dotenv
+```
 
-Notes
-Credentials are loaded from .env (git-ignored) via python-dotenv — never hardcode keys in source.
-Jira tool exposure is controlled with ENABLED_TOOLS (an explicit whitelist) rather than TOOLSETS, since an unrecognized TOOLSETS value fails closed and silently blocks every Jira tool, whereas an unrecognized tool name in ENABLED_TOOLS is simply skipped.
-Playwright runs non-headless by default; some sites reject headless Chromium at the HTTP/2 handshake level.
-License
-MIT (or your choice)
+Create a local environment file and fill in your credentials:
+
+```bash
+copy NUL .env
+```
+
+Example environment values:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+JIRA_URL=https://your-company.atlassian.net
+JIRA_USERNAME=your_email@example.com
+JIRA_PASSWORD=your_jira_api_token_or_password
+JIRA_PROJECT_FILTER=your_project_key
+TOOLSETS=all
+```
+
+> The script also supports the older spaced environment-variable style used in the sample code, so both conventions remain compatible.
+
+## Running the automation
+
+Start the main workflow with:
+
+```bash
+python scenario2.py
+```
+
+What happens during execution:
+
+- the Jira MCP server is started
+- the Playwright MCP server is started
+- both agents are launched
+- the browser runs the smoke-test flow
+- screenshots and outcome details are generated for review
+
+## Example output
+
+A typical run will produce output similar to the following:
+
+```text
+BugAnalyst: Reviewed Jira issues and generated a smoke test plan.
+AutomationAgent: Opened the storefront homepage.
+AutomationAgent: Verified the product catalog is visible.
+AutomationAgent: Clicked a featured product and confirmed the product page loaded.
+AutomationAgent: Captured screenshot at key checkpoint.
+PASS: Core navigation and product discovery flow completed successfully.
+```
+
+## Workflow summary
+
+### 1. Issue analysis
+The BugAnalyst agent reads Jira issues and translates them into a structured test flow with expected outcomes.
+
+### 2. Browser execution
+The AutomationAgent follows that flow in a browser, interacting with the UI and validating visible changes.
+
+### 3. Reporting and evidence
+The run captures screenshots and reports pass/fail/block outcomes so the test can be reviewed easily.
+
+## Notes
+
+- Secrets should remain in environment variables instead of being hardcoded.
+- Playwright is run in non-headless mode by default for better compatibility with modern web sites.
+- The project is best suited for experimentation, proof-of-concept automation, and internal QA workflows.
+
+## Roadmap
+
+Potential improvements for the project include:
+
+- adding scenario definitions for more product and checkout flows
+- improving result reporting with structured JSON or markdown reports
+- adding retry logic and stronger error handling for flaky UI states
+- expanding coverage beyond smoke tests into regression-style automation
+
+## License
+
+This project is intended for experimentation and learning. Adjust the license as needed for your own environment.
